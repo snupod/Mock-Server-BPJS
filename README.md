@@ -118,15 +118,17 @@ Invoke-WebRequest -Method POST http://127.0.0.1:8080/__admin/reset -UseBasicPars
 | `ui.html` | UI tester (Tailwind + WebCrypto) |
 | `static/lz-string.min.js` | Library LZString untuk dekripsi di browser |
 | `spec/endpoints.json` | Daftar 175 endpoint, di-embed lewat `go:embed` |
-| `tools/generate_spec.js` | Regenerasi spec dari `app/modules/*.php` |
-| `tools/extract_fixtures.js` | Regenerasi fixture response asli dari `docs/*.txt` |
+| `tools/fixturegen/main.go` | Regenerasi fixture response asli dari `docs/*.txt` (Go murni) |
 
-## Regenerasi spec endpoint
+## Regenerasi data
+
+`spec/endpoints.json` adalah sumber kebenaran daftar endpoint (175 endpoint, 9 service) dan di-embed ke binary. Fixture response asli dapat dibuat ulang dari dokumentasi lokal dengan tool Go:
 
 ```powershell
-node tools/generate_spec.js
-node tools/extract_fixtures.js
+go run ./tools/fixturegen -docs ..\docs -spec spec\endpoints.json -out fixtures
 ```
+
+Tidak ada bagian runtime yang memakai PHP atau JavaScript; seluruh server dan tooling memakai Go.
 
 ## Mengarahkan aplikasi katalog ke mock
 
