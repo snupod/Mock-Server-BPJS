@@ -1,0 +1,11 @@
+{
+  "key": "info_pasien_baru_rs",
+  "label": "Info Pasien Baru",
+  "method": "POST",
+  "path": "/rs/pasienbaru",
+  "response": {
+    "message": "Simulasi berhasil",
+    "status": true
+  },
+  "service": "antrean_rs"
+}

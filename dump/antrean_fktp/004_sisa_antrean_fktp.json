@@ -1,0 +1,12 @@
+{
+  "key": "sisa_antrean_fktp",
+  "label": "Sisa Antrean",
+  "method": "GET",
+  "path": "/antrean/sisapeserta/{nomorkartu}/{kode_poli}/{tanggalperiksa}",
+  "response": {
+    "antreanpanggil": "A20",
+    "sisaantrean": 3,
+    "waktutunggu": 10
+  },
+  "service": "antrean_fktp"
+}

@@ -1,0 +1,16 @@
+{
+  "list": [
+    {
+      "kode": "11",
+      "nama": "Spesialis Anestesiologi dan Reanimasi"
+    },
+    {
+      "kode": "27",
+      "nama": "Spesialis Forensik"
+    },
+    {
+      "kode": "28",
+      "nama": "Spesialis Onkologi"
+    }
+  ]
+}

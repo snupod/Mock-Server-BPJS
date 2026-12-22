@@ -1,0 +1,22 @@
+{
+  "key": "poli_fktp",
+  "label": "Poli FKTP",
+  "method": "GET",
+  "path": "/poli/fktp/{param1}/{param2}",
+  "response": {
+    "count": 2,
+    "list": [
+      {
+        "kdPoli": "001",
+        "nmPoli": "Umum",
+        "poliSakit": true
+      },
+      {
+        "kdPoli": "003",
+        "nmPoli": "K I A",
+        "poliSakit": true
+      }
+    ]
+  },
+  "service": "pcare"
+}

@@ -1,0 +1,11 @@
+{
+  "key": "batal_antrean_rs",
+  "label": "Batal Antrean",
+  "method": "POST",
+  "path": "/rs/batal",
+  "response": {
+    "keterangan": "dibatalkan oleh simulasi",
+    "kodebooking": "2205020001"
+  },
+  "service": "antrean_rs"
+}

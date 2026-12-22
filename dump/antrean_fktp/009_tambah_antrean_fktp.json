@@ -1,0 +1,22 @@
+{
+  "key": "tambah_antrean_fktp",
+  "label": "Tambah Antrean",
+  "method": "POST",
+  "path": "/antrean/add",
+  "response": {
+    "angkaantrean": 12,
+    "jampraktek": "08:00-16:00",
+    "keterangan": "",
+    "kodedokter": 12345,
+    "kodepoli": "ANA",
+    "namadokter": "Dr. Hendra",
+    "namapoli": "Anak",
+    "nik": "3212345678987654",
+    "nohp": "085635228888",
+    "nomorantrean": "A-12",
+    "nomorkartu": "00012345678",
+    "norm": "123345",
+    "tanggalperiksa": "2021-01-28"
+  },
+  "service": "antrean_fktp"
+}

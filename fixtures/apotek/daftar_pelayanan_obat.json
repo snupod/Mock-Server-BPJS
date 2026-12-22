@@ -1,0 +1,27 @@
+{
+  "detailsep": {
+    "noSepApotek": "1801A00104190000001",
+    "noSepAsal": "1801R0010419V000001",
+    "noresep": "12345",
+    "nokartu": "0000000000044",
+    "nmpst": "AGUSMA",
+    "kdjnsobat": "1",
+    "nmjnsobat": "Obat PRB",
+    "tglpelayanan": "2019-04-04",
+    "listobat": {
+      "kodeobat": "25180404057",
+      "namaobat": "Amlodipin 10 Plab tab 10 mg",
+      "tipeobat": "N",
+      "signa1": "1.00",
+      "signa2": "1.00",
+      "hari": "23.00",
+      "permintaan": null,
+      "jumlah": "23.00",
+      "harga": "2797"
+    }
+  },
+  "metaData": {
+    "code": "200",
+    "message": "Ok"
+  }
+}

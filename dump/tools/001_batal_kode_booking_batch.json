@@ -1,0 +1,12 @@
+{
+  "key": "batal_kode_booking_batch",
+  "label": "Batal Kode Booking Batch",
+  "method": "POST",
+  "path": "/antrean/batal",
+  "response": {
+    "message": "Simulasi batal kode booking batch OK",
+    "results": [],
+    "total": 0
+  },
+  "service": "tools"
+}

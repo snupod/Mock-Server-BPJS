@@ -1,0 +1,28 @@
+{
+  "key": "rencana_kontrol_v2_insert",
+  "label": "Insert Rencana Kontrol V2",
+  "method": "POST",
+  "path": "/RencanaKontrol/v2/Insert",
+  "response": {
+    "data": {
+      "jnsKontrol": "2",
+      "kodeDokter": "12345",
+      "namaDokter": "dr. Simulasi, Sp.PD",
+      "namaJnsKontrol": "Kontrol Rawat Jalan",
+      "namaPoli": "Poli Penyakit Dalam",
+      "noSep": "0301R0011226V000001",
+      "noSuratKontrol": "0126R0011226K000001",
+      "peserta": {
+        "kelamin": "L",
+        "nama": "PESERTA SIMULASI",
+        "noKartu": "0001234567890",
+        "sex": "L",
+        "tglLahir": "1990-01-01"
+      },
+      "poliKontrol": "INT",
+      "tglRencanaKontrol": "2026-12-23",
+      "tglSEP": "2026-12-23"
+    }
+  },
+  "service": "vclaim"
+}

@@ -1,0 +1,12 @@
+{
+  "key": "batal_antrean_fktp",
+  "label": "Batal Antrean",
+  "method": "PUT",
+  "path": "/antrean/batal",
+  "response": {
+    "kodepoli": "001",
+    "nomorkartu": "00012345678",
+    "tanggalperiksa": "2020-01-28"
+  },
+  "service": "antrean_fktp"
+}

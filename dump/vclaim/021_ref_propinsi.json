@@ -1,0 +1,19 @@
+{
+  "key": "ref_propinsi",
+  "label": "Referensi Propinsi",
+  "method": "GET",
+  "path": "/referensi/propinsi",
+  "response": {
+    "list": [
+      {
+        "kode": "16",
+        "nama": "Bali"
+      },
+      {
+        "kode": "17",
+        "nama": "Banten"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

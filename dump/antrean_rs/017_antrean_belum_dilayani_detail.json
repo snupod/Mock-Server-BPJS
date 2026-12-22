@@ -1,0 +1,10 @@
+{
+  "key": "antrean_belum_dilayani_detail",
+  "label": "Antrean Belum Dilayani Detail",
+  "method": "GET",
+  "path": "/antrean/pendaftaran/kodepoli/{kodepoli}/kodedokter/{kodedokter}/hari/{hari}/jampraktek/{jampraktek}",
+  "response": {
+    "token": "1231242353534645645"
+  },
+  "service": "antrean_rs"
+}

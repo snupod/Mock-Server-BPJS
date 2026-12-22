@@ -1,0 +1,32 @@
+{
+  "key": "riwayat_pelayanan_obat",
+  "label": "Riwayat Pelayanan Obat",
+  "method": "GET",
+  "path": "/riwayatobat/{parameter1}/{parameter2}/{parameter3}",
+  "response": {
+    "list": {
+      "history": [
+        {
+          "jmlobat": "46.00",
+          "kodeobat": "12180400002",
+          "namaobat": "Akarbose 50 Dexa tab 50 mg",
+          "noresep": "00001",
+          "nosjp": "1101A00309180000002",
+          "tglpelayanan": "2018-09-13"
+        },
+        {
+          "jmlobat": "60.00",
+          "kodeobat": "12180401313",
+          "namaobat": "Triheksilfenidil 2 Mers tab 2 mg",
+          "noresep": "00002",
+          "nosjp": "1101A00309180000003",
+          "tglpelayanan": "2018-09-16"
+        }
+      ],
+      "namapeserta": "AGUSMA",
+      "nokartu": "0000000000044",
+      "tgllhr": "1973-11-03"
+    }
+  },
+  "service": "apotek"
+}

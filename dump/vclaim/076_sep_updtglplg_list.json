@@ -1,0 +1,26 @@
+{
+  "key": "sep_updtglplg_list",
+  "label": "List Update Tgl Pulang",
+  "method": "GET",
+  "path": "/Sep/updtglplg/list/bulan/{bulan}/tahun/{tahun}/{filter}",
+  "response": {
+    "list": [
+      {
+        "jnsPelayanan": "1",
+        "keterangan": "3.1.Peserta NoKa 0002047251712 telah mendapat Pelayanan R.Inap pada tgl. 13/12/2021 dan belum dipulangkan di RS CITRA MEDIKA DEPOK Dgn No.SEP 0138R0221221V000032",
+        "nama": "SURIP",
+        "noKartu": "0002047251712",
+        "noSep": "0138R0221221V000032",
+        "noSepUpdating": "0112R0761221V000014",
+        "noSurat": "",
+        "ppkTujuan": "0138R022",
+        "status": "",
+        "tglMeninggal": "",
+        "tglPulang": "2021-12-15",
+        "tglSep": "2021-12-13",
+        "user": "AdminUtam"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

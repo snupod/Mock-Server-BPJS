@@ -1,0 +1,14 @@
+{
+  "list": [
+    {
+      "namapoli": "POLI UMUM",
+      "nmsubspesialis": "AKUPUNTUR MEDIK",
+      "kdsubspesialis": "AKP",
+      "kodepoli": "001"
+    },
+    {
+      "namapoli": "POLI GIGI & MULUT",
+      "kodepoli": "002"
+    }
+  ]
+}

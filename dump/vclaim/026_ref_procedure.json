@@ -1,0 +1,19 @@
+{
+  "key": "ref_procedure",
+  "label": "Referensi Procedure",
+  "method": "GET",
+  "path": "/referensi/procedure/{param}",
+  "response": {
+    "procedure": [
+      {
+        "kode": "21.05",
+        "nama": "21.05 - Control of epistaxis by (transantral) ligation of the maxillary artery"
+      },
+      {
+        "kode": "382.2",
+        "nama": "382.2 - Chronic atticoantral suppurative otitis media"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

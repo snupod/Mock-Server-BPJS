@@ -1,0 +1,14 @@
+{
+  "key": "status_antrean_rs",
+  "label": "Status Antrean",
+  "method": "POST",
+  "path": "/rs/status",
+  "response": {
+    "antreanpanggil": "A21",
+    "keterangan": "",
+    "namapoli": "Poli Umum",
+    "sisaantrean": 4,
+    "totalantrean": 25
+  },
+  "service": "antrean_rs"
+}

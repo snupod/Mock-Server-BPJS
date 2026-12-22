@@ -1,0 +1,14 @@
+{
+  "key": "ambil_antrean_fktp",
+  "label": "Ambil Antrean",
+  "method": "POST",
+  "path": "/antrean",
+  "response": {
+    "keluhan": "sakit kepala",
+    "kodepoli": "001",
+    "nik": "3212345678987654",
+    "nomorkartu": "00012345678",
+    "tanggalperiksa": "2020-01-28"
+  },
+  "service": "antrean_fktp"
+}

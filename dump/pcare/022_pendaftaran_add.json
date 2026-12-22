@@ -1,0 +1,24 @@
+{
+  "key": "pendaftaran_add",
+  "label": "Add Pendaftaran",
+  "method": "POST",
+  "path": "/pendaftaran",
+  "response": {
+    "beratBadan": 0,
+    "diastole": 0,
+    "heartRate": 0,
+    "kdPoli": "001",
+    "kdProviderPeserta": "0114A026",
+    "kdTkp": "10",
+    "keluhan": null,
+    "kunjSakit": true,
+    "lingkarPerut": 0,
+    "noKartu": "0001113569638",
+    "respRate": 0,
+    "rujukBalik": 0,
+    "sistole": 0,
+    "tglDaftar": "12-08-2015",
+    "tinggiBadan": 0
+  },
+  "service": "pcare"
+}

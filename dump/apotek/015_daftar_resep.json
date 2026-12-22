@@ -1,0 +1,11 @@
+{
+  "key": "daftar_resep",
+  "label": "Daftar Resep",
+  "method": "POST",
+  "path": "/daftarresep",
+  "response": {
+    "message": "Resep tersimpan",
+    "noResep": "12345"
+  },
+  "service": "apotek"
+}

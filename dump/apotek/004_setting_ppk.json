@@ -1,0 +1,22 @@
+{
+  "key": "setting_ppk",
+  "label": "Setting Apotek",
+  "method": "GET",
+  "path": "/referensi/settingppk/read/{parameter}",
+  "response": {
+    "alamat": "Jl. Kebayoran Lama No. 34 K",
+    "checkstock": "False",
+    "jabatankepala": "Kepala Apotek",
+    "kode": "0112A017",
+    "kota": "jakarta selatan",
+    "namaapoteker": "masapo",
+    "namakepala": "maskep",
+    "namapetugasapotek": "maspet",
+    "namaverifikator": "masver",
+    "nipkepala": "34567",
+    "nippetugasapotek": "23456",
+    "nppverifikator": "12345",
+    "siup": "1112233"
+  },
+  "service": "apotek"
+}

@@ -1,0 +1,42 @@
+{
+  "noKunjungan": null,
+  "noKartu": "0000000114759",
+  "tglDaftar": "26-03-2022",
+  "kdPoli": "002",
+  "keluhan": "keluhan",
+  "kdSadar": "04",
+  "sistole": 80,
+  "diastole": 80,
+  "beratBadan": 50,
+  "tinggiBadan": 170,
+  "respRate": 80,
+  "heartRate": 80,
+  "lingkarPerut": 36,
+  "kdStatusPulang": "4",
+  "tglPulang": "27-03-2022",
+  "kdDokter": "179007",
+  "kdDiag1": "O82",
+  "kdDiag2": null,
+  "kdDiag3": null,
+  "kdPoliRujukInternal": null,
+  "rujukLanjut": {
+    "kdppk": "0112R016",
+    "tglEstRujuk": "27-03-2022",
+    "subSpesialis": {
+      "kdSubSpesialis1": "16",
+      "kdSarana": null
+    },
+    "khusus": null
+  },
+  "kdTacc": -1,
+  "alasanTacc": null,
+  "anamnesa": "test anamnesa",
+  "alergiMakan": "00",
+  "alergiUdara": "00",
+  "alergiObat": "00",
+  "kdPrognosa": "01",
+  "terapiObat": "test terapi obat",
+  "terapiNonObat": "test terapi nonobat",
+  "bmhp": "bmhp",
+  "suhu": "36,4"
+}

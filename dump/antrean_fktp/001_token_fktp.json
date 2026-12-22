@@ -1,0 +1,10 @@
+{
+  "key": "token_fktp",
+  "label": "Token",
+  "method": "GET",
+  "path": "/auth",
+  "response": {
+    "token": "1231242353534645645"
+  },
+  "service": "antrean_fktp"
+}

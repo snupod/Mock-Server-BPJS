@@ -1,0 +1,26 @@
+{
+  "key": "pasien_baru_fktp",
+  "label": "Pasien Baru",
+  "method": "POST",
+  "path": "/peserta",
+  "response": {
+    "alamat": "alamat yang muncul merupakan alamat lengkap",
+    "jeniskelamin": "L",
+    "kodedati2": "0120",
+    "kodekec": "1319",
+    "kodekel": "D2105",
+    "kodeprop": "11",
+    "nama": "sumarsono",
+    "namadati2": "Kab. Bandung",
+    "namakec": "Soreang",
+    "namakel": "Cingcin",
+    "namaprop": "Jawa Barat",
+    "nik": "3212345678987654",
+    "nomorkartu": "00012345678",
+    "nomorkk": "3212345678987654",
+    "rt": "013",
+    "rw": "001",
+    "tanggallahir": "1985-03-01"
+  },
+  "service": "antrean_fktp"
+}

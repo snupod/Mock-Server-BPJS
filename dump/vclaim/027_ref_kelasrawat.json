@@ -1,0 +1,31 @@
+{
+  "key": "ref_kelasrawat",
+  "label": "Referensi Kelas Rawat",
+  "method": "GET",
+  "path": "/referensi/kelasrawat",
+  "response": {
+    "list": [
+      {
+        "kode": "1",
+        "nama": "VVIP"
+      },
+      {
+        "kode": "2",
+        "nama": "VIP"
+      },
+      {
+        "kode": "3",
+        "nama": "Kelas 1"
+      },
+      {
+        "kode": "4",
+        "nama": "Kelas 2"
+      },
+      {
+        "kode": "5",
+        "nama": "Kelas 3"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

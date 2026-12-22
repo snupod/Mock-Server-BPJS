@@ -1,0 +1,23 @@
+{
+  "key": "sep_fingerprint_random",
+  "label": "Get Random Question",
+  "method": "GET",
+  "path": "/SEP/FingerPrint/randomquestion/faskesterdaftar/nokapst/{parameter1}/tglsep/{parameter2}",
+  "response": {
+    "faskes": [
+      {
+        "kode": "0177B030",
+        "nama": "Klinik Citra Madina"
+      },
+      {
+        "kode": "21061801",
+        "nama": "DAMAU"
+      },
+      {
+        "kode": "01031201",
+        "nama": "PEUKAN BADA"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

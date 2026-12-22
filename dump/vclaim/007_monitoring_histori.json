@@ -1,0 +1,37 @@
+{
+  "key": "monitoring_histori",
+  "label": "Histori Pelayanan Peserta",
+  "method": "GET",
+  "path": "/monitoring/HistoriPelayanan/NoKartu/{noKartu}/tglMulai/{tglMulai}/tglAkhir/{tglAkhir}",
+  "response": {
+    "histori": [
+      {
+        "diagnosa": "A00.1 - Cholera due to Vibrio cholerae 01, biovar eltor",
+        "jnsPelayanan": "1",
+        "kelasRawat": "Kelas 1",
+        "namaPeserta": "STAMI",
+        "noKartu": "0001160271256",
+        "noRujukan": "0301U01108180200084",
+        "noSep": "0301R0110818V200084",
+        "poli": "",
+        "ppkPelayanan": "RS YOS SUDARSO",
+        "tglPlgSep": "2018-07-11",
+        "tglSep": "2018-07-09"
+      },
+      {
+        "diagnosa": "A00.1 - Cholera due to Vibrio cholerae 01, biovar eltor",
+        "jnsPelayanan": "2",
+        "kelasRawat": null,
+        "namaPeserta": "STAMI",
+        "noKartu": "0001160271256",
+        "noRujukan": "0301U01108180201084",
+        "noSep": "0301R0110818V100085",
+        "poli": "",
+        "ppkPelayanan": "RS YOS SUDARSO",
+        "tglPlgSep": "2018-08-09",
+        "tglSep": "2018-08-09"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

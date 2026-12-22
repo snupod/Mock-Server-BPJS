@@ -1,0 +1,28 @@
+{
+  "sep": [
+    {
+      "diagnosa": "K65.0",
+      "jnsPelayanan": "R.Inap",
+      "kelasRawat": "2",
+      "nama": "HANIF ABDURRAHMAN",
+      "noKartu": "0001819122189",
+      "noSep": "0301R00110170000004",
+      "noRujukan": "0301U01108180200084",
+      "poli": null,
+      "tglPlgSep": "2017-10-03",
+      "tglSep": "2017-10-01"
+    },
+    {
+      "diagnosa": "I50.0",
+      "jnsPelayanan": "R.Inap",
+      "kelasRawat": "3",
+      "nama": "ASRIZAL",
+      "noKartu": "0002283324674",
+      "noSep": "0301R00110170000005",
+      "noRujukan": "0301U01108180200184",
+      "poli": null,
+      "tglPlgSep": "2017-10-10",
+      "tglSep": "2017-10-01"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "pendaftaran_provider",
+  "label": "Pendaftaran Provider",
+  "method": "GET",
+  "path": "/pendaftaran/tglDaftar/{param1}/{param2}/{param3}",
+  "response": {
+    "count": 1,
+    "list": [
+      {
+        "beratBadan": 0,
+        "diastole": 0,
+        "heartRate": 0,
+        "keluhan": "",
+        "kunjSakit": true,
+        "noUrut": "A1",
+        "peserta": {
+          "aktif": false,
+          "asuransi": null,
+          "golDarah": null,
+          "hubunganKeluarga": null,
+          "jnsKelas": null,
+          "jnsPeserta": null,
+          "kdProviderGigi": null,
+          "kdProviderPst": null,
+          "ketAktif": null,
+          "nama": "FERRY APRIADI",
+          "noHP": null,
+          "noKTP": null,
+          "noKartu": "0000043678034",
+          "sex": "L",
+          "tglAkhirBerlaku": null,
+          "tglLahir": "05-04-1965",
+          "tglMulaiAktif": null
+        },
+        "poli": {
+          "kdPoli": "001",
+          "nmPoli": "Umum",
+          "poliSakit": true
+        },
+        "providerPelayanan": null,
+        "respRate": 0,
+        "sistole": 0,
+        "status": "Baru",
+        "tgldaftar": "15-05-2018",
+        "tinggiBadan": 0,
+        "tkp": {
+          "kdTkp": "10",
+          "nmTkp": "RJTP"
+        }
+      }
+    ]
+  },
+  "service": "pcare"
+}

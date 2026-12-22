@@ -1,0 +1,24 @@
+{
+  "key": "sep_suplesi",
+  "label": "Potensi SEP Suplesi",
+  "method": "GET",
+  "path": "/sep/JasaRaharja/Suplesi/{parameter1}/tglPelayanan/{parameter2}",
+  "response": {
+    "sep": {
+      "biayaSuplesi": "250000",
+      "kdKabupaten": "0301",
+      "kdKecamatan": "030101",
+      "kdPropinsi": "11",
+      "noSep": "0301R0011226V000001",
+      "peserta": {
+        "kelamin": "L",
+        "nama": "PESERTA SIMULASI",
+        "noKartu": "0001234567890",
+        "sex": "L",
+        "tglLahir": "1990-01-01"
+      },
+      "tglKejadian": "2026-12-23"
+    }
+  },
+  "service": "vclaim"
+}

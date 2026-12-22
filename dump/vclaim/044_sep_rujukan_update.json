@@ -1,0 +1,32 @@
+{
+  "key": "sep_rujukan_update",
+  "label": "Update Rujukan",
+  "method": "PUT",
+  "path": "/Rujukan/update",
+  "response": {
+    "rujukan": {
+      "diagnosa": "A09",
+      "jnsPelayanan": "2",
+      "nmDiagnosa": "Diarrhoea",
+      "nmPoli": "Poli Penyakit Dalam",
+      "nmPpkDirujuk": "RS SIMULASI",
+      "noRujukan": "RJK0123456789",
+      "peserta": {
+        "kelamin": "L",
+        "nama": "PESERTA SIMULASI",
+        "noKartu": "0001234567890",
+        "sex": "L",
+        "tglLahir": "1990-01-01"
+      },
+      "poli": "INT",
+      "ppkDirujuk": "0301R001",
+      "ppkPerujuk": {
+        "kdProvider": "0114U163",
+        "nmProvider": "PKM SIMULASI"
+      },
+      "tglRujukan": "2026-12-23",
+      "tglRujukanKeluar": "2026-12-23"
+    }
+  },
+  "service": "vclaim"
+}

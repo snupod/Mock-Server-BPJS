@@ -1,0 +1,27 @@
+{
+  "key": "obat_dpho",
+  "label": "DPHO",
+  "method": "GET",
+  "path": "/obat/dpho/{param1}/{param2}/{param3}",
+  "response": {
+    "count": 100,
+    "list": [
+      {
+        "kdObat": "130199999",
+        "nmObat": "Kapsul Kosong Kapsul Apt kaps",
+        "sedia": 1
+      },
+      {
+        "kdObat": "130103595",
+        "nmObat": "Canderin 16 mg Dexa tab",
+        "sedia": 16
+      },
+      {
+        "kdObat": "130103594",
+        "nmObat": "Quinin 25 %, 2 ml Kifa amp",
+        "sedia": 1
+      }
+    ]
+  },
+  "service": "pcare"
+}

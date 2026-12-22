@@ -1,0 +1,11 @@
+{
+  "key": "simpan_resep",
+  "label": "Simpan Resep",
+  "method": "POST",
+  "path": "/sjpresep/v3/insert",
+  "response": {
+    "message": "Resep tersimpan",
+    "noResep": "12345"
+  },
+  "service": "apotek"
+}

@@ -1,0 +1,17 @@
+{
+  "key": "ref_poli_fp",
+  "label": "Referensi Poli Finger Print",
+  "method": "GET",
+  "path": "/ref/poli/fp",
+  "response": {
+    "list": [
+      {
+        "kodepoli": "ANA",
+        "kodesubspesialis": "027",
+        "namapoli": "ANAK",
+        "namasubspesialis": "Anak Alergi Imunologi"
+      }
+    ]
+  },
+  "service": "antrean_rs"
+}

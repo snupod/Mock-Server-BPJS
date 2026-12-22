@@ -1,0 +1,47 @@
+{
+  "count": 1,
+  "list": [
+    {
+      "noUrut": "A1",
+      "tgldaftar": "15-05-2018",
+      "providerPelayanan": null,
+      "peserta": {
+        "noKartu": "0000043678034",
+        "nama": "FERRY APRIADI",
+        "hubunganKeluarga": null,
+        "sex": "L",
+        "tglLahir": "05-04-1965",
+        "tglMulaiAktif": null,
+        "tglAkhirBerlaku": null,
+        "kdProviderPst": null,
+        "kdProviderGigi": null,
+        "jnsKelas": null,
+        "jnsPeserta": null,
+        "golDarah": null,
+        "noHP": null,
+        "noKTP": null,
+        "aktif": false,
+        "ketAktif": null,
+        "asuransi": null
+      },
+      "poli": {
+        "kdPoli": "001",
+        "nmPoli": "Umum",
+        "poliSakit": true
+      },
+      "keluhan": "",
+      "kunjSakit": true,
+      "status": "Baru",
+      "sistole": 0,
+      "diastole": 0,
+      "beratBadan": 0,
+      "tinggiBadan": 0,
+      "respRate": 0,
+      "heartRate": 0,
+      "tkp": {
+        "kdTkp": "10",
+        "nmTkp": "RJTP"
+      }
+    }
+  ]
+}

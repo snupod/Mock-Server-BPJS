@@ -1,0 +1,19 @@
+{
+  "key": "ref_kabupaten",
+  "label": "Referensi Kabupaten",
+  "method": "GET",
+  "path": "/referensi/kabupaten/propinsi/{kodePropinsi}",
+  "response": {
+    "list": [
+      {
+        "kode": "0227",
+        "nama": "KAB. BADUNG"
+      },
+      {
+        "kode": "0230",
+        "nama": "KAB. BANGLI"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

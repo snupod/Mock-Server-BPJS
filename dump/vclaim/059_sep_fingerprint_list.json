@@ -1,0 +1,23 @@
+{
+  "key": "sep_fingerprint_list",
+  "label": "Get List Finger Print",
+  "method": "GET",
+  "path": "/SEP/FingerPrint/List/Peserta/TglPelayanan/{parameter}",
+  "response": {
+    "list": [
+      {
+        "noKartu": "0001244842648",
+        "noSEP": "0301R0110120V009210"
+      },
+      {
+        "noKartu": "0001244856813",
+        "noSEP": "0301R0110120V009041"
+      },
+      {
+        "noKartu": "0001244957229",
+        "noSEP": "0301R0110120V009213"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

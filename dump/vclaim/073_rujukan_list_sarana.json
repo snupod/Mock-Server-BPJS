@@ -1,0 +1,19 @@
+{
+  "key": "rujukan_list_sarana",
+  "label": "List Sarana Rujukan",
+  "method": "GET",
+  "path": "/Rujukan/ListSarana/PPKRujukan/{kodePpk}",
+  "response": {
+    "list": [
+      {
+        "diagnosa": "A09",
+        "jnsPelayanan": "2",
+        "nmPpkDirujuk": "RS SIMULASI",
+        "noRujukan": "RJK0123456789",
+        "ppkDirujuk": "0301R001",
+        "tglRujukan": "2026-12-23"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

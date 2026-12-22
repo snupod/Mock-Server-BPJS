@@ -1,0 +1,11 @@
+{
+  "key": "tambah_antrean",
+  "label": "Tambah Antrean",
+  "method": "POST",
+  "path": "/antrean/add",
+  "response": {
+    "kodebooking": "2205020001",
+    "message": "Antrean ditambahkan"
+  },
+  "service": "antrean_rs"
+}

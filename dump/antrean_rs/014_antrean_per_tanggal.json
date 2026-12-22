@@ -1,0 +1,30 @@
+{
+  "key": "antrean_per_tanggal",
+  "label": "Antrean Per Tanggal",
+  "method": "GET",
+  "path": "/antrean/pendaftaran/tanggal/{tanggal}",
+  "response": {
+    "list": [
+      {
+        "createdtime": 1669278161000,
+        "estimasidilayani": 1669278161000,
+        "ispeserta": 1,
+        "jampraktek": "08:00-17:00",
+        "jeniskunjungan": 1,
+        "kodebooking": "ABC0000001",
+        "kodedokter": 1234,
+        "kodepoli": "INT",
+        "nik": "2749494383830001",
+        "noantrean": "INT-0001",
+        "nohp": "081234567890",
+        "nokapst": "0000000000013",
+        "nomorreferensi": "1029R0021221K000012",
+        "norekammedis": "654321",
+        "status": "Selesai dilayani",
+        "sumberdata": "Mobile JKN",
+        "tanggal": "2021-03-24"
+      }
+    ]
+  },
+  "service": "antrean_rs"
+}

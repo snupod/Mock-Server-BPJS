@@ -1,0 +1,38 @@
+{
+  "key": "spesialis_rujuk_sub",
+  "label": "Faskes Rujukan Sub Spesialis",
+  "method": "GET",
+  "path": "/spesialis/rujuk/subspesialis/{param1}/sarana/{param2}/tglEstRujuk/{param3}",
+  "response": {
+    "count": 36,
+    "list": [
+      {
+        "alamatPpk": "JALAN RAWASARI SELATAN NO. 1",
+        "distance": 951.0729,
+        "jadwal": "Senin : 07:30 - 14:00, 08:00 - 17:00;14:00 - 19:00",
+        "jmlRujuk": 0,
+        "kapasitas": 0,
+        "kdppk": "0114R049",
+        "kelas": "D",
+        "nmkc": "JAKARTA PUSAT",
+        "nmppk": "RSUD CEMPAKA PUTIH",
+        "persentase": 0,
+        "telpPpk": "021-4224243"
+      },
+      {
+        "alamatPpk": "Jl. Serdang Baru I",
+        "distance": 2505.416,
+        "jadwal": "Senin : 07:30 - 14:00, 08:00 - 17:00;14:00 - 19:00",
+        "jmlRujuk": 0,
+        "kapasitas": 0,
+        "kdppk": "0114R052",
+        "kelas": "D",
+        "nmkc": "JAKARTA PUSAT",
+        "nmppk": "RSUD KEMAYORAN",
+        "persentase": 0,
+        "telpPpk": "(021) 4251005"
+      }
+    ]
+  },
+  "service": "pcare"
+}

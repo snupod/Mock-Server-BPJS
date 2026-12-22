@@ -1,0 +1,54 @@
+{
+  "klaim": [
+    {
+      "Inacbg": {
+        "kode": "N-3-15-0",
+        "nama": "DIALYSIS"
+      },
+      "biaya": {
+        "byPengajuan": "991200",
+        "bySetujui": "0",
+        "byTarifGruper": "991200",
+        "byTarifRS": "1170689",
+        "byTopup": "0"
+      },
+      "kelasRawat": "3",
+      "noFPK": "",
+      "noSEP": "0301R00109170001280",
+      "peserta": {
+        "nama": "NUR",
+        "noKartu": "0033681422715",
+        "noMR": "974956"
+      },
+      "poli": "Hemodialisa",
+      "status": "Proses Verifikasi",
+      "tglPulang": "2017-09-02",
+      "tglSep": "2017-09-02"
+    },
+    {
+      "Inacbg": {
+        "kode": "N-3-15-0",
+        "nama": "DIALYSIS"
+      },
+      "biaya": {
+        "byPengajuan": "991200",
+        "bySetujui": "0",
+        "byTarifGruper": "991200",
+        "byTarifRS": "1015000",
+        "byTopup": "0"
+      },
+      "kelasRawat": "3",
+      "noFPK": "",
+      "noSEP": "0301R00109170000094",
+      "peserta": {
+        "nama": "YUH",
+        "noKartu": "0223416974628",
+        "noMR": "878410"
+      },
+      "poli": "Hemodialisa",
+      "status": "Proses Verifikasi",
+      "tglPulang": "2017-09-02",
+      "tglSep": "2017-09-02"
+    }
+  ]
+}

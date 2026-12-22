@@ -1,0 +1,10 @@
+{
+  "key": "token_rs",
+  "label": "Token",
+  "method": "GET",
+  "path": "/rs/token",
+  "response": {
+    "token": "mock-token-4"
+  },
+  "service": "antrean_rs"
+}

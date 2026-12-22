@@ -1,0 +1,11 @@
+{
+  "key": "lpk_insert",
+  "label": "Insert LPK",
+  "method": "POST",
+  "path": "/LPK/insert",
+  "response": {
+    "message": "Data LPK tersimpan (simulasi)",
+    "noLPK": "LPK0123456789"
+  },
+  "service": "vclaim"
+}

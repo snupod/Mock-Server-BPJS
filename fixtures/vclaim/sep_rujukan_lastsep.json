@@ -1,0 +1,66 @@
+{
+  "noSep": "0301R0010323V000039",
+  "tglSep": "2023-03-30",
+  "jnsPelayanan": "Rawat Jalan",
+  "kelasRawat": "Kelas 3",
+  "diagnosa": "Respiratory tuberculosis, bacteriologically and histologically confirmed",
+  "noRujukan": "0050B1070223P000004",
+  "poli": "PENYAKIT DALAM",
+  "poliEksekutif": "0",
+  "catatan": "testinsert RJ",
+  "penjamin": null,
+  "kdStatusKecelakaan": "0",
+  "nmstatusKecelakaan": "Bukan Kecelakaan",
+  "lokasiKejadian": {
+    "kdKab": null,
+    "kdKec": null,
+    "kdProp": null,
+    "ketKejadian": null,
+    "lokasi": null,
+    "tglKejadian": null
+  },
+  "dpjp": {
+    "kdDPJP": "34050",
+    "nmDPJP": "tapS,XXXryoShR..PaBDd"
+  },
+  "peserta": {
+    "asuransi": null,
+    "hakKelas": "Kelas 3",
+    "jnsPeserta": "PBI (APBN)",
+    "kelamin": "P",
+    "nama": "ARSTNUU",
+    "noKartu": "0002802875185",
+    "noMr": "MR5185",
+    "tglLahir": "1944-02-24"
+  },
+  "klsRawat": {
+    "klsRawatHak": "3",
+    "klsRawatNaik": null,
+    "pembiayaan": null,
+    "penanggungJawab": null
+  },
+  "kontrol": {
+    "kdDokter": "34050",
+    "nmDokter": "tapS,XXXryoShR..PaBDd",
+    "noSurat": "0301R0010323K000008"
+  },
+  "cob": "0",
+  "katarak": "0",
+  "tujuanKunj": {
+    "kode": "2",
+    "nama": "Konsul Dokter"
+  },
+  "flagProcedure": {
+    "kode": "0",
+    "nama": "Prosedur tidak berkelanjutan"
+  },
+  "kdPenunjang": {
+    "kode": "0",
+    "nama": ""
+  },
+  "assestmenPel": {
+    "kode": "1",
+    "nama": "Poli spesialis tidak tersedia pada hari sebelumnya"
+  },
+  "eSEP": "True"
+}

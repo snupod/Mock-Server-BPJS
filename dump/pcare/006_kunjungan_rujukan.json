@@ -1,0 +1,61 @@
+{
+  "key": "kunjungan_rujukan",
+  "label": "Rujukan Kunjungan",
+  "method": "GET",
+  "path": "/kunjungan/rujukan/{param}",
+  "response": {
+    "catatan": "",
+    "diag1": {
+      "kdDiag": "A01.1",
+      "nmDiag": "Paratyphoid fever A"
+    },
+    "diag2": null,
+    "diag3": null,
+    "dokter": {
+      "kdDokter": "019",
+      "nmDokter": "dr henny"
+    },
+    "infoDenda": "Anda memasuki masa denda 45 hari jika melakukan rawat inap di FKRTL mulai tanggal : 01-08-2016 sampai tanggal : 15-09-2016",
+    "ketPisa": "Peserta",
+    "nmPst": "HANY TJOA",
+    "noRujukan": "0114U1630316Y000003",
+    "nokaPst": "0001149957551",
+    "pisa": "1",
+    "poli": {
+      "kdPoli": "UGD",
+      "nmPoli": "Unit Gawat Darurat"
+    },
+    "ppk": {
+      "alamat": null,
+      "kc": {
+        "alamat": null,
+        "dati": {
+          "kdDati": "0114",
+          "kdProp": null,
+          "nmDati": "KOTA JAKARTA PUSAT"
+        },
+        "fax": null,
+        "kdKC": "0901",
+        "kdKR": {
+          "alamat": null,
+          "fax": null,
+          "kdKR": "04",
+          "nmKR": "REGIONAL   IV - JAKARTA",
+          "telp": null
+        },
+        "nmKC": "JAKARTA PUSAT",
+        "telp": null
+      },
+      "kdPPK": "0114U163",
+      "nmPPK": "Klinik Cempaka Putih (JST)"
+    },
+    "sex": "L",
+    "tacc": {
+      "alasanTacc": null,
+      "nmTacc": null
+    },
+    "tglKunjungan": "31-07-2016",
+    "tglLahir": "16-06-1970"
+  },
+  "service": "pcare"
+}

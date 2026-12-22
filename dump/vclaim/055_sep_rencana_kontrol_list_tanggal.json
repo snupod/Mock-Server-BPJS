@@ -1,0 +1,29 @@
+{
+  "key": "sep_rencana_kontrol_list_tanggal",
+  "label": "List Rencana Kontrol by Tanggal",
+  "method": "GET",
+  "path": "/RencanaKontrol/ListRencanaKontrol/tglAwal/{parameter1}/tglAkhir/{parameter2}/filter/{parameter3}",
+  "response": {
+    "list": [
+      {
+        "jnsKontrol": "2",
+        "jnsPelayanan": "Rawat Jalan",
+        "kodeDokter": "31479",
+        "nama": "mela handayani",
+        "namaDokter": "Prof.dr.Yulius,SpPD, KGEH",
+        "namaJnsKontrol": "Surat Kontrol",
+        "namaPoliAsal": "PENYAKIT DALAM",
+        "namaPoliTujuan": "PENYAKIT DALAM",
+        "noKartu": "0001882053808",
+        "noSepAsalKontrol": "0301R0111018V000006",
+        "noSuratKontrol": "0301R0110321K000002",
+        "poliAsal": "INT",
+        "poliTujuan": "INT",
+        "tglRencanaKontrol": "2021-03-18",
+        "tglSEP": "2021-03-16",
+        "tglTerbitKontrol": "2021-03-16"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

@@ -1,0 +1,22 @@
+{
+  "list": [
+    {
+      "noSuratKontrol": "0301R0110321K000002",
+      "jnsPelayanan": "Rawat Jalan",
+      "jnsKontrol": "2",
+      "namaJnsKontrol": "Surat Kontrol",
+      "tglRencanaKontrol": "2021-03-18",
+      "tglTerbitKontrol": "2021-03-16",
+      "noSepAsalKontrol": "0301R0111018V000006",
+      "poliAsal": "INT",
+      "namaPoliAsal": "PENYAKIT DALAM",
+      "poliTujuan": "INT",
+      "namaPoliTujuan": "PENYAKIT DALAM",
+      "tglSEP": "2021-03-16",
+      "kodeDokter": "31479",
+      "namaDokter": "Prof.dr.Yulius,SpPD, KGEH",
+      "noKartu": "0001882053808",
+      "nama": "mela handayani"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "key": "ref_spesialistik",
+  "label": "Referensi Spesialistik",
+  "method": "GET",
+  "path": "/referensi/spesialistik",
+  "response": {
+    "list": [
+      {
+        "kode": "11",
+        "nama": "Spesialis Anestesiologi dan Reanimasi"
+      },
+      {
+        "kode": "27",
+        "nama": "Spesialis Forensik"
+      },
+      {
+        "kode": "28",
+        "nama": "Spesialis Onkologi"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

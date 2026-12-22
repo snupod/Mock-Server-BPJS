@@ -1,0 +1,12 @@
+{
+  "key": "status_antrean_farmasi_rs",
+  "label": "Status Antrean Farmasi",
+  "method": "POST",
+  "path": "/rs/farmasi/status",
+  "response": {
+    "keterangan": "Peserta harap menunggu",
+    "kodebooking": "2205020001",
+    "status": "Sedang disiapkan"
+  },
+  "service": "antrean_rs"
+}

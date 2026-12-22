@@ -1,0 +1,11 @@
+{
+  "key": "checkin_antrean_rs",
+  "label": "Check In",
+  "method": "POST",
+  "path": "/rs/checkin",
+  "response": {
+    "message": "Simulasi berhasil",
+    "status": true
+  },
+  "service": "antrean_rs"
+}

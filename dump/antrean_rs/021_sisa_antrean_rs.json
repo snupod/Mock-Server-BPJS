@@ -1,0 +1,12 @@
+{
+  "key": "sisa_antrean_rs",
+  "label": "Sisa Antrean",
+  "method": "POST",
+  "path": "/rs/sisaantrean",
+  "response": {
+    "antreanpanggil": "A20",
+    "sisaantrean": 3,
+    "waktutunggu": 10
+  },
+  "service": "antrean_rs"
+}

@@ -1,0 +1,13 @@
+{
+  "key": "ref_pasien_fp",
+  "label": "Referensi Pasien Finger Print",
+  "method": "GET",
+  "path": "/ref/pasien/fp/identitas/{nik}/noidentitas/{noidentitas}",
+  "response": {
+    "daftarfp": 1,
+    "nik": "6748373747440003",
+    "nomorkartu": "0000000000031",
+    "tgllahir": "2000-04-02"
+  },
+  "service": "antrean_rs"
+}

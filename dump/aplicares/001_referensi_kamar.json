@@ -1,0 +1,19 @@
+{
+  "key": "referensi_kamar",
+  "label": "Referensi Kamar",
+  "method": "GET",
+  "path": "/ref/kelas",
+  "response": {
+    "list": [
+      {
+        "kodekelas": "NON",
+        "namakelas": "-"
+      },
+      {
+        "kodekelas": "VVP",
+        "namakelas": "VVIP"
+      }
+    ]
+  },
+  "service": "aplicares"
+}

@@ -1,0 +1,17 @@
+{
+  "key": "update_ketersediaan_tidur",
+  "label": "Update Ketersediaan Tempat Tidur",
+  "method": "POST",
+  "path": "/bed/update/{kodeppk}",
+  "response": {
+    "kapasitas": "20",
+    "kodekelas": "VIP",
+    "koderuang": "RG01",
+    "namaruang": "Ruang Anggrek VIP",
+    "tersedia": "10",
+    "tersediapria": "0",
+    "tersediapriawanita": "0",
+    "tersediawanita": "0"
+  },
+  "service": "aplicares"
+}

@@ -1,0 +1,19 @@
+{
+  "key": "ref_dokter_pelayanan",
+  "label": "Referensi Dokter DPJP",
+  "method": "GET",
+  "path": "/referensi/dokter/pelayanan/{jnsPelayanan}/tglPelayanan/{tglPelayanan}/Spesialis/{spesialis}",
+  "response": {
+    "list": [
+      {
+        "kode": "31486",
+        "nama": "Satro Jadhit, dr"
+      },
+      {
+        "kode": "31492",
+        "nama": "Satroni Lawa, dr"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

@@ -1,0 +1,19 @@
+{
+  "key": "ref_dokter",
+  "label": "Referensi Dokter",
+  "method": "GET",
+  "path": "/ref/dokter",
+  "response": {
+    "list": [
+      {
+        "kodedokter": 700,
+        "namadokter": "drg. Kusumawati Sukadi, Sp.BM"
+      },
+      {
+        "kodedokter": 854,
+        "namadokter": "Dr. Dr. Noer Rachma, Sp.KFR"
+      }
+    ]
+  },
+  "service": "antrean_rs"
+}

@@ -1,0 +1,49 @@
+{
+  "key": "mcu",
+  "label": "MCU",
+  "method": "GET",
+  "path": "/MCU/kunjungan/{param}",
+  "response": {
+    "count": 1,
+    "list": [
+      {
+        "darahRutinErit": 7,
+        "darahRutinHema": 0,
+        "darahRutinHemo": 0,
+        "darahRutinLaju": 0,
+        "darahRutinLeu": 0,
+        "darahRutinTrom": 0,
+        "funduskopi": null,
+        "fungsiGinjalAsam": 0,
+        "fungsiGinjalCrea": 0,
+        "fungsiGinjalUreum": 0,
+        "fungsiHatiAlbumin": 0,
+        "fungsiHatiGamma": 0,
+        "fungsiHatiProtKual": 0,
+        "fungsiHatiSGOT": 0,
+        "fungsiHatiSGPT": 0,
+        "fungsiJantungABI": 0,
+        "fungsiJantungEKG": null,
+        "fungsiJantungEcho": null,
+        "gulaDarahHbA1c": 0,
+        "gulaDarahPostPrandial": 0,
+        "gulaDarahPuasa": 0,
+        "gulaDarahSewaktu": 0,
+        "kdMCU": 43,
+        "kdProvider": "0114u163",
+        "keterangan": null,
+        "lemakDarahChol": 0,
+        "lemakDarahHDL": 0,
+        "lemakDarahLDL": 0,
+        "lemakDarahTrigli": 0,
+        "noKunjungan": "0114U1630316Y000003",
+        "pemeriksaanLain": null,
+        "radiologiFoto": null,
+        "tekananDarahDiastole": 0,
+        "tekananDarahSistole": 0,
+        "tglPelayanan": "22-03-2016"
+      }
+    ]
+  },
+  "service": "pcare"
+}

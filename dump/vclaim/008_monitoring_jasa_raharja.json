@@ -1,0 +1,63 @@
+{
+  "key": "monitoring_jasa_raharja",
+  "label": "Klaim Jaminan Jasa Raharja",
+  "method": "GET",
+  "path": "/monitoring/JasaRaharja/JnsPelayanan/{jnsPelayanan}/tglMulai/{tglMulai}/tglAkhir/{tglAkhir}",
+  "response": {
+    "jaminan": [
+      {
+        "jasaRaharja": {
+          "biayaDijamin": "100000",
+          "jmlDibayar": "10000",
+          "ketStatusDijamin": "Dijamin",
+          "ketStatusDikirim": "Sukses",
+          "noRegister": "AA-JR-0801",
+          "plafon": "20000000",
+          "resultsJasaRaharja": "Sukses",
+          "tglKejadian": "2018-08-09"
+        },
+        "sep": {
+          "diagnosa": "A00.1",
+          "jnsPelayanan": "2",
+          "noMr": "AA-01-11",
+          "noSEP": "0301R0110818V100085",
+          "peserta": {
+            "nama": "JASA RAHARJA",
+            "noKartu": "0001161271256",
+            "noMR": "AA-01-11"
+          },
+          "poli": "INT",
+          "tglPlgSEP": "2018-08-09",
+          "tglSEP": "2018-08-09"
+        }
+      },
+      {
+        "jasaRaharja": {
+          "biayaDijamin": "100000",
+          "jmlDibayar": "10000",
+          "ketStatusDijamin": "Dijamin",
+          "ketStatusDikirim": "Sukses",
+          "noRegister": "AA-JR-0801",
+          "plafon": "20000000",
+          "resultsJasaRaharja": "Sukses",
+          "tglKejadian": "2018-08-09"
+        },
+        "sep": {
+          "diagnosa": "A00.1",
+          "jnsPelayanan": "2",
+          "noMr": "AA-01-11",
+          "noSEP": "0301R0110818V100185",
+          "peserta": {
+            "nama": "JASA RAHARJA",
+            "noKartu": "0003361271256",
+            "noMR": "AA-01-11"
+          },
+          "poli": "INT",
+          "tglPlgSEP": "2018-08-09",
+          "tglSEP": "2018-08-09"
+        }
+      }
+    ]
+  },
+  "service": "vclaim"
+}

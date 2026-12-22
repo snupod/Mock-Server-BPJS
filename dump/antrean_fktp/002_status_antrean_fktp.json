@@ -1,0 +1,14 @@
+{
+  "key": "status_antrean_fktp",
+  "label": "Status Antrean",
+  "method": "GET",
+  "path": "/antrean/status/{kode_poli}/{tanggalperiksa}",
+  "response": {
+    "antreanpanggil": "A21",
+    "keterangan": "",
+    "namapoli": "Poli Umum",
+    "sisaantrean": 4,
+    "totalantrean": 25
+  },
+  "service": "antrean_fktp"
+}

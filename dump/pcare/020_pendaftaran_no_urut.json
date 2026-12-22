@@ -1,0 +1,66 @@
+{
+  "key": "pendaftaran_no_urut",
+  "label": "Pendaftaran by No Urut",
+  "method": "GET",
+  "path": "/pendaftaran/noUrut/{param1}/tglDaftar/{param2}",
+  "response": {
+    "beratBadan": 0,
+    "diastole": 0,
+    "heartRate": 0,
+    "keluhan": "",
+    "noUrut": "A1",
+    "peserta": {
+      "aktif": true,
+      "asuransi": {
+        "kdAsuransi": "05",
+        "nmAsuransi": "PT ASURANSI SINAR MAS",
+        "noAsuransi": "056M000045274004792a"
+      },
+      "golDarah": "4",
+      "hubunganKeluarga": "Peserta",
+      "jnsKelas": {
+        "kode": "2",
+        "nama": "KELAS II"
+      },
+      "jnsPeserta": {
+        "kode": "13",
+        "nama": "PEGAWAI SWASTA"
+      },
+      "kdProviderGigi": {
+        "kdProvider": "0091G002",
+        "nmProvider": "drg. SRIWIDIASTUTI"
+      },
+      "kdProviderPst": {
+        "kdProvider": "0611U006",
+        "nmProvider": "dr. HESTI WIDYANINGSIH"
+      },
+      "ketAktif": "AKTIF",
+      "nama": "ANDIKA TRI UTARI",
+      "noHP": "",
+      "noKTP": "1674010000",
+      "noKartu": "0000029247423",
+      "sex": "P",
+      "tglAkhirBerlaku": "31-12-2050",
+      "tglLahir": "01-11-1992",
+      "tglMulaiAktif": "12-09-2002"
+    },
+    "poli": {
+      "kdPoli": "001",
+      "nmPoli": "Umum"
+    },
+    "providerPelayanan": {
+      "kdProvider": "1301U007",
+      "nmProvider": "MAULIDA JUNIAR, dr"
+    },
+    "respRate": 0,
+    "sistole": 0,
+    "status": "Sudah dilayani",
+    "tgldaftar": "13-08-2015",
+    "tinggiBadan": 0,
+    "tkp": {
+      "kdTkp": "10",
+      "nmTkp": "RJTP"
+    }
+  },
+  "service": "pcare"
+}

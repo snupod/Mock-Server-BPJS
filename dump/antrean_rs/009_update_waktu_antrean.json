@@ -1,0 +1,11 @@
+{
+  "key": "update_waktu_antrean",
+  "label": "Update Waktu Antrean",
+  "method": "POST",
+  "path": "/antrean/updatewaktu",
+  "response": {
+    "message": "Waktu antrean diperbarui",
+    "taskid": 5
+  },
+  "service": "antrean_rs"
+}

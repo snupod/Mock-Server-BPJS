@@ -1,0 +1,19 @@
+{
+  "key": "jadwal_operasi_pasien_rs",
+  "label": "Jadwal Operasi Pasien",
+  "method": "POST",
+  "path": "/rs/jadwaloperasipasien",
+  "response": {
+    "list": [
+      {
+        "jenistindakan": "Operasi Besar",
+        "kodebooking": "2205020001",
+        "kodepoli": "001",
+        "namapoli": "Bedah",
+        "tanggaloperasi": "2026-12-23",
+        "terlaksana": 0
+      }
+    ]
+  },
+  "service": "antrean_rs"
+}

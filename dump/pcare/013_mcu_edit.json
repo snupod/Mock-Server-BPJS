@@ -1,0 +1,11 @@
+{
+  "key": "mcu_edit",
+  "label": "Edit MCU",
+  "method": "PUT",
+  "path": "/MCU",
+  "response": {
+    "message": "MCU tersimpan (simulasi)",
+    "noMcu": "MCU0123456789"
+  },
+  "service": "pcare"
+}

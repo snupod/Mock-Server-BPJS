@@ -1,0 +1,180 @@
+{
+  "list": [
+    {
+      "No": 1,
+      "NamaPeserta": "ZA*****",
+      "NomorKaPst": "0002078775922",
+      "Alamat": ", KELURAHAN, KECAMATAN, KABUPATEN",
+      "TglSRB": "07/02/2025 00:00:00",
+      "Diagnosa": "K30",
+      "Obat": "Analog Insulin Long Acting inj 100 UI/ml, flexpen 3 ml",
+      "DPJP": "Tenaga Medis 11230",
+      "AsalFaskes": "RSU SERENAPITA"
+    },
+    {
+      "No": 2,
+      "NamaPeserta": "ZA*****",
+      "NomorKaPst": "0002078775922",
+      "Alamat": ", KELURAHAN, KECAMATAN, KABUPATEN",
+      "TglSRB": "07/02/2025 00:00:00",
+      "Diagnosa": "K30",
+      "Obat": "Analog Insulin Long Acting inj 100 UI/ml, flexpen 3 ml",
+      "DPJP": "Tenaga Medis 11230",
+      "AsalFaskes": "RSU SERENAPITA"
+    },
+    {
+      "No": 3,
+      "NamaPeserta": "MUHAMMAD AKBAR",
+      "NomorKaPst": "0002043779758",
+      "Alamat": "PERUM. GRAHA METRO SERANG BLOK C2 NO.11",
+      "TglSRB": "11/02/2025 00:00:00",
+      "Diagnosa": "I12",
+      "Obat": "Amiodaron tab 200 mg",
+      "DPJP": "Tenaga Medis 216825",
+      "AsalFaskes": "RS MITRA JAMBI"
+    },
+    {
+      "No": 4,
+      "NamaPeserta": "MUHAMMAD AKBAR",
+      "NomorKaPst": "0002043779758",
+      "Alamat": "PERUM. GRAHA METRO SERANG BLOK C2 NO.11",
+      "TglSRB": "11/02/2025 00:00:00",
+      "Diagnosa": "I12",
+      "Obat": "Amiodaron tab 200 mg",
+      "DPJP": "Tenaga Medis 216825",
+      "AsalFaskes": "RS MITRA JAMBI"
+    },
+    {
+      "No": 5,
+      "NamaPeserta": "IKMAL MAULANA",
+      "NomorKaPst": "0002035117001",
+      "Alamat": "RANOKETANG ATAS JG III",
+      "TglSRB": "12/02/2025 00:00:00",
+      "Diagnosa": "N20.0",
+      "Obat": "Vitamin B1 (Thiamin HCl) tab 50 mg",
+      "DPJP": "Tenaga Medis 30921",
+      "AsalFaskes": "RSU GUNUNG MARIA TOMOHON"
+    },
+    {
+      "No": 6,
+      "NamaPeserta": "IKMAL MAULANA",
+      "NomorKaPst": "0002035117001",
+      "Alamat": "RANOKETANG ATAS JG III",
+      "TglSRB": "12/02/2025 00:00:00",
+      "Diagnosa": "N20.0",
+      "Obat": "Vitamin B1 (Thiamin HCl) tab 50 mg",
+      "DPJP": "Tenaga Medis 30921",
+      "AsalFaskes": "RSU GUNUNG MARIA TOMOHON"
+    },
+    {
+      "No": 7,
+      "NamaPeserta": "ELI YUSNITA LUBIS",
+      "NomorKaPst": "0002032127111",
+      "Alamat": "Surabaya",
+      "TglSRB": "13/02/2025 00:00:00",
+      "Diagnosa": "A05",
+      "Obat": "Amiodaron tab 200 mg",
+      "DPJP": "Tenaga Medis 536",
+      "AsalFaskes": "RSKIA MAHKOTA BUNDA"
+    },
+    {
+      "No": 8,
+      "NamaPeserta": "ELI YUSNITA LUBIS",
+      "NomorKaPst": "0002032127111",
+      "Alamat": "Surabaya",
+      "TglSRB": "13/02/2025 00:00:00",
+      "Diagnosa": "A05",
+      "Obat": "Amiodaron tab 200 mg",
+      "DPJP": "Tenaga Medis 536",
+      "AsalFaskes": "RSKIA MAHKOTA BUNDA"
+    },
+    {
+      "No": 9,
+      "NamaPeserta": "IKMAL MAULANA",
+      "NomorKaPst": "0002035117001",
+      "Alamat": "Jln. Medan Merdekah",
+      "TglSRB": "17/02/2025 00:00:00",
+      "Diagnosa": "N20.0",
+      "Obat": "Clozapine tab 100 mg",
+      "DPJP": "Tenaga Medis 30921",
+      "AsalFaskes": "RSU GUNUNG MARIA TOMOHON"
+    },
+    {
+      "No": 10,
+      "NamaPeserta": "IKMAL MAULANA",
+      "NomorKaPst": "0002035117001",
+      "Alamat": "Jln. Medan Merdekah",
+      "TglSRB": "17/02/2025 00:00:00",
+      "Diagnosa": "N20.0",
+      "Obat": "Clozapine tab 100 mg",
+      "DPJP": "Tenaga Medis 30921",
+      "AsalFaskes": "RSU GUNUNG MARIA TOMOHON"
+    },
+    {
+      "No": 11,
+      "NamaPeserta": "jalmono",
+      "NomorKaPst": "0002053500557",
+      "Alamat": "test alamaty\n",
+      "TglSRB": "17/02/2025 00:00:00",
+      "Diagnosa": "N17",
+      "Obat": "Glimepirid tab 1 mg, Amitriptilin tab sal 25 mg, Vitamin B1 (Thiamin HCl) tab 50 mg, Vitamin B6 (Piridoksin HCl) tab 10 mg",
+      "DPJP": "Tenaga Medis 15739",
+      "AsalFaskes": "RSU GUNUNG MARIA TOMOHON"
+    },
+    {
+      "No": 12,
+      "NamaPeserta": "jalmono",
+      "NomorKaPst": "0002053500557",
+      "Alamat": "test alamaty\n",
+      "TglSRB": "17/02/2025 00:00:00",
+      "Diagnosa": "N17",
+      "Obat": "Glimepirid tab 1 mg, Amitriptilin tab sal 25 mg, Vitamin B1 (Thiamin HCl) tab 50 mg, Vitamin B6 (Piridoksin HCl) tab 10 mg",
+      "DPJP": "Tenaga Medis 15739",
+      "AsalFaskes": "RSU GUNUNG MARIA TOMOHON"
+    },
+    {
+      "No": 13,
+      "NamaPeserta": "JUDIANTO KURNIAWAN",
+      "NomorKaPst": "0002039292933",
+      "Alamat": "KP BULAKAN RT.06/03 BITUNG JAYA CIKUPA",
+      "TglSRB": "19/02/2025 00:00:00",
+      "Diagnosa": "I12",
+      "Obat": "Amlodipin tab 5 mg",
+      "DPJP": "Tenaga Medis 216825",
+      "AsalFaskes": "RS MITRA JAMBI"
+    },
+    {
+      "No": 14,
+      "NamaPeserta": "JUDIANTO KURNIAWAN",
+      "NomorKaPst": "0002039292933",
+      "Alamat": "KP BULAKAN RT.06/03 BITUNG JAYA CIKUPA",
+      "TglSRB": "19/02/2025 00:00:00",
+      "Diagnosa": "I12",
+      "Obat": "Amlodipin tab 5 mg",
+      "DPJP": "Tenaga Medis 216825",
+      "AsalFaskes": "RS MITRA JAMBI"
+    },
+    {
+      "No": 15,
+      "NamaPeserta": "NURMA M. ALI",
+      "NomorKaPst": "0002048356967",
+      "Alamat": "KP. TEGAL",
+      "TglSRB": "19/02/2025 00:00:00",
+      "Diagnosa": "I12",
+      "Obat": "Amlodipin tab 10 mg, Metformin tab 500 mg",
+      "DPJP": "Tenaga Medis 216825",
+      "AsalFaskes": "RS MITRA JAMBI"
+    },
+    {
+      "No": 16,
+      "NamaPeserta": "NURMA M. ALI",
+      "NomorKaPst": "0002048356967",
+      "Alamat": "KP. TEGAL",
+      "TglSRB": "19/02/2025 00:00:00",
+      "Diagnosa": "I12",
+      "Obat": "Amlodipin tab 10 mg, Metformin tab 500 mg",
+      "DPJP": "Tenaga Medis 216825",
+      "AsalFaskes": "RS MITRA JAMBI"
+    }
+  ]
+}

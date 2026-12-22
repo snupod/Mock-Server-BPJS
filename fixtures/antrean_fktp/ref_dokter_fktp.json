@@ -1,0 +1,16 @@
+{
+  "list": [
+    {
+      "namadokter": "drg. Kusumawati Sukadi, Sp.BM",
+      "kodedokter": 700,
+      "jampraktek": "07:00-12:00",
+      "kapasitas": 100
+    },
+    {
+      "namadokter": "Dr. Dr. Noer Rachma, Sp.KFR",
+      "kodedokter": 854,
+      "jampraktek": "12:00-16:00",
+      "kapasitas": 60
+    }
+  ]
+}

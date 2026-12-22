@@ -1,0 +1,23 @@
+{
+  "key": "sep_rencana_kontrol_dokter",
+  "label": "Jadwal Dokter",
+  "method": "GET",
+  "path": "/RencanaKontrol/JadwalPraktekDokter/JnsKontrol/{parameter1}/KdPoli/{parameter2}/TglRencanaKontrol/{parameter3}",
+  "response": {
+    "list": [
+      {
+        "jadwalPraktek": "16:00 - 18:00",
+        "kapasitas": "12",
+        "kodeDokter": "31528",
+        "namaDokter": "Dr.John Wick"
+      },
+      {
+        "jadwalPraktek": "10:00 - 12:00",
+        "kapasitas": "12",
+        "kodeDokter": "31348",
+        "namaDokter": "Dr. Luffy"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

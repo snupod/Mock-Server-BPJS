@@ -1,0 +1,35 @@
+{
+  "rekap": {
+    "jumlahdata": "2",
+    "totalbiayapengajuan": "35646930",
+    "totalbiayasetuju": "0",
+    "listsep": [
+      {
+        "nosepapotek": "1801A00104190000002",
+        "nosepaasal": "1801R0010419V000001",
+        "nokartu": "0000000000044",
+        "namapeserta": "AGUSMA",
+        "noresep": "00001",
+        "jnsobat": "Obat Kemoterapi",
+        "tglpelayanan": "2019-04-04",
+        "biayapengajuan": "35646930",
+        "biayasetuju": "0"
+      },
+      {
+        "nosepapotek": "1801A00104190000003",
+        "nosepaasal": "1801R0010419V000001",
+        "nokartu": "0000000000044",
+        "namapeserta": "AGUSMA",
+        "noresep": "00002",
+        "jnsobat": "Obat Kemoterapi",
+        "tglpelayanan": "2019-04-04",
+        "biayapengajuan": "0",
+        "biayasetuju": "0"
+      }
+    ]
+  },
+  "metaData": {
+    "code": "200",
+    "message": "Ok"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "key": "sep_rujukan_lastsep",
+  "label": "Cari SEP Terakhir by No Rujukan",
+  "method": "GET",
+  "path": "/Rujukan/lastsep/norujukan/{parameter}",
+  "response": {
+    "assestmenPel": {
+      "kode": "1",
+      "nama": "Poli spesialis tidak tersedia pada hari sebelumnya"
+    },
+    "catatan": "testinsert RJ",
+    "cob": "0",
+    "diagnosa": "Respiratory tuberculosis, bacteriologically and histologically confirmed",
+    "dpjp": {
+      "kdDPJP": "34050",
+      "nmDPJP": "tapS,XXXryoShR..PaBDd"
+    },
+    "eSEP": "True",
+    "flagProcedure": {
+      "kode": "0",
+      "nama": "Prosedur tidak berkelanjutan"
+    },
+    "jnsPelayanan": "Rawat Jalan",
+    "katarak": "0",
+    "kdPenunjang": {
+      "kode": "0",
+      "nama": ""
+    },
+    "kdStatusKecelakaan": "0",
+    "kelasRawat": "Kelas 3",
+    "klsRawat": {
+      "klsRawatHak": "3",
+      "klsRawatNaik": null,
+      "pembiayaan": null,
+      "penanggungJawab": null
+    },
+    "kontrol": {
+      "kdDokter": "34050",
+      "nmDokter": "tapS,XXXryoShR..PaBDd",
+      "noSurat": "0301R0010323K000008"
+    },
+    "lokasiKejadian": {
+      "kdKab": null,
+      "kdKec": null,
+      "kdProp": null,
+      "ketKejadian": null,
+      "lokasi": null,
+      "tglKejadian": null
+    },
+    "nmstatusKecelakaan": "Bukan Kecelakaan",
+    "noRujukan": "0050B1070223P000004",
+    "noSep": "0301R0010323V000039",
+    "penjamin": null,
+    "peserta": {
+      "asuransi": null,
+      "hakKelas": "Kelas 3",
+      "jnsPeserta": "PBI (APBN)",
+      "kelamin": "P",
+      "nama": "ARSTNUU",
+      "noKartu": "0002802875185",
+      "noMr": "MR5185",
+      "tglLahir": "1944-02-24"
+    },
+    "poli": "PENYAKIT DALAM",
+    "poliEksekutif": "0",
+    "tglSep": "2023-03-30",
+    "tujuanKunj": {
+      "kode": "2",
+      "nama": "Konsul Dokter"
+    }
+  },
+  "service": "vclaim"
+}

@@ -1,0 +1,19 @@
+{
+  "key": "ref_obatprb",
+  "label": "Referensi Obat PRB",
+  "method": "GET",
+  "path": "/referensi/obatprb/{param}",
+  "response": {
+    "list": [
+      {
+        "kode": "00019100017",
+        "nama": "Analog Insulin Long Acting inj 100 UI/ml"
+      },
+      {
+        "kode": "00012300016",
+        "nama": "Analog Insulin Mix Acting inj 100 UI/ml"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

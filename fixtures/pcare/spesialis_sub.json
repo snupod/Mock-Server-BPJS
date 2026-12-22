@@ -1,0 +1,15 @@
+{
+  "count": 2,
+  "list": [
+    {
+      "kdSubSpesialis": "26",
+      "nmSubSpesialis": "Anak",
+      "kdPoliRujuk": "ANA"
+    },
+    {
+      "kdSubSpesialis": "27",
+      "nmSubSpesialis": "Anak Alergi Imunologi",
+      "kdPoliRujuk": "027"
+    }
+  ]
+}

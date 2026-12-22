@@ -1,0 +1,10 @@
+{
+  "key": "rujukan_jumlah_sep",
+  "label": "Jumlah SEP Rujukan",
+  "method": "GET",
+  "path": "/Rujukan/JumlahSEP/{jenisRujukan}/{noRujukan}",
+  "response": {
+    "jumlahSEP": "1"
+  },
+  "service": "vclaim"
+}

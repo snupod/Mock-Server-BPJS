@@ -1,0 +1,16 @@
+{
+  "list": [
+    {
+      "nmpoli": "AKUPUNTUR MEDIK",
+      "nmsubspesialis": "AKUPUNTUR MEDIK",
+      "kdsubspesialis": "AKP",
+      "kdpoli": "AKP"
+    },
+    {
+      "nmpoli": "ANAK",
+      "nmsubspesialis": "ANAK ALERGI IMUNOLOGI",
+      "kdsubspesialis": "027",
+      "kdpoli": "ANA"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "key": "batal_antrean",
+  "label": "Batal Antrean",
+  "method": "POST",
+  "path": "/antrean/batal",
+  "response": {
+    "keterangan": "Terjadi perubahan jadwal dokter, silahkan daftar kembali",
+    "kodebooking": "16032021A001"
+  },
+  "service": "antrean_rs"
+}

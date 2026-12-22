@@ -1,0 +1,4360 @@
+{
+  "generated": "2026-12-22T18:52:50.557Z",
+  "services": {
+    "vclaim": {
+      "label": "VClaim",
+      "prefixes": [
+        "/vclaim-rest",
+        "/vclaim-rest-dev",
+        "/vclaim-rest-2.0",
+        "/new-vclaim-rest"
+      ],
+      "endpoints": [
+        {
+          "key": "lpk_insert",
+          "label": "Insert LPK",
+          "method": "POST",
+          "path": "/LPK/insert",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body LPK",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "lpk_update",
+          "label": "Update LPK",
+          "method": "PUT",
+          "path": "/LPK/update",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body LPK",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "lpk_delete",
+          "label": "Delete LPK",
+          "method": "DELETE",
+          "path": "/LPK/delete",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body LPK",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "lpk_data",
+          "label": "Data Lembar Pengajuan Klaim",
+          "method": "GET",
+          "path": "/LPK/TglMasuk/{tglMasuk}/JnsPelayanan/{jnsPelayanan}",
+          "params": [
+            {
+              "name": "tglMasuk",
+              "type": "text",
+              "placeholder": "Tanggal Masuk (yyyy-MM-dd)",
+              "default": ""
+            },
+            {
+              "name": "jnsPelayanan",
+              "type": "text",
+              "placeholder": "Jenis Pelayanan (1=Inap, 2=Jalan)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "monitoring_kunjungan",
+          "label": "Data Kunjungan",
+          "method": "GET",
+          "path": "/Monitoring/Kunjungan/Tanggal/{tanggal}/JnsPelayanan/{jnsPelayanan}",
+          "params": [
+            {
+              "name": "tanggal",
+              "type": "text",
+              "placeholder": "Tanggal (yyyy-MM-dd)",
+              "default": ""
+            },
+            {
+              "name": "jnsPelayanan",
+              "type": "text",
+              "placeholder": "Jenis Pelayanan (1=Inap, 2=Jalan)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "monitoring_klaim",
+          "label": "Data Klaim",
+          "method": "GET",
+          "path": "/Monitoring/Klaim/Tanggal/{tglPulang}/JnsPelayanan/{jnsPelayanan}/Status/{status}",
+          "params": [
+            {
+              "name": "tglPulang",
+              "type": "text",
+              "placeholder": "Tanggal Pulang (yyyy-MM-dd)",
+              "default": ""
+            },
+            {
+              "name": "jnsPelayanan",
+              "type": "text",
+              "placeholder": "Jenis Pelayanan (1=Inap, 2=Jalan)",
+              "default": ""
+            },
+            {
+              "name": "status",
+              "type": "text",
+              "placeholder": "Status Klaim (1=Proses, 2=Pending, 3=Klaim)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "monitoring_histori",
+          "label": "Histori Pelayanan Peserta",
+          "method": "GET",
+          "path": "/monitoring/HistoriPelayanan/NoKartu/{noKartu}/tglMulai/{tglMulai}/tglAkhir/{tglAkhir}",
+          "params": [
+            {
+              "name": "noKartu",
+              "type": "text",
+              "placeholder": "Nomor Kartu Peserta",
+              "default": ""
+            },
+            {
+              "name": "tglMulai",
+              "type": "text",
+              "placeholder": "Tanggal Mulai (yyyy-MM-dd)",
+              "default": ""
+            },
+            {
+              "name": "tglAkhir",
+              "type": "text",
+              "placeholder": "Tanggal Akhir (yyyy-MM-dd)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "monitoring_jasa_raharja",
+          "label": "Klaim Jaminan Jasa Raharja",
+          "method": "GET",
+          "path": "/monitoring/JasaRaharja/JnsPelayanan/{jnsPelayanan}/tglMulai/{tglMulai}/tglAkhir/{tglAkhir}",
+          "params": [
+            {
+              "name": "jnsPelayanan",
+              "type": "text",
+              "placeholder": "Jenis Pelayanan (1=Inap, 2=Jalan)",
+              "default": ""
+            },
+            {
+              "name": "tglMulai",
+              "type": "text",
+              "placeholder": "Tanggal Mulai (yyyy-MM-dd)",
+              "default": ""
+            },
+            {
+              "name": "tglAkhir",
+              "type": "text",
+              "placeholder": "Tanggal Akhir (yyyy-MM-dd)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "peserta_kartu",
+          "label": "Peserta by No Kartu",
+          "method": "GET",
+          "path": "/Peserta/nokartu/{noKartu}/tglSEP/{tglSEP}",
+          "params": [
+            {
+              "name": "noKartu",
+              "type": "text",
+              "placeholder": "Nomor Kartu Peserta",
+              "default": ""
+            },
+            {
+              "name": "tglSEP",
+              "type": "text",
+              "placeholder": "Tanggal SEP (yyyy-MM-dd)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "peserta_nik",
+          "label": "Peserta by NIK",
+          "method": "GET",
+          "path": "/Peserta/nik/{nik}/tglSEP/{tglSEP}",
+          "params": [
+            {
+              "name": "nik",
+              "type": "text",
+              "placeholder": "NIK Peserta",
+              "default": ""
+            },
+            {
+              "name": "tglSEP",
+              "type": "text",
+              "placeholder": "Tanggal SEP (yyyy-MM-dd)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "prb_insert",
+          "label": "Insert PRB",
+          "method": "POST",
+          "path": "/PRB/insert",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body PRB",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "prb_update",
+          "label": "Update PRB",
+          "method": "PUT",
+          "path": "/PRB/Update",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body PRB",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "prb_delete",
+          "label": "Delete PRB",
+          "method": "DELETE",
+          "path": "/PRB/Delete",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body PRB",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "prb_cari_srb",
+          "label": "Cari PRB by SRB",
+          "method": "GET",
+          "path": "/prb/{noSrb}/nosep/{noSep}",
+          "params": [
+            {
+              "name": "noSrb",
+              "type": "text",
+              "placeholder": "Nomor SRB",
+              "default": ""
+            },
+            {
+              "name": "noSep",
+              "type": "text",
+              "placeholder": "Nomor SEP",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "prb_cari_tanggal",
+          "label": "Cari PRB by Tanggal",
+          "method": "GET",
+          "path": "/prb/tglMulai/{tglMulai}/tglAkhir/{tglAkhir}",
+          "params": [
+            {
+              "name": "tglMulai",
+              "type": "text",
+              "placeholder": "Tanggal Mulai (yyyy-MM-dd)",
+              "default": ""
+            },
+            {
+              "name": "tglAkhir",
+              "type": "text",
+              "placeholder": "Tanggal Akhir (yyyy-MM-dd)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "prb_potensi",
+          "label": "Rekap Potensi PRB",
+          "method": "GET",
+          "path": "/prbpotensi/tahun/{tahun}/bulan/{bulan}",
+          "params": [
+            {
+              "name": "tahun",
+              "type": "text",
+              "placeholder": "Tahun (yyyy)",
+              "default": ""
+            },
+            {
+              "name": "bulan",
+              "type": "text",
+              "placeholder": "Bulan (01-12)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_diagnosa",
+          "label": "Referensi Diagnosa",
+          "method": "GET",
+          "path": "/referensi/diagnosa/{param}",
+          "params": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Kode atau Nama Diagnosa",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_poli",
+          "label": "Referensi Poli",
+          "method": "GET",
+          "path": "/referensi/poli/{param}",
+          "params": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Kode atau Nama Poli",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_faskes",
+          "label": "Referensi Faskes",
+          "method": "GET",
+          "path": "/referensi/faskes/{param1}/{param2}",
+          "params": [
+            {
+              "name": "param1",
+              "type": "text",
+              "placeholder": "Nama atau Kode Faskes",
+              "default": ""
+            },
+            {
+              "name": "param2",
+              "type": "text",
+              "placeholder": "Jenis Faskes (1=Faskes 1, 2=Faskes 2)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_dokter_pelayanan",
+          "label": "Referensi Dokter DPJP",
+          "method": "GET",
+          "path": "/referensi/dokter/pelayanan/{jnsPelayanan}/tglPelayanan/{tglPelayanan}/Spesialis/{spesialis}",
+          "params": [
+            {
+              "name": "jnsPelayanan",
+              "type": "text",
+              "placeholder": "Jenis Pelayanan (1=Inap, 2=Jalan)",
+              "default": ""
+            },
+            {
+              "name": "tglPelayanan",
+              "type": "text",
+              "placeholder": "Tanggal Pelayanan (yyyy-MM-dd)",
+              "default": ""
+            },
+            {
+              "name": "spesialis",
+              "type": "text",
+              "placeholder": "Kode Spesialis/Subspesialis",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_propinsi",
+          "label": "Referensi Propinsi",
+          "method": "GET",
+          "path": "/referensi/propinsi",
+          "params": [],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_kabupaten",
+          "label": "Referensi Kabupaten",
+          "method": "GET",
+          "path": "/referensi/kabupaten/propinsi/{kodePropinsi}",
+          "params": [
+            {
+              "name": "kodePropinsi",
+              "type": "text",
+              "placeholder": "Kode Propinsi",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_kecamatan",
+          "label": "Referensi Kecamatan",
+          "method": "GET",
+          "path": "/referensi/kecamatan/kabupaten/{kodeKabupaten}",
+          "params": [
+            {
+              "name": "kodeKabupaten",
+              "type": "text",
+              "placeholder": "Kode Kabupaten",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_diagnosaprb",
+          "label": "Referensi Diagnosa PRB",
+          "method": "GET",
+          "path": "/referensi/diagnosaprb",
+          "params": [],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_obatprb",
+          "label": "Referensi Obat PRB",
+          "method": "GET",
+          "path": "/referensi/obatprb/{param}",
+          "params": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Nama Obat Generik",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_procedure",
+          "label": "Referensi Procedure",
+          "method": "GET",
+          "path": "/referensi/procedure/{param}",
+          "params": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Nama atau Kode Procedure",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_kelasrawat",
+          "label": "Referensi Kelas Rawat",
+          "method": "GET",
+          "path": "/referensi/kelasrawat",
+          "params": [],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_dokter",
+          "label": "Referensi Dokter",
+          "method": "GET",
+          "path": "/referensi/dokter/{param}",
+          "params": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Nama Dokter/DPJP",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_spesialistik",
+          "label": "Referensi Spesialistik",
+          "method": "GET",
+          "path": "/referensi/spesialistik",
+          "params": [],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_ruangrawat",
+          "label": "Referensi Ruang Rawat",
+          "method": "GET",
+          "path": "/referensi/ruangrawat",
+          "params": [],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_insert",
+          "label": "Insert SEP",
+          "method": "POST",
+          "path": "/SEP/insert",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body SEP",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep_update",
+          "label": "Update SEP",
+          "method": "POST",
+          "path": "/SEP/update",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body SEP",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep_delete",
+          "label": "Delete SEP",
+          "method": "DELETE",
+          "path": "/SEP/delete",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body SEP",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep_cari",
+          "label": "Cari SEP",
+          "method": "GET",
+          "path": "/SEP/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor SEP Peserta (19 digit)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_insert_20",
+          "label": "Insert SEP 2.0",
+          "method": "POST",
+          "path": "/SEP/2.0/insert",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body SEP 2.0",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep_update_20",
+          "label": "Update SEP 2.0",
+          "method": "POST",
+          "path": "/SEP/2.0/update",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body SEP 2.0",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep_delete_20",
+          "label": "Delete SEP 2.0",
+          "method": "POST",
+          "path": "/SEP/2.0/delete",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body SEP 2.0",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep_internal",
+          "label": "Data SEP Internal",
+          "method": "GET",
+          "path": "/SEP/Internal/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor SEP (19 digit)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_internal_delete",
+          "label": "Hapus SEP Internal",
+          "method": "POST",
+          "path": "/SEP/Internal/delete",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep_rujukan_lastsep",
+          "label": "Cari SEP Terakhir by No Rujukan",
+          "method": "GET",
+          "path": "/Rujukan/lastsep/norujukan/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor Rujukan",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_cari_by_kartu",
+          "label": "Cari SEP by No Kartu",
+          "method": "GET",
+          "path": "/Peserta/nokartu/{parameter1}/tglSEP/{parameter2}",
+          "params": [
+            {
+              "name": "parameter1",
+              "type": "text",
+              "placeholder": "Nomor Kartu Peserta",
+              "default": ""
+            },
+            {
+              "name": "parameter2",
+              "type": "text",
+              "placeholder": "Tanggal SEP (yyyy-MM-dd)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_cari_by_nik",
+          "label": "Cari SEP by NIK",
+          "method": "GET",
+          "path": "/Peserta/nik/{parameter1}/tglSEP/{parameter2}",
+          "params": [
+            {
+              "name": "parameter1",
+              "type": "text",
+              "placeholder": "NIK Peserta",
+              "default": ""
+            },
+            {
+              "name": "parameter2",
+              "type": "text",
+              "placeholder": "Tanggal SEP (yyyy-MM-dd)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_rujukan_insert",
+          "label": "Insert Rujukan",
+          "method": "POST",
+          "path": "/Rujukan/insert",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body rujukan",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep_rujukan_update",
+          "label": "Update Rujukan",
+          "method": "PUT",
+          "path": "/Rujukan/update",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body rujukan",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep_rujukan_delete",
+          "label": "Delete Rujukan",
+          "method": "DELETE",
+          "path": "/Rujukan/delete",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body rujukan",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep_rujukan_cari",
+          "label": "Cari Rujukan by No",
+          "method": "GET",
+          "path": "/Rujukan/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor Rujukan",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_rujukan_rs",
+          "label": "Cari Rujukan by No (RS)",
+          "method": "GET",
+          "path": "/Rujukan/RS/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor Rujukan",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_rujukan_peserta",
+          "label": "Cari Rujukan by No Kartu (PCare)",
+          "method": "GET",
+          "path": "/Rujukan/Peserta/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor Kartu",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_rujukan_rs_peserta",
+          "label": "Cari Rujukan by No Kartu (RS)",
+          "method": "GET",
+          "path": "/Rujukan/RS/Peserta/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor Kartu",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_rujukan_list_peserta",
+          "label": "Cari Rujukan List by No Kartu",
+          "method": "GET",
+          "path": "/Rujukan/List/Peserta/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor Kartu",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_rujukan_rs_list_peserta",
+          "label": "Cari Rujukan List by No Kartu (RS)",
+          "method": "GET",
+          "path": "/Rujukan/RS/List/Peserta/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor Kartu",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_rencana_kontrol",
+          "label": "Rencana Kontrol",
+          "method": "GET",
+          "path": "/RencanaKontrol/nosep/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor SEP Peserta",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_rencana_kontrol_surat",
+          "label": "Data Nomor Surat Kontrol",
+          "method": "GET",
+          "path": "/RencanaKontrol/noSuratKontrol/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor Surat Kontrol",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_rencana_kontrol_list",
+          "label": "List Rencana Kontrol",
+          "method": "GET",
+          "path": "/RencanaKontrol/ListRencanaKontrol/bulan/{parameter1}/tahun/{parameter2}/nokartu/{parameter3}/filter/{parameter4}",
+          "params": [
+            {
+              "name": "parameter1",
+              "type": "text",
+              "placeholder": "Bulan (01-12)",
+              "default": ""
+            },
+            {
+              "name": "parameter2",
+              "type": "text",
+              "placeholder": "Tahun (yyyy)",
+              "default": ""
+            },
+            {
+              "name": "parameter3",
+              "type": "text",
+              "placeholder": "Nomor Kartu",
+              "default": ""
+            },
+            {
+              "name": "parameter4",
+              "type": "text",
+              "placeholder": "Filter (1: tanggal entri, 2: tanggal rencana kontrol)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_rencana_kontrol_list_tanggal",
+          "label": "List Rencana Kontrol by Tanggal",
+          "method": "GET",
+          "path": "/RencanaKontrol/ListRencanaKontrol/tglAwal/{parameter1}/tglAkhir/{parameter2}/filter/{parameter3}",
+          "params": [
+            {
+              "name": "parameter1",
+              "type": "text",
+              "placeholder": "Tanggal Awal (yyyy-MM-dd)",
+              "default": ""
+            },
+            {
+              "name": "parameter2",
+              "type": "text",
+              "placeholder": "Tanggal Akhir (yyyy-MM-dd)",
+              "default": ""
+            },
+            {
+              "name": "parameter3",
+              "type": "text",
+              "placeholder": "Filter (1: tanggal entri, 2: tanggal rencana kontrol)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_rencana_kontrol_spesialistik",
+          "label": "List Spesialistik",
+          "method": "GET",
+          "path": "/RencanaKontrol/ListSpesialistik/JnsKontrol/{parameter1}/nomor/{parameter2}/TglRencanaKontrol/{parameter3}",
+          "params": [
+            {
+              "name": "parameter1",
+              "type": "text",
+              "placeholder": "Jenis kontrol (1: SPRI, 2: Rencana Kontrol)",
+              "default": ""
+            },
+            {
+              "name": "parameter2",
+              "type": "text",
+              "placeholder": "Nomor (kartu atau SEP)",
+              "default": ""
+            },
+            {
+              "name": "parameter3",
+              "type": "text",
+              "placeholder": "Tanggal rencana kontrol (yyyy-MM-dd)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_rencana_kontrol_dokter",
+          "label": "Jadwal Dokter",
+          "method": "GET",
+          "path": "/RencanaKontrol/JadwalPraktekDokter/JnsKontrol/{parameter1}/KdPoli/{parameter2}/TglRencanaKontrol/{parameter3}",
+          "params": [
+            {
+              "name": "parameter1",
+              "type": "text",
+              "placeholder": "Jenis kontrol (1: SPRI, 2: Rencana Kontrol)",
+              "default": ""
+            },
+            {
+              "name": "parameter2",
+              "type": "text",
+              "placeholder": "Kode poli",
+              "default": ""
+            },
+            {
+              "name": "parameter3",
+              "type": "text",
+              "placeholder": "Tanggal rencana kontrol (yyyy-MM-dd)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_fingerprint",
+          "label": "Get Finger Print",
+          "method": "GET",
+          "path": "/SEP/FingerPrint/Peserta/{parameter1}/TglPelayanan/{parameter2}",
+          "params": [
+            {
+              "name": "parameter1",
+              "type": "text",
+              "placeholder": "Nomor Kartu",
+              "default": ""
+            },
+            {
+              "name": "parameter2",
+              "type": "text",
+              "placeholder": "Tanggal Pelayanan (yyyy-MM-dd)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_fingerprint_list",
+          "label": "Get List Finger Print",
+          "method": "GET",
+          "path": "/SEP/FingerPrint/List/Peserta/TglPelayanan/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor Kartu/Tanggal (format: nomorkartu|tanggal)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_fingerprint_random",
+          "label": "Get Random Question",
+          "method": "GET",
+          "path": "/SEP/FingerPrint/randomquestion/faskesterdaftar/nokapst/{parameter1}/tglsep/{parameter2}",
+          "params": [
+            {
+              "name": "parameter1",
+              "type": "text",
+              "placeholder": "No Kapst",
+              "default": ""
+            },
+            {
+              "name": "parameter2",
+              "type": "text",
+              "placeholder": "Tanggal SEP (yyyy-MM-dd)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_fingerprint_answer",
+          "label": "Post Random Answer",
+          "method": "POST",
+          "path": "/SEP/FingerPrint/randomanswer",
+          "params": [],
+          "body": [
+            {
+              "name": "noKartu",
+              "type": "text",
+              "placeholder": "Nomor Kartu",
+              "default": ""
+            },
+            {
+              "name": "tglSep",
+              "type": "text",
+              "placeholder": "Tanggal SEP (yyyy-MM-dd)",
+              "default": ""
+            },
+            {
+              "name": "jnsPel",
+              "type": "text",
+              "placeholder": "Jenis pelayanan (1=Inap, 2=Jalan)",
+              "default": ""
+            },
+            {
+              "name": "jawaban",
+              "type": "text",
+              "placeholder": "Jawaban pertanyaan",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep_suplesi",
+          "label": "Potensi SEP Suplesi",
+          "method": "GET",
+          "path": "/sep/JasaRaharja/Suplesi/{parameter1}/tglPelayanan/{parameter2}",
+          "params": [
+            {
+              "name": "parameter1",
+              "type": "text",
+              "placeholder": "Nomor Rujukan",
+              "default": ""
+            },
+            {
+              "name": "parameter2",
+              "type": "text",
+              "placeholder": "Tanggal Pelayanan (yyyy-MM-dd)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_kll_induk",
+          "label": "SEP KLL Induk",
+          "method": "GET",
+          "path": "/sep/KllInduk/List/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor Rujukan",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_pengajuan",
+          "label": "Pengajuan SEP",
+          "method": "POST",
+          "path": "/Sep/pengajuanSEP",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body pengajuan",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep_aproval",
+          "label": "Aproval Pengajuan SEP",
+          "method": "POST",
+          "path": "/Sep/aprovalSEP",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body aproval",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep_persetujuan_list",
+          "label": "List Data Persetujuan SEP",
+          "method": "GET",
+          "path": "/Sep/persetujuanSEP/list/bulan/{parameter1}/tahun/{parameter2}",
+          "params": [
+            {
+              "name": "parameter1",
+              "type": "text",
+              "placeholder": "Bulan (01-12)",
+              "default": ""
+            },
+            {
+              "name": "parameter2",
+              "type": "text",
+              "placeholder": "Tahun (yyyy)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_updtglplg",
+          "label": "Update Tgl Pulang SEP",
+          "method": "POST",
+          "path": "/Sep/updtglplg",
+          "params": [],
+          "body": [
+            {
+              "name": "noSep",
+              "type": "text",
+              "placeholder": "Nomor SEP",
+              "default": ""
+            },
+            {
+              "name": "tglPlg",
+              "type": "text",
+              "placeholder": "Tanggal Pulang (yyyy-MM-dd hh:mm:ss)",
+              "default": ""
+            },
+            {
+              "name": "ppkPelayanan",
+              "type": "text",
+              "placeholder": "PPK Pelayanan SEP",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep_updtglplg_20",
+          "label": "Update Tgl Pulang SEP 2.0",
+          "method": "POST",
+          "path": "/SEP/2.0/updtglplg",
+          "params": [],
+          "body": [
+            {
+              "name": "noSep",
+              "type": "text",
+              "placeholder": "Nomor SEP",
+              "default": ""
+            },
+            {
+              "name": "tglPulang",
+              "type": "text",
+              "placeholder": "Tanggal Pulang (yyyy-MM-dd)",
+              "default": ""
+            },
+            {
+              "name": "noLPManual",
+              "type": "text",
+              "placeholder": "Diisi jika SEPnya adalah KLL",
+              "default": ""
+            },
+            {
+              "name": "user",
+              "type": "text",
+              "placeholder": "User",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep_cbg",
+          "label": "SEP & Inacbg",
+          "method": "GET",
+          "path": "/sep/cbg/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor SEP (19 digit)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "rencana_kontrol_v2_insert",
+          "label": "Insert Rencana Kontrol V2",
+          "method": "POST",
+          "path": "/RencanaKontrol/v2/Insert",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body Rencana Kontrol v2",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "rencana_kontrol_v2_update",
+          "label": "Update Rencana Kontrol V2",
+          "method": "PUT",
+          "path": "/RencanaKontrol/v2/Update",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body Rencana Kontrol v2",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "rujukan_list_spesialistik",
+          "label": "List Spesialistik Rujukan",
+          "method": "GET",
+          "path": "/Rujukan/ListSpesialistik/PPKRujukan/{kodePpk}/TglRujukan/{tanggal}",
+          "params": [
+            {
+              "name": "kodePpk",
+              "type": "text",
+              "placeholder": "Kode PPK Rujukan (8 digit)",
+              "default": ""
+            },
+            {
+              "name": "tanggal",
+              "type": "text",
+              "placeholder": "Tanggal Rujukan (yyyy-MM-dd)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "rujukan_list_sarana",
+          "label": "List Sarana Rujukan",
+          "method": "GET",
+          "path": "/Rujukan/ListSarana/PPKRujukan/{kodePpk}",
+          "params": [
+            {
+              "name": "kodePpk",
+              "type": "text",
+              "placeholder": "Kode PPK Rujukan (8 digit)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "rujukan_keluar_detail",
+          "label": "Rujukan Keluar by Nomor",
+          "method": "GET",
+          "path": "/Rujukan/Keluar/{nomorRujukan}",
+          "params": [
+            {
+              "name": "nomorRujukan",
+              "type": "text",
+              "placeholder": "Nomor Rujukan",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "rujukan_jumlah_sep",
+          "label": "Jumlah SEP Rujukan",
+          "method": "GET",
+          "path": "/Rujukan/JumlahSEP/{jenisRujukan}/{noRujukan}",
+          "params": [
+            {
+              "name": "jenisRujukan",
+              "type": "text",
+              "placeholder": "Jenis Rujukan (1=FKTP, 2=FKRTL)",
+              "default": ""
+            },
+            {
+              "name": "noRujukan",
+              "type": "text",
+              "placeholder": "No Rujukan",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "sep_updtglplg_list",
+          "label": "List Update Tgl Pulang",
+          "method": "GET",
+          "path": "/Sep/updtglplg/list/bulan/{bulan}/tahun/{tahun}/{filter}",
+          "params": [
+            {
+              "name": "bulan",
+              "type": "text",
+              "placeholder": "Bulan (1-12)",
+              "default": ""
+            },
+            {
+              "name": "tahun",
+              "type": "text",
+              "placeholder": "Tahun (yyyy)",
+              "default": ""
+            },
+            {
+              "name": "filter",
+              "type": "text",
+              "placeholder": "Filter (kosongkan untuk semua)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        }
+      ]
+    },
+    "antrean_rs": {
+      "label": "Antrean RS",
+      "prefixes": [
+        "/antreanrs",
+        "/antreanrs_dev"
+      ],
+      "endpoints": [
+        {
+          "key": "ref_poli",
+          "label": "Referensi Poli",
+          "method": "GET",
+          "path": "/ref/poli",
+          "params": [],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_dokter",
+          "label": "Referensi Dokter",
+          "method": "GET",
+          "path": "/ref/dokter",
+          "params": [],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "jadwal_dokter",
+          "label": "Referensi Jadwal Dokter",
+          "method": "GET",
+          "path": "/jadwaldokter/kodepoli/{kodepoli}/tanggal/{tanggal}",
+          "params": [
+            {
+              "name": "kodepoli",
+              "type": "text",
+              "placeholder": "Kode Poli (misal: ANA)",
+              "default": ""
+            },
+            {
+              "name": "tanggal",
+              "type": "text",
+              "placeholder": "Tanggal (YYYY-MM-DD)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_poli_fp",
+          "label": "Referensi Poli Finger Print",
+          "method": "GET",
+          "path": "/ref/poli/fp",
+          "params": [],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "ref_pasien_fp",
+          "label": "Referensi Pasien Finger Print",
+          "method": "GET",
+          "path": "/ref/pasien/fp/identitas/{nik}/noidentitas/{noidentitas}",
+          "params": [
+            {
+              "name": "nik",
+              "type": "text",
+              "placeholder": "NIK",
+              "default": ""
+            },
+            {
+              "name": "noidentitas",
+              "type": "text",
+              "placeholder": "No Identitas",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "update_jadwal_dokter",
+          "label": "Update Jadwal Dokter",
+          "method": "POST",
+          "path": "/jadwaldokter/updatejadwaldokter",
+          "params": [],
+          "body": [
+            {
+              "name": "kodepoli",
+              "type": "text",
+              "placeholder": "Kode Poli BPJS",
+              "default": ""
+            },
+            {
+              "name": "kodesubspesialis",
+              "type": "text",
+              "placeholder": "Kode Subspesialis BPJS",
+              "default": ""
+            },
+            {
+              "name": "kodedokter",
+              "type": "number",
+              "placeholder": "Kode Dokter BPJS",
+              "default": ""
+            },
+            {
+              "name": "jadwal",
+              "type": "json",
+              "placeholder": "Array jadwal",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "tambah_antrean",
+          "label": "Tambah Antrean",
+          "method": "POST",
+          "path": "/antrean/add",
+          "params": [],
+          "body": [
+            {
+              "name": "kodebooking",
+              "type": "text",
+              "placeholder": "Kode Booking Unik",
+              "default": ""
+            },
+            {
+              "name": "jenispasien",
+              "type": "text",
+              "placeholder": "JKN / NON JKN",
+              "default": "JKN"
+            },
+            {
+              "name": "nomorkartu",
+              "type": "text",
+              "placeholder": "No Kartu BPJS (kosongkan jika NON JKN)",
+              "default": ""
+            },
+            {
+              "name": "nik",
+              "type": "text",
+              "placeholder": "NIK Pasien",
+              "default": ""
+            },
+            {
+              "name": "nohp",
+              "type": "text",
+              "placeholder": "No HP Pasien",
+              "default": ""
+            },
+            {
+              "name": "kodepoli",
+              "type": "text",
+              "placeholder": "Kode Subspesialis BPJS",
+              "default": ""
+            },
+            {
+              "name": "namapoli",
+              "type": "text",
+              "placeholder": "Nama Poli",
+              "default": ""
+            },
+            {
+              "name": "pasienbaru",
+              "type": "number",
+              "placeholder": "1 (Ya) / 0 (Tidak)",
+              "default": "1"
+            },
+            {
+              "name": "norm",
+              "type": "text",
+              "placeholder": "No Rekam Medis",
+              "default": ""
+            },
+            {
+              "name": "tanggalperiksa",
+              "type": "text",
+              "placeholder": "Tanggal Periksa (YYYY-MM-DD)",
+              "default": ""
+            },
+            {
+              "name": "kodedokter",
+              "type": "number",
+              "placeholder": "Kode Dokter BPJS",
+              "default": ""
+            },
+            {
+              "name": "namadokter",
+              "type": "text",
+              "placeholder": "Nama Dokter",
+              "default": ""
+            },
+            {
+              "name": "jampraktek",
+              "type": "text",
+              "placeholder": "Jam Praktek Dokter",
+              "default": ""
+            },
+            {
+              "name": "jeniskunjungan",
+              "type": "number",
+              "placeholder": "1 (Rujukan FKTP), 2 (Rujukan Internal), 3 (Kontrol), 4 (Rujukan Antar RS)",
+              "default": "1"
+            },
+            {
+              "name": "nomorreferensi",
+              "type": "text",
+              "placeholder": "No Rujukan/Kontrol JKN",
+              "default": ""
+            },
+            {
+              "name": "nomorantrean",
+              "type": "text",
+              "placeholder": "Nomor Antrean",
+              "default": ""
+            },
+            {
+              "name": "angkaantrean",
+              "type": "number",
+              "placeholder": "Angka Antrean",
+              "default": "1"
+            },
+            {
+              "name": "estimasidilayani",
+              "type": "number",
+              "placeholder": "Estimasi Dilayani (milliseconds)",
+              "default": ""
+            },
+            {
+              "name": "sisakuotajkn",
+              "type": "number",
+              "placeholder": "Sisa Kuota JKN",
+              "default": ""
+            },
+            {
+              "name": "kuotajkn",
+              "type": "number",
+              "placeholder": "Kuota JKN",
+              "default": ""
+            },
+            {
+              "name": "sisakuotanonjkn",
+              "type": "number",
+              "placeholder": "Sisa Kuota Non JKN",
+              "default": ""
+            },
+            {
+              "name": "kuotanonjkn",
+              "type": "number",
+              "placeholder": "Kuota Non JKN",
+              "default": ""
+            },
+            {
+              "name": "keterangan",
+              "type": "text",
+              "placeholder": "Informasi untuk Pasien",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "tambah_antrean_farmasi",
+          "label": "Tambah Antrean Farmasi",
+          "method": "POST",
+          "path": "/antrean/farmasi/add",
+          "params": [],
+          "body": [
+            {
+              "name": "kodebooking",
+              "type": "text",
+              "placeholder": "Kode Booking",
+              "default": ""
+            },
+            {
+              "name": "jenisresep",
+              "type": "text",
+              "placeholder": "racikan / non racikan",
+              "default": "racikan"
+            },
+            {
+              "name": "nomorantrean",
+              "type": "number",
+              "placeholder": "Nomor Antrean",
+              "default": "1"
+            },
+            {
+              "name": "keterangan",
+              "type": "text",
+              "placeholder": "Keterangan",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "update_waktu_antrean",
+          "label": "Update Waktu Antrean",
+          "method": "POST",
+          "path": "/antrean/updatewaktu",
+          "params": [],
+          "body": [
+            {
+              "name": "kodebooking",
+              "type": "text",
+              "placeholder": "Kode Booking",
+              "default": ""
+            },
+            {
+              "name": "taskid",
+              "type": "number",
+              "placeholder": "1-99 (lihat catatan di dokumentasi)",
+              "default": "1"
+            },
+            {
+              "name": "waktu",
+              "type": "number",
+              "placeholder": "Waktu dalam milliseconds",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "batal_antrean",
+          "label": "Batal Antrean",
+          "method": "POST",
+          "path": "/antrean/batal",
+          "params": [],
+          "body": [
+            {
+              "name": "kodebooking",
+              "type": "text",
+              "placeholder": "Kode Booking",
+              "default": ""
+            },
+            {
+              "name": "keterangan",
+              "type": "text",
+              "placeholder": "Alasan Pembatalan",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "list_waktu_task",
+          "label": "List Waktu Task Id",
+          "method": "POST",
+          "path": "/antrean/getlisttask",
+          "params": [],
+          "body": [
+            {
+              "name": "kodebooking",
+              "type": "text",
+              "placeholder": "Kode Booking",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "dashboard_per_tanggal",
+          "label": "Dashboard Per Tanggal",
+          "method": "GET",
+          "path": "/dashboard/waktutunggu/tanggal/{tanggal}/waktu/{waktu}",
+          "params": [
+            {
+              "name": "tanggal",
+              "type": "text",
+              "placeholder": "Tanggal (YYYY-MM-DD)",
+              "default": ""
+            },
+            {
+              "name": "waktu",
+              "type": "text",
+              "placeholder": "rs atau server",
+              "default": "rs"
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "dashboard_per_bulan",
+          "label": "Dashboard Per Bulan",
+          "method": "GET",
+          "path": "/dashboard/waktutunggu/bulan/{bulan}/tahun/{tahun}/waktu/{waktu}",
+          "params": [
+            {
+              "name": "bulan",
+              "type": "text",
+              "placeholder": "Bulan (01-12)",
+              "default": ""
+            },
+            {
+              "name": "tahun",
+              "type": "text",
+              "placeholder": "Tahun (YYYY)",
+              "default": ""
+            },
+            {
+              "name": "waktu",
+              "type": "text",
+              "placeholder": "rs atau server",
+              "default": "rs"
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "antrean_per_tanggal",
+          "label": "Antrean Per Tanggal",
+          "method": "GET",
+          "path": "/antrean/pendaftaran/tanggal/{tanggal}",
+          "params": [
+            {
+              "name": "tanggal",
+              "type": "text",
+              "placeholder": "Tanggal (YYYY-MM-DD)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "antrean_per_kode_booking",
+          "label": "Antrean Per Kode Booking",
+          "method": "GET",
+          "path": "/antrean/pendaftaran/kodebooking/{kodebooking}",
+          "params": [
+            {
+              "name": "kodebooking",
+              "type": "text",
+              "placeholder": "Kode Booking",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "antrean_belum_dilayani",
+          "label": "Antrean Belum Dilayani",
+          "method": "GET",
+          "path": "/antrean/pendaftaran/aktif",
+          "params": [],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "antrean_belum_dilayani_detail",
+          "label": "Antrean Belum Dilayani Detail",
+          "method": "GET",
+          "path": "/antrean/pendaftaran/kodepoli/{kodepoli}/kodedokter/{kodedokter}/hari/{hari}/jampraktek/{jampraktek}",
+          "params": [
+            {
+              "name": "kodepoli",
+              "type": "text",
+              "placeholder": "Kode Poli",
+              "default": ""
+            },
+            {
+              "name": "kodedokter",
+              "type": "number",
+              "placeholder": "Kode Dokter",
+              "default": ""
+            },
+            {
+              "name": "hari",
+              "type": "number",
+              "placeholder": "1-8 (1=Mon, 2=Tue, ..., 8=National Holiday)",
+              "default": ""
+            },
+            {
+              "name": "jampraktek",
+              "type": "text",
+              "placeholder": "Jam Praktek",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "token_rs",
+          "label": "Token",
+          "method": "GET",
+          "path": "/rs/token",
+          "params": [],
+          "body": [],
+          "headers": [
+            "x-username",
+            "x-password"
+          ]
+        },
+        {
+          "key": "status_antrean_rs",
+          "label": "Status Antrean",
+          "method": "POST",
+          "path": "/rs/status",
+          "params": [],
+          "body": [
+            {
+              "name": "kodepoli",
+              "type": "text",
+              "placeholder": "Kode Subspesialis BPJS",
+              "default": ""
+            },
+            {
+              "name": "kodedokter",
+              "type": "number",
+              "placeholder": "Kode Dokter BPJS",
+              "default": ""
+            },
+            {
+              "name": "tanggalperiksa",
+              "type": "text",
+              "placeholder": "Tanggal Rencana Berobat (YYYY-MM-DD)",
+              "default": ""
+            },
+            {
+              "name": "jampraktek",
+              "type": "text",
+              "placeholder": "Jam Praktek Dokter",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "ambil_antrean_rs",
+          "label": "Ambil Antrean",
+          "method": "POST",
+          "path": "/rs/antrean",
+          "params": [],
+          "body": [
+            {
+              "name": "nomorkartu",
+              "type": "text",
+              "placeholder": "No Kartu BPJS (kosongkan jika NON JKN)",
+              "default": ""
+            },
+            {
+              "name": "nik",
+              "type": "text",
+              "placeholder": "NIK Pasien",
+              "default": ""
+            },
+            {
+              "name": "nohp",
+              "type": "text",
+              "placeholder": "No HP Pasien",
+              "default": ""
+            },
+            {
+              "name": "kodepoli",
+              "type": "text",
+              "placeholder": "Kode Subspesialis BPJS",
+              "default": ""
+            },
+            {
+              "name": "norm",
+              "type": "text",
+              "placeholder": "No Rekam Medis",
+              "default": ""
+            },
+            {
+              "name": "tanggalperiksa",
+              "type": "text",
+              "placeholder": "Tanggal Periksa (YYYY-MM-DD)",
+              "default": ""
+            },
+            {
+              "name": "kodedokter",
+              "type": "number",
+              "placeholder": "Kode Dokter BPJS",
+              "default": ""
+            },
+            {
+              "name": "jampraktek",
+              "type": "text",
+              "placeholder": "Jam Praktek",
+              "default": ""
+            },
+            {
+              "name": "jeniskunjungan",
+              "type": "number",
+              "placeholder": "1-4",
+              "default": "1"
+            },
+            {
+              "name": "nomorreferensi",
+              "type": "text",
+              "placeholder": "No Rujukan (kosongkan jika NON JKN)",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sisa_antrean_rs",
+          "label": "Sisa Antrean",
+          "method": "POST",
+          "path": "/rs/sisaantrean",
+          "params": [],
+          "body": [
+            {
+              "name": "kodebooking",
+              "type": "text",
+              "placeholder": "Kode Booking",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "batal_antrean_rs",
+          "label": "Batal Antrean",
+          "method": "POST",
+          "path": "/rs/batal",
+          "params": [],
+          "body": [
+            {
+              "name": "kodebooking",
+              "type": "text",
+              "placeholder": "Kode Booking",
+              "default": ""
+            },
+            {
+              "name": "keterangan",
+              "type": "text",
+              "placeholder": "Alasan Pembatalan",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "checkin_antrean_rs",
+          "label": "Check In",
+          "method": "POST",
+          "path": "/rs/checkin",
+          "params": [],
+          "body": [
+            {
+              "name": "kodebooking",
+              "type": "text",
+              "placeholder": "Kode Booking",
+              "default": ""
+            },
+            {
+              "name": "waktu",
+              "type": "number",
+              "placeholder": "Waktu Check-in (milliseconds)",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "info_pasien_baru_rs",
+          "label": "Info Pasien Baru",
+          "method": "POST",
+          "path": "/rs/pasienbaru",
+          "params": [],
+          "body": [
+            {
+              "name": "nomorkartu",
+              "type": "text",
+              "placeholder": "No Kartu Pasien JKN",
+              "default": ""
+            },
+            {
+              "name": "nik",
+              "type": "text",
+              "placeholder": "NIK Pasien",
+              "default": ""
+            },
+            {
+              "name": "nomorkk",
+              "type": "text",
+              "placeholder": "No KK Pasien",
+              "default": ""
+            },
+            {
+              "name": "nama",
+              "type": "text",
+              "placeholder": "Nama Pasien",
+              "default": ""
+            },
+            {
+              "name": "jeniskelamin",
+              "type": "text",
+              "placeholder": "Jenis Kelamin",
+              "default": ""
+            },
+            {
+              "name": "tanggallahir",
+              "type": "text",
+              "placeholder": "Tanggal Lahir (YYYY-MM-DD)",
+              "default": ""
+            },
+            {
+              "name": "nohp",
+              "type": "text",
+              "placeholder": "No HP Pasien",
+              "default": ""
+            },
+            {
+              "name": "alamat",
+              "type": "text",
+              "placeholder": "Alamat Pasien",
+              "default": ""
+            },
+            {
+              "name": "kodeprop",
+              "type": "text",
+              "placeholder": "Kode Propinsi BPJS",
+              "default": ""
+            },
+            {
+              "name": "namaprop",
+              "type": "text",
+              "placeholder": "Nama Propinsi",
+              "default": ""
+            },
+            {
+              "name": "kodedati2",
+              "type": "text",
+              "placeholder": "Kode Kota/Kab BPJS",
+              "default": ""
+            },
+            {
+              "name": "namadati2",
+              "type": "text",
+              "placeholder": "Nama Kota/Kab",
+              "default": ""
+            },
+            {
+              "name": "kodekec",
+              "type": "text",
+              "placeholder": "Kode Kecamatan BPJS",
+              "default": ""
+            },
+            {
+              "name": "namakec",
+              "type": "text",
+              "placeholder": "Nama Kecamatan",
+              "default": ""
+            },
+            {
+              "name": "kodekel",
+              "type": "text",
+              "placeholder": "Kode Kelurahan BPJS",
+              "default": ""
+            },
+            {
+              "name": "namakel",
+              "type": "text",
+              "placeholder": "Nama Kelurahan",
+              "default": ""
+            },
+            {
+              "name": "rw",
+              "type": "text",
+              "placeholder": "No RT",
+              "default": ""
+            },
+            {
+              "name": "rt",
+              "type": "text",
+              "placeholder": "No RW",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "jadwal_operasi_rs",
+          "label": "Jadwal Operasi RS",
+          "method": "POST",
+          "path": "/rs/jadwaloperasi",
+          "params": [],
+          "body": [
+            {
+              "name": "tanggalawal",
+              "type": "text",
+              "placeholder": "Tanggal Awal (YYYY-MM-DD)",
+              "default": ""
+            },
+            {
+              "name": "tanggalakhir",
+              "type": "text",
+              "placeholder": "Tanggal Akhir (YYYY-MM-DD)",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "jadwal_operasi_pasien_rs",
+          "label": "Jadwal Operasi Pasien",
+          "method": "POST",
+          "path": "/rs/jadwaloperasipasien",
+          "params": [],
+          "body": [
+            {
+              "name": "nopeserta",
+              "type": "text",
+              "placeholder": "No Kartu Pasien JKN",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "ambil_antrean_farmasi_rs",
+          "label": "Ambil Antrean Farmasi",
+          "method": "POST",
+          "path": "/rs/farmasi/ambil",
+          "params": [],
+          "body": [
+            {
+              "name": "kodebooking",
+              "type": "text",
+              "placeholder": "Kode Booking",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "status_antrean_farmasi_rs",
+          "label": "Status Antrean Farmasi",
+          "method": "POST",
+          "path": "/rs/farmasi/status",
+          "params": [],
+          "body": [
+            {
+              "name": "kodebooking",
+              "type": "text",
+              "placeholder": "Kode Booking",
+              "default": ""
+            }
+          ],
+          "headers": []
+        }
+      ]
+    },
+    "antrean_fktp": {
+      "label": "Antrean FKTP",
+      "prefixes": [
+        "/antreanfktp",
+        "/antreanfktp_dev"
+      ],
+      "endpoints": [
+        {
+          "key": "token_fktp",
+          "label": "Token",
+          "method": "GET",
+          "path": "/auth",
+          "params": [],
+          "body": [],
+          "headers": [
+            "x-username",
+            "x-password"
+          ]
+        },
+        {
+          "key": "status_antrean_fktp",
+          "label": "Status Antrean",
+          "method": "GET",
+          "path": "/antrean/status/{kode_poli}/{tanggalperiksa}",
+          "params": [
+            {
+              "name": "kode_poli",
+              "type": "text",
+              "placeholder": "Kode Poli (misal: 001)",
+              "default": ""
+            },
+            {
+              "name": "tanggalperiksa",
+              "type": "text",
+              "placeholder": "Tanggal (YYYY-MM-DD)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": [
+            "x-token",
+            "x-username"
+          ]
+        },
+        {
+          "key": "ambil_antrean_fktp",
+          "label": "Ambil Antrean",
+          "method": "POST",
+          "path": "/antrean",
+          "params": [],
+          "body": [
+            {
+              "name": "nomorkartu",
+              "type": "text",
+              "placeholder": "No Kartu BPJS (kosongkan jika NON JKN)",
+              "default": ""
+            },
+            {
+              "name": "nik",
+              "type": "text",
+              "placeholder": "NIK Pasien",
+              "default": ""
+            },
+            {
+              "name": "nohp",
+              "type": "text",
+              "placeholder": "No HP Pasien",
+              "default": ""
+            },
+            {
+              "name": "kodepoli",
+              "type": "text",
+              "placeholder": "Kode Poli",
+              "default": ""
+            },
+            {
+              "name": "namapoli",
+              "type": "text",
+              "placeholder": "Nama Poli",
+              "default": ""
+            },
+            {
+              "name": "norm",
+              "type": "text",
+              "placeholder": "No Rekam Medis",
+              "default": ""
+            },
+            {
+              "name": "tanggalperiksa",
+              "type": "text",
+              "placeholder": "Tanggal Periksa (YYYY-MM-DD)",
+              "default": ""
+            },
+            {
+              "name": "kodedokter",
+              "type": "number",
+              "placeholder": "Kode Dokter",
+              "default": ""
+            },
+            {
+              "name": "namadokter",
+              "type": "text",
+              "placeholder": "Nama Dokter",
+              "default": ""
+            },
+            {
+              "name": "jampraktek",
+              "type": "text",
+              "placeholder": "Jam Praktek",
+              "default": ""
+            },
+            {
+              "name": "nomorantrean",
+              "type": "text",
+              "placeholder": "Nomor Antrean",
+              "default": ""
+            },
+            {
+              "name": "angkaantrean",
+              "type": "number",
+              "placeholder": "Angka Antrean",
+              "default": ""
+            },
+            {
+              "name": "keterangan",
+              "type": "text",
+              "placeholder": "Keterangan",
+              "default": ""
+            }
+          ],
+          "headers": [
+            "x-token",
+            "x-username"
+          ]
+        },
+        {
+          "key": "sisa_antrean_fktp",
+          "label": "Sisa Antrean",
+          "method": "GET",
+          "path": "/antrean/sisapeserta/{nomorkartu}/{kode_poli}/{tanggalperiksa}",
+          "params": [
+            {
+              "name": "nomorkartu",
+              "type": "text",
+              "placeholder": "Nomor Kartu",
+              "default": ""
+            },
+            {
+              "name": "kode_poli",
+              "type": "text",
+              "placeholder": "Kode Poli",
+              "default": ""
+            },
+            {
+              "name": "tanggalperiksa",
+              "type": "text",
+              "placeholder": "Tanggal (YYYY-MM-DD)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": [
+            "x-token",
+            "x-username"
+          ]
+        },
+        {
+          "key": "pasien_baru_fktp",
+          "label": "Pasien Baru",
+          "method": "POST",
+          "path": "/peserta",
+          "params": [],
+          "body": [
+            {
+              "name": "nomorkartu",
+              "type": "text",
+              "placeholder": "No Kartu",
+              "default": ""
+            },
+            {
+              "name": "nik",
+              "type": "text",
+              "placeholder": "NIK",
+              "default": ""
+            },
+            {
+              "name": "nomorkk",
+              "type": "text",
+              "placeholder": "No KK",
+              "default": ""
+            },
+            {
+              "name": "nama",
+              "type": "text",
+              "placeholder": "Nama",
+              "default": ""
+            },
+            {
+              "name": "jeniskelamin",
+              "type": "text",
+              "placeholder": "Jenis Kelamin (L/P)",
+              "default": ""
+            },
+            {
+              "name": "tanggallahir",
+              "type": "text",
+              "placeholder": "Tanggal Lahir (YYYY-MM-DD)",
+              "default": ""
+            },
+            {
+              "name": "alamat",
+              "type": "text",
+              "placeholder": "Alamat",
+              "default": ""
+            },
+            {
+              "name": "kodeprop",
+              "type": "text",
+              "placeholder": "Kode Propinsi",
+              "default": ""
+            },
+            {
+              "name": "namaprop",
+              "type": "text",
+              "placeholder": "Nama Propinsi",
+              "default": ""
+            },
+            {
+              "name": "kodedati2",
+              "type": "text",
+              "placeholder": "Kode Dati 2",
+              "default": ""
+            },
+            {
+              "name": "namadati2",
+              "type": "text",
+              "placeholder": "Nama Dati 2",
+              "default": ""
+            },
+            {
+              "name": "kodekec",
+              "type": "text",
+              "placeholder": "Kode Kecamatan",
+              "default": ""
+            },
+            {
+              "name": "namakec",
+              "type": "text",
+              "placeholder": "Nama Kecamatan",
+              "default": ""
+            },
+            {
+              "name": "kodekel",
+              "type": "text",
+              "placeholder": "Kode Kelurahan",
+              "default": ""
+            },
+            {
+              "name": "namakel",
+              "type": "text",
+              "placeholder": "Nama Kelurahan",
+              "default": ""
+            },
+            {
+              "name": "rw",
+              "type": "text",
+              "placeholder": "RW",
+              "default": ""
+            },
+            {
+              "name": "rt",
+              "type": "text",
+              "placeholder": "RT",
+              "default": ""
+            }
+          ],
+          "headers": [
+            "x-token",
+            "x-username"
+          ]
+        },
+        {
+          "key": "batal_antrean_fktp",
+          "label": "Batal Antrean",
+          "method": "PUT",
+          "path": "/antrean/batal",
+          "params": [],
+          "body": [
+            {
+              "name": "nomorkartu",
+              "type": "text",
+              "placeholder": "No Kartu",
+              "default": ""
+            },
+            {
+              "name": "kodepoli",
+              "type": "text",
+              "placeholder": "Kode Poli",
+              "default": ""
+            },
+            {
+              "name": "tanggalperiksa",
+              "type": "text",
+              "placeholder": "Tanggal Periksa (YYYY-MM-DD)",
+              "default": ""
+            },
+            {
+              "name": "keterangan",
+              "type": "text",
+              "placeholder": "Keterangan",
+              "default": ""
+            }
+          ],
+          "headers": [
+            "x-token",
+            "x-username"
+          ]
+        },
+        {
+          "key": "ref_poli_fktp",
+          "label": "Referensi Poli",
+          "method": "GET",
+          "path": "/ref/poli/tanggal/{tanggal}",
+          "params": [
+            {
+              "name": "tanggal",
+              "type": "text",
+              "placeholder": "Tanggal (YYYY-MM-DD)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": [
+            "x-cons-id",
+            "x-timestamp",
+            "x-signature",
+            "user_key"
+          ]
+        },
+        {
+          "key": "ref_dokter_fktp",
+          "label": "Referensi Dokter",
+          "method": "GET",
+          "path": "/ref/dokter/kodepoli/{kodepoli}/tanggal/{tanggal}",
+          "params": [
+            {
+              "name": "kodepoli",
+              "type": "text",
+              "placeholder": "Kode Poli",
+              "default": ""
+            },
+            {
+              "name": "tanggal",
+              "type": "text",
+              "placeholder": "Tanggal (YYYY-MM-DD)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": [
+            "x-cons-id",
+            "x-timestamp",
+            "x-signature",
+            "user_key"
+          ]
+        },
+        {
+          "key": "tambah_antrean_fktp",
+          "label": "Tambah Antrean",
+          "method": "POST",
+          "path": "/antrean/add",
+          "params": [],
+          "body": [
+            {
+              "name": "nomorkartu",
+              "type": "text",
+              "placeholder": "No Kartu BPJS",
+              "default": ""
+            },
+            {
+              "name": "nik",
+              "type": "text",
+              "placeholder": "NIK Pasien",
+              "default": ""
+            },
+            {
+              "name": "nohp",
+              "type": "text",
+              "placeholder": "No HP Pasien",
+              "default": ""
+            },
+            {
+              "name": "kodepoli",
+              "type": "text",
+              "placeholder": "Kode Poli",
+              "default": ""
+            },
+            {
+              "name": "namapoli",
+              "type": "text",
+              "placeholder": "Nama Poli",
+              "default": ""
+            },
+            {
+              "name": "norm",
+              "type": "text",
+              "placeholder": "No Rekam Medis",
+              "default": ""
+            },
+            {
+              "name": "tanggalperiksa",
+              "type": "text",
+              "placeholder": "Tanggal Periksa (YYYY-MM-DD)",
+              "default": ""
+            },
+            {
+              "name": "kodedokter",
+              "type": "number",
+              "placeholder": "Kode Dokter",
+              "default": ""
+            },
+            {
+              "name": "namadokter",
+              "type": "text",
+              "placeholder": "Nama Dokter",
+              "default": ""
+            },
+            {
+              "name": "jampraktek",
+              "type": "text",
+              "placeholder": "Jam Praktek",
+              "default": ""
+            },
+            {
+              "name": "nomorantrean",
+              "type": "text",
+              "placeholder": "Nomor Antrean",
+              "default": ""
+            },
+            {
+              "name": "angkaantrean",
+              "type": "number",
+              "placeholder": "Angka Antrean",
+              "default": ""
+            },
+            {
+              "name": "keterangan",
+              "type": "text",
+              "placeholder": "Keterangan",
+              "default": ""
+            }
+          ],
+          "headers": [
+            "x-token",
+            "x-username"
+          ]
+        },
+        {
+          "key": "panggil_antrean_fktp",
+          "label": "Panggil Antrean",
+          "method": "POST",
+          "path": "/antrean/panggil",
+          "params": [],
+          "body": [
+            {
+              "name": "tanggalperiksa",
+              "type": "text",
+              "placeholder": "Tanggal Periksa (YYYY-MM-DD)",
+              "default": ""
+            },
+            {
+              "name": "kodepoli",
+              "type": "text",
+              "placeholder": "Kode Poli",
+              "default": ""
+            },
+            {
+              "name": "nomorkartu",
+              "type": "text",
+              "placeholder": "No Kartu",
+              "default": ""
+            },
+            {
+              "name": "status",
+              "type": "number",
+              "placeholder": "Status (1=Hadir, 2=Tidak Hadir)",
+              "default": "1"
+            },
+            {
+              "name": "waktu",
+              "type": "number",
+              "placeholder": "Waktu (timestamp ms)",
+              "default": ""
+            }
+          ],
+          "headers": [
+            "x-cons-id",
+            "x-timestamp",
+            "x-signature",
+            "user_key"
+          ]
+        },
+        {
+          "key": "batal_antrean_new_fktp",
+          "label": "Batal Antrean New",
+          "method": "POST",
+          "path": "/antrean/batal",
+          "params": [],
+          "body": [
+            {
+              "name": "nomorkartu",
+              "type": "text",
+              "placeholder": "No Kartu",
+              "default": ""
+            },
+            {
+              "name": "kodepoli",
+              "type": "text",
+              "placeholder": "Kode Poli",
+              "default": ""
+            },
+            {
+              "name": "tanggalperiksa",
+              "type": "text",
+              "placeholder": "Tanggal Periksa (YYYY-MM-DD)",
+              "default": ""
+            }
+          ],
+          "headers": [
+            "x-token",
+            "x-username"
+          ]
+        }
+      ]
+    },
+    "apotek": {
+      "label": "Apotek",
+      "prefixes": [
+        "/apotek-rest",
+        "/apotek-rest-dev"
+      ],
+      "endpoints": [
+        {
+          "key": "dpho",
+          "label": "DPHO",
+          "method": "GET",
+          "path": "/referensi/dpho",
+          "params": [],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "poli_obat",
+          "label": "Poli",
+          "method": "GET",
+          "path": "/referensi/poli/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Kode atau Nama Poli",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "faskes",
+          "label": "Fasilitas Kesehatan",
+          "method": "GET",
+          "path": "/referensi/ppk/{parameter1}/{parameter2}",
+          "params": [
+            {
+              "name": "parameter1",
+              "type": "text",
+              "placeholder": "Jenis Faskes (1 atau 2)",
+              "default": ""
+            },
+            {
+              "name": "parameter2",
+              "type": "text",
+              "placeholder": "Nama Faskes",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "setting_ppk",
+          "label": "Setting Apotek",
+          "method": "GET",
+          "path": "/referensi/settingppk/read/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Kode Apotek",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "spesialistik",
+          "label": "Spesialistik",
+          "method": "GET",
+          "path": "/referensi/spesialistik",
+          "params": [],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "obat",
+          "label": "Obat",
+          "method": "GET",
+          "path": "/referensi/obat/{parameter1}/{parameter2}/{parameter3}",
+          "params": [
+            {
+              "name": "parameter1",
+              "type": "text",
+              "placeholder": "Kode Jenis Obat",
+              "default": ""
+            },
+            {
+              "name": "parameter2",
+              "type": "text",
+              "placeholder": "Tgl Resep (YYYY-MM-DD)",
+              "default": ""
+            },
+            {
+              "name": "parameter3",
+              "type": "text",
+              "placeholder": "Filter Pencarian",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "obat_non_racikan",
+          "label": "Penyimpanan Obat Non Racikan",
+          "method": "POST",
+          "path": "/obatnonracikan/v3/insert",
+          "params": [],
+          "body": [
+            {
+              "name": "NOSJP",
+              "type": "text",
+              "placeholder": "No SJP",
+              "default": ""
+            },
+            {
+              "name": "NORESEP",
+              "type": "text",
+              "placeholder": "No Resep",
+              "default": ""
+            },
+            {
+              "name": "KDOBT",
+              "type": "text",
+              "placeholder": "Kode Obat",
+              "default": ""
+            },
+            {
+              "name": "NMOBAT",
+              "type": "text",
+              "placeholder": "Nama Obat",
+              "default": ""
+            },
+            {
+              "name": "SIGNA1OBT",
+              "type": "number",
+              "placeholder": "Signa 1",
+              "default": ""
+            },
+            {
+              "name": "SIGNA2OBT",
+              "type": "number",
+              "placeholder": "Signa 2",
+              "default": ""
+            },
+            {
+              "name": "JMLOBT",
+              "type": "number",
+              "placeholder": "Jumlah Obat",
+              "default": ""
+            },
+            {
+              "name": "JHO",
+              "type": "number",
+              "placeholder": "Jumlah Hari Obat",
+              "default": ""
+            },
+            {
+              "name": "CatKhsObt",
+              "type": "text",
+              "placeholder": "Catatan Khusus Obat",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "obat_racikan",
+          "label": "Penyimpanan Obat Racikan",
+          "method": "POST",
+          "path": "/obatracikan/v3/insert",
+          "params": [],
+          "body": [
+            {
+              "name": "NOSJP",
+              "type": "text",
+              "placeholder": "No SJP",
+              "default": ""
+            },
+            {
+              "name": "NORESEP",
+              "type": "text",
+              "placeholder": "No Resep",
+              "default": ""
+            },
+            {
+              "name": "JNSROBT",
+              "type": "text",
+              "placeholder": "Jenis Racikan (R.01)",
+              "default": ""
+            },
+            {
+              "name": "KDOBT",
+              "type": "text",
+              "placeholder": "Kode Obat",
+              "default": ""
+            },
+            {
+              "name": "NMOBAT",
+              "type": "text",
+              "placeholder": "Nama Obat",
+              "default": ""
+            },
+            {
+              "name": "SIGNA1OBT",
+              "type": "number",
+              "placeholder": "Signa 1",
+              "default": ""
+            },
+            {
+              "name": "SIGNA2OBT",
+              "type": "number",
+              "placeholder": "Signa 2",
+              "default": ""
+            },
+            {
+              "name": "PERMINTAAN",
+              "type": "number",
+              "placeholder": "Permintaan",
+              "default": ""
+            },
+            {
+              "name": "JMLOBT",
+              "type": "number",
+              "placeholder": "Jumlah Obat",
+              "default": ""
+            },
+            {
+              "name": "JHO",
+              "type": "number",
+              "placeholder": "Jumlah Hari Obat",
+              "default": ""
+            },
+            {
+              "name": "CatKhsObt",
+              "type": "text",
+              "placeholder": "Catatan Khusus Obat",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "update_stok_obat",
+          "label": "Update Stok Obat",
+          "method": "POST",
+          "path": "/UpdateStokObat/updatestok",
+          "params": [],
+          "body": [
+            {
+              "name": "KDOBAT",
+              "type": "text",
+              "placeholder": "Kode Obat",
+              "default": ""
+            },
+            {
+              "name": "STOK",
+              "type": "number",
+              "placeholder": "Stok",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "hapus_pelayanan_obat",
+          "label": "Hapus Pelayanan Obat",
+          "method": "DELETE",
+          "path": "/pelayanan/obat/hapus/",
+          "params": [],
+          "body": [
+            {
+              "name": "nosepapotek",
+              "type": "text",
+              "placeholder": "No SEP Apotek",
+              "default": ""
+            },
+            {
+              "name": "noresep",
+              "type": "text",
+              "placeholder": "No Resep",
+              "default": ""
+            },
+            {
+              "name": "kodeobat",
+              "type": "text",
+              "placeholder": "Kode Obat",
+              "default": ""
+            },
+            {
+              "name": "tipeobat",
+              "type": "text",
+              "placeholder": "Tipe Obat (N/P)",
+              "default": "N"
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "daftar_pelayanan_obat",
+          "label": "Daftar Pelayanan Obat",
+          "method": "GET",
+          "path": "/obat/daftar/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor Kunjungan/SEP",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "riwayat_pelayanan_obat",
+          "label": "Riwayat Pelayanan Obat",
+          "method": "GET",
+          "path": "/riwayatobat/{parameter1}/{parameter2}/{parameter3}",
+          "params": [
+            {
+              "name": "parameter1",
+              "type": "text",
+              "placeholder": "Tgl Awal (YYYY-MM-DD)",
+              "default": ""
+            },
+            {
+              "name": "parameter2",
+              "type": "text",
+              "placeholder": "Tgl Akhir (YYYY-MM-DD)",
+              "default": ""
+            },
+            {
+              "name": "parameter3",
+              "type": "text",
+              "placeholder": "No Kartu",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "simpan_resep",
+          "label": "Simpan Resep",
+          "method": "POST",
+          "path": "/sjpresep/v3/insert",
+          "params": [],
+          "body": [
+            {
+              "name": "TGLSJP",
+              "type": "text",
+              "placeholder": "Tgl SJP (YYYY-MM-DD HH:MM:SS)",
+              "default": ""
+            },
+            {
+              "name": "REFASALSJP",
+              "type": "text",
+              "placeholder": "Ref Asal SJP",
+              "default": ""
+            },
+            {
+              "name": "POLIRSP",
+              "type": "text",
+              "placeholder": "Poli RS",
+              "default": ""
+            },
+            {
+              "name": "KDJNSOBAT",
+              "type": "text",
+              "placeholder": "Jns Obat (1. PRB, 2. Kronis, 3. Kemoterapi)",
+              "default": ""
+            },
+            {
+              "name": "NORESEP",
+              "type": "text",
+              "placeholder": "No Resep",
+              "default": ""
+            },
+            {
+              "name": "IDUSERSJP",
+              "type": "text",
+              "placeholder": "ID User SJP",
+              "default": ""
+            },
+            {
+              "name": "TGLRSP",
+              "type": "text",
+              "placeholder": "Tgl RSP (YYYY-MM-DD HH:MM:SS)",
+              "default": ""
+            },
+            {
+              "name": "TGLPELRSP",
+              "type": "text",
+              "placeholder": "Tgl Pelayanan RSP (YYYY-MM-DD HH:MM:SS)",
+              "default": ""
+            },
+            {
+              "name": "KdDokter",
+              "type": "text",
+              "placeholder": "Kode Dokter",
+              "default": ""
+            },
+            {
+              "name": "iterasi",
+              "type": "text",
+              "placeholder": "Iterasi (0. Non Iterasi, 1. Iterasi)",
+              "default": "0"
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "hapus_resep",
+          "label": "Hapus Resep",
+          "method": "DELETE",
+          "path": "/hapusresep",
+          "params": [],
+          "body": [
+            {
+              "name": "nosjp",
+              "type": "text",
+              "placeholder": "No SJP",
+              "default": ""
+            },
+            {
+              "name": "refasalsjp",
+              "type": "text",
+              "placeholder": "Ref Asal SJP",
+              "default": ""
+            },
+            {
+              "name": "noresep",
+              "type": "text",
+              "placeholder": "No Resep",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "daftar_resep",
+          "label": "Daftar Resep",
+          "method": "POST",
+          "path": "/daftarresep",
+          "params": [],
+          "body": [
+            {
+              "name": "kdppk",
+              "type": "text",
+              "placeholder": "Kode PPK",
+              "default": ""
+            },
+            {
+              "name": "KdJnsObat",
+              "type": "text",
+              "placeholder": "Kode Jenis Obat",
+              "default": ""
+            },
+            {
+              "name": "JnsTgl",
+              "type": "text",
+              "placeholder": "Jns Tgl (TGLPELSJP/TGLRSP)",
+              "default": ""
+            },
+            {
+              "name": "TglMulai",
+              "type": "text",
+              "placeholder": "Tgl Mulai (YYYY-MM-DD HH:MM:SS)",
+              "default": ""
+            },
+            {
+              "name": "TglAkhir",
+              "type": "text",
+              "placeholder": "Tgl Akhir (YYYY-MM-DD HH:MM:SS)",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "sep",
+          "label": "Cari No Kunjungan/SEP",
+          "method": "GET",
+          "path": "/sep/{parameter}",
+          "params": [
+            {
+              "name": "parameter",
+              "type": "text",
+              "placeholder": "Nomor Kunjungan/SEP (19 digit)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "monitoring_klaim",
+          "label": "Data Klaim",
+          "method": "GET",
+          "path": "/monitoring/klaim/{parameter1}/{parameter2}/{parameter3}/{parameter4}",
+          "params": [
+            {
+              "name": "parameter1",
+              "type": "text",
+              "placeholder": "Bulan (01-12)",
+              "default": ""
+            },
+            {
+              "name": "parameter2",
+              "type": "text",
+              "placeholder": "Tahun (YYYY)",
+              "default": ""
+            },
+            {
+              "name": "parameter3",
+              "type": "text",
+              "placeholder": "Jenis Obat (0/1/2/3)",
+              "default": ""
+            },
+            {
+              "name": "parameter4",
+              "type": "text",
+              "placeholder": "Status (1/2)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "rekap_peserta_prb",
+          "label": "Rekap Peserta PRB",
+          "method": "GET",
+          "path": "/Prb/rekappeserta/tahun/{parameter1}/bulan/{parameter2}",
+          "params": [
+            {
+              "name": "parameter1",
+              "type": "text",
+              "placeholder": "Tahun (YYYY)",
+              "default": ""
+            },
+            {
+              "name": "parameter2",
+              "type": "text",
+              "placeholder": "Bulan (01-12)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        }
+      ]
+    },
+    "pcare": {
+      "label": "PCare",
+      "prefixes": [
+        "/pcare-rest",
+        "/pcare-rest-dev"
+      ],
+      "endpoints": [
+        {
+          "key": "diagnosa",
+          "label": "Diagnosa",
+          "method": "GET",
+          "path": "/diagnosa/{param1}/{param2}/{param3}",
+          "params": [
+            {
+              "name": "param1",
+              "type": "text",
+              "placeholder": "Kode atau nama diagnosa",
+              "default": ""
+            },
+            {
+              "name": "param2",
+              "type": "number",
+              "placeholder": "Row data awal (default: 1)",
+              "default": "1"
+            },
+            {
+              "name": "param3",
+              "type": "number",
+              "placeholder": "Limit jumlah data",
+              "default": "10"
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "dokter",
+          "label": "Dokter",
+          "method": "GET",
+          "path": "/dokter/{param1}/{param2}",
+          "params": [
+            {
+              "name": "param1",
+              "type": "number",
+              "placeholder": "Row data awal (default: 1)",
+              "default": "1"
+            },
+            {
+              "name": "param2",
+              "type": "number",
+              "placeholder": "Limit jumlah data (default: 10)",
+              "default": "10"
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "kelompok_club",
+          "label": "Club Prolanis",
+          "method": "GET",
+          "path": "/kelompok/club/{param}",
+          "params": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Kode Jenis Kelompok (01/02)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "kelompok_kegiatan",
+          "label": "Kegiatan Kelompok",
+          "method": "GET",
+          "path": "/kelompok/kegiatan/{param}",
+          "params": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Bulan (dd-mm-yyyy)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "kelompok_peserta",
+          "label": "Peserta Kegiatan Kelompok",
+          "method": "GET",
+          "path": "/kelompok/peserta/{param}",
+          "params": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "eduId",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "kunjungan_rujukan",
+          "label": "Rujukan Kunjungan",
+          "method": "GET",
+          "path": "/kunjungan/rujukan/{param}",
+          "params": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Nomor Kunjungan",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "kunjungan_riwayat",
+          "label": "Riwayat Kunjungan",
+          "method": "GET",
+          "path": "/kunjungan/peserta/{param}",
+          "params": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Nomor kartu peserta",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "kunjungan_add",
+          "label": "Add Kunjungan",
+          "method": "POST",
+          "path": "/kunjungan",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body kunjungan",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "kunjungan_edit",
+          "label": "Edit Kunjungan",
+          "method": "PUT",
+          "path": "/kunjungan",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body kunjungan",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "kunjungan_delete",
+          "label": "Delete Kunjungan",
+          "method": "DELETE",
+          "path": "/kunjungan/{param}",
+          "params": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Nomor Kunjungan",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "mcu",
+          "label": "MCU",
+          "method": "GET",
+          "path": "/MCU/kunjungan/{param}",
+          "params": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Nomor Kunjungan",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "mcu_add",
+          "label": "Add MCU",
+          "method": "POST",
+          "path": "/MCU",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body MCU",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "mcu_edit",
+          "label": "Edit MCU",
+          "method": "PUT",
+          "path": "/MCU",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body MCU",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "mcu_delete",
+          "label": "Delete MCU",
+          "method": "DELETE",
+          "path": "/MCU/{param1}/kunjungan/{param2}",
+          "params": [
+            {
+              "name": "param1",
+              "type": "text",
+              "placeholder": "Kode MCU",
+              "default": ""
+            },
+            {
+              "name": "param2",
+              "type": "text",
+              "placeholder": "Nomor Kunjungan",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "obat_dpho",
+          "label": "DPHO",
+          "method": "GET",
+          "path": "/obat/dpho/{param1}/{param2}/{param3}",
+          "params": [
+            {
+              "name": "param1",
+              "type": "text",
+              "placeholder": "Kode atau nama DPHO",
+              "default": ""
+            },
+            {
+              "name": "param2",
+              "type": "number",
+              "placeholder": "Row data awal (default: 1)",
+              "default": "1"
+            },
+            {
+              "name": "param3",
+              "type": "number",
+              "placeholder": "Limit jumlah data (default: 10)",
+              "default": "10"
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "obat_dpho_new",
+          "label": "DPHO by KDPPK",
+          "method": "GET",
+          "path": "/dpho/kdppk/{param1}/{param2}/{param3}/{param4}",
+          "params": [
+            {
+              "name": "param1",
+              "type": "text",
+              "placeholder": "Kode PPK Apotek",
+              "default": ""
+            },
+            {
+              "name": "param2",
+              "type": "text",
+              "placeholder": "Nama Obat",
+              "default": ""
+            },
+            {
+              "name": "param3",
+              "type": "number",
+              "placeholder": "Row data awal (default: 1)",
+              "default": "1"
+            },
+            {
+              "name": "param4",
+              "type": "number",
+              "placeholder": "Limit (default: 10)",
+              "default": "10"
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "obat_by_kunjungan",
+          "label": "Obat by Kunjungan",
+          "method": "GET",
+          "path": "/obat/kunjungan/{param}",
+          "params": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Nomor Kunjungan",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "obat_add",
+          "label": "Add Obat",
+          "method": "POST",
+          "path": "/obat/kunjungan",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body obat",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "obat_delete",
+          "label": "Delete Obat",
+          "method": "DELETE",
+          "path": "/obat/{param1}/kunjungan/{param2}",
+          "params": [
+            {
+              "name": "param1",
+              "type": "text",
+              "placeholder": "kodeObatSK",
+              "default": ""
+            },
+            {
+              "name": "param2",
+              "type": "text",
+              "placeholder": "Nomor Kunjungan",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "pendaftaran_no_urut",
+          "label": "Pendaftaran by No Urut",
+          "method": "GET",
+          "path": "/pendaftaran/noUrut/{param1}/tglDaftar/{param2}",
+          "params": [
+            {
+              "name": "param1",
+              "type": "text",
+              "placeholder": "Nomor Urut Pendaftaran",
+              "default": ""
+            },
+            {
+              "name": "param2",
+              "type": "text",
+              "placeholder": "Tanggal Pendaftaran (dd-mm-yyyy)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "pendaftaran_provider",
+          "label": "Pendaftaran Provider",
+          "method": "GET",
+          "path": "/pendaftaran/tglDaftar/{param1}/{param2}/{param3}",
+          "params": [
+            {
+              "name": "param1",
+              "type": "text",
+              "placeholder": "Tanggal Pendaftaran (dd-mm-yyyy)",
+              "default": ""
+            },
+            {
+              "name": "param2",
+              "type": "number",
+              "placeholder": "Row data awal (default: 1)",
+              "default": "1"
+            },
+            {
+              "name": "param3",
+              "type": "number",
+              "placeholder": "Limit (default: 10)",
+              "default": "10"
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "pendaftaran_add",
+          "label": "Add Pendaftaran",
+          "method": "POST",
+          "path": "/pendaftaran",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body pendaftaran",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "pendaftaran_delete",
+          "label": "Delete Pendaftaran",
+          "method": "DELETE",
+          "path": "/pendaftaran/peserta/{param1}/tglDaftar/{param2}/noUrut/{param3}/kdPoli/{param4}",
+          "params": [
+            {
+              "name": "param1",
+              "type": "text",
+              "placeholder": "Nomor Kartu Peserta",
+              "default": ""
+            },
+            {
+              "name": "param2",
+              "type": "text",
+              "placeholder": "Tanggal Pendaftaran (dd-mm-yyyy)",
+              "default": ""
+            },
+            {
+              "name": "param3",
+              "type": "text",
+              "placeholder": "Nomor Urut Pendaftaran",
+              "default": ""
+            },
+            {
+              "name": "param4",
+              "type": "text",
+              "placeholder": "Kode Poli",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "peserta",
+          "label": "Peserta",
+          "method": "GET",
+          "path": "/peserta/{param}",
+          "params": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Nomor Kartu Peserta",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "peserta_jenis",
+          "label": "Peserta by Jenis Kartu",
+          "method": "GET",
+          "path": "/peserta/{param1}/{param2}",
+          "params": [
+            {
+              "name": "param1",
+              "type": "text",
+              "placeholder": "Jenis Kartu (nik/noka)",
+              "default": ""
+            },
+            {
+              "name": "param2",
+              "type": "text",
+              "placeholder": "Nomor NIK atau kartu peserta",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "poli_fktp",
+          "label": "Poli FKTP",
+          "method": "GET",
+          "path": "/poli/fktp/{param1}/{param2}",
+          "params": [
+            {
+              "name": "param1",
+              "type": "number",
+              "placeholder": "Row data awal (default: 1)",
+              "default": "1"
+            },
+            {
+              "name": "param2",
+              "type": "number",
+              "placeholder": "Limit (default: 10)",
+              "default": "10"
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "provider",
+          "label": "Provider Rayonisasi",
+          "method": "GET",
+          "path": "/provider/{param1}/{param2}",
+          "params": [
+            {
+              "name": "param1",
+              "type": "number",
+              "placeholder": "Row data awal (default: 1)",
+              "default": "1"
+            },
+            {
+              "name": "param2",
+              "type": "number",
+              "placeholder": "Limit (default: 10)",
+              "default": "10"
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "spesialis",
+          "label": "Referensi Spesialis",
+          "method": "GET",
+          "path": "/spesialis",
+          "params": [],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "spesialis_sub",
+          "label": "Referensi Sub Spesialis",
+          "method": "GET",
+          "path": "/spesialis/{param}/subspesialis",
+          "params": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Kode Spesialis",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "spesialis_sarana",
+          "label": "Referensi Sarana",
+          "method": "GET",
+          "path": "/spesialis/sarana",
+          "params": [],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "spesialis_khusus",
+          "label": "Referensi Khusus",
+          "method": "GET",
+          "path": "/spesialis/khusus",
+          "params": [],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "spesialis_rujuk_sub",
+          "label": "Faskes Rujukan Sub Spesialis",
+          "method": "GET",
+          "path": "/spesialis/rujuk/subspesialis/{param1}/sarana/{param2}/tglEstRujuk/{param3}",
+          "params": [
+            {
+              "name": "param1",
+              "type": "text",
+              "placeholder": "Kode Sub Spesialis",
+              "default": ""
+            },
+            {
+              "name": "param2",
+              "type": "text",
+              "placeholder": "Kode Sarana",
+              "default": ""
+            },
+            {
+              "name": "param3",
+              "type": "text",
+              "placeholder": "Tanggal (dd-mm-yyyy)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "spesialis_rujuk_khusus",
+          "label": "Faskes Rujukan Khusus",
+          "method": "GET",
+          "path": "/spesialis/rujuk/khusus/{param1}/noKartu/{param2}/tglEstRujuk/{param3}",
+          "params": [
+            {
+              "name": "param1",
+              "type": "text",
+              "placeholder": "Kode Khusus (HDL/THA/HEM/IGD)",
+              "default": ""
+            },
+            {
+              "name": "param2",
+              "type": "text",
+              "placeholder": "Nomor Kartu Peserta",
+              "default": ""
+            },
+            {
+              "name": "param3",
+              "type": "text",
+              "placeholder": "Tanggal (dd-mm-yyyy)",
+              "default": ""
+            }
+          ],
+          "body": [],
+          "headers": []
+        }
+      ]
+    },
+    "icare": {
+      "label": "i-Care",
+      "prefixes": [
+        "/wsihs",
+        "/ihs_dev"
+      ],
+      "endpoints": [
+        {
+          "key": "fkrtl_validate",
+          "label": "FKRTL Validate",
+          "method": "POST",
+          "path": "/api/rs/validate",
+          "params": [],
+          "body": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Nomor Kartu (misal: 2200009338321)",
+              "default": ""
+            },
+            {
+              "name": "kodedokter",
+              "type": "number",
+              "placeholder": "Kode Dokter",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "fktp_validate",
+          "label": "FKTP Validate",
+          "method": "POST",
+          "path": "/api/pcare/validate",
+          "params": [],
+          "body": [
+            {
+              "name": "param",
+              "type": "text",
+              "placeholder": "Nomor Kartu (misal: 2200009338321)",
+              "default": ""
+            }
+          ],
+          "headers": []
+        }
+      ]
+    },
+    "ws_rekam_medis": {
+      "label": "WS Rekam Medis",
+      "prefixes": [
+        "/erekammedis",
+        "/erekammedis_dev"
+      ],
+      "endpoints": [
+        {
+          "key": "insert_medical_record",
+          "label": "Insert Medical Record",
+          "method": "POST",
+          "path": "/eclaim/rekammedis/insert",
+          "params": [],
+          "body": [
+            {
+              "name": "request",
+              "type": "json",
+              "placeholder": "JSON body medical record",
+              "default": "{\"noSep\": \"1111R0010921V014299\", \"jnsPelayanan\": \"2\", \"bulan\": \"1\", \"tahun\": \"2019\", \"dataMR\": \"encrypted_gzip_data\"}"
+            }
+          ],
+          "headers": []
+        }
+      ]
+    },
+    "aplicares": {
+      "label": "Aplicares",
+      "prefixes": [
+        "/aplicaresws/rest"
+      ],
+      "endpoints": [
+        {
+          "key": "referensi_kamar",
+          "label": "Referensi Kamar",
+          "method": "GET",
+          "path": "/ref/kelas",
+          "params": [],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "update_ketersediaan_tidur",
+          "label": "Update Ketersediaan Tempat Tidur",
+          "method": "POST",
+          "path": "/bed/update/{kodeppk}",
+          "params": [
+            {
+              "name": "kodeppk",
+              "type": "text",
+              "placeholder": "Kode PPK",
+              "default": ""
+            }
+          ],
+          "body": [
+            {
+              "name": "kodekelas",
+              "type": "text",
+              "placeholder": "Kode Kelas (misal: VIP)",
+              "default": ""
+            },
+            {
+              "name": "koderuang",
+              "type": "text",
+              "placeholder": "Kode Ruangan (misal: RG01)",
+              "default": ""
+            },
+            {
+              "name": "namaruang",
+              "type": "text",
+              "placeholder": "Nama Ruangan (misal: Ruang Anggrek VIP)",
+              "default": ""
+            },
+            {
+              "name": "kapasitas",
+              "type": "number",
+              "placeholder": "Kapasitas",
+              "default": ""
+            },
+            {
+              "name": "tersedia",
+              "type": "number",
+              "placeholder": "Jumlah Tersedia",
+              "default": ""
+            },
+            {
+              "name": "tersediapria",
+              "type": "number",
+              "placeholder": "Tersedia untuk Pria",
+              "default": ""
+            },
+            {
+              "name": "tersediawanita",
+              "type": "number",
+              "placeholder": "Tersedia untuk Wanita",
+              "default": ""
+            },
+            {
+              "name": "tersediapriawanita",
+              "type": "number",
+              "placeholder": "Tersedia untuk Priawanita",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "ruangan_baru",
+          "label": "Ruangan Baru",
+          "method": "POST",
+          "path": "/bed/create/{kodeppk}",
+          "params": [
+            {
+              "name": "kodeppk",
+              "type": "text",
+              "placeholder": "Kode PPK",
+              "default": ""
+            }
+          ],
+          "body": [
+            {
+              "name": "kodekelas",
+              "type": "text",
+              "placeholder": "Kode Kelas (misal: VIP)",
+              "default": ""
+            },
+            {
+              "name": "koderuang",
+              "type": "text",
+              "placeholder": "Kode Ruangan (misal: RG01)",
+              "default": ""
+            },
+            {
+              "name": "namaruang",
+              "type": "text",
+              "placeholder": "Nama Ruangan (misal: Ruang Anggrek VIP)",
+              "default": ""
+            },
+            {
+              "name": "kapasitas",
+              "type": "number",
+              "placeholder": "Kapasitas",
+              "default": ""
+            },
+            {
+              "name": "tersedia",
+              "type": "number",
+              "placeholder": "Jumlah Tersedia",
+              "default": ""
+            },
+            {
+              "name": "tersediapria",
+              "type": "number",
+              "placeholder": "Tersedia untuk Pria",
+              "default": ""
+            },
+            {
+              "name": "tersediawanita",
+              "type": "number",
+              "placeholder": "Tersedia untuk Wanita",
+              "default": ""
+            },
+            {
+              "name": "tersediapriawanita",
+              "type": "number",
+              "placeholder": "Tersedia untuk Priawanita",
+              "default": ""
+            }
+          ],
+          "headers": []
+        },
+        {
+          "key": "ketersediaan_kamar",
+          "label": "Ketersediaan Kamar RS",
+          "method": "GET",
+          "path": "/bed/read/{kodeppk}/{start}/{limit}",
+          "params": [
+            {
+              "name": "kodeppk",
+              "type": "text",
+              "placeholder": "Kode PPK",
+              "default": ""
+            },
+            {
+              "name": "start",
+              "type": "number",
+              "placeholder": "Start (default: 1)",
+              "default": "1"
+            },
+            {
+              "name": "limit",
+              "type": "number",
+              "placeholder": "Limit (default: 10)",
+              "default": "10"
+            }
+          ],
+          "body": [],
+          "headers": []
+        },
+        {
+          "key": "hapus_ruangan",
+          "label": "Hapus Ruangan",
+          "method": "POST",
+          "path": "/bed/delete/{kodeppk}",
+          "params": [
+            {
+              "name": "kodeppk",
+              "type": "text",
+              "placeholder": "Kode PPK",
+              "default": ""
+            }
+          ],
+          "body": [
+            {
+              "name": "kodekelas",
+              "type": "text",
+              "placeholder": "Kode Kelas (misal: VIP)",
+              "default": ""
+            },
+            {
+              "name": "koderuang",
+              "type": "text",
+              "placeholder": "Kode Ruangan (misal: RG01)",
+              "default": ""
+            }
+          ],
+          "headers": []
+        }
+      ]
+    },
+    "tools": {
+      "label": "Tools",
+      "prefixes": [
+        "/antreanrs"
+      ],
+      "endpoints": [
+        {
+          "key": "batal_kode_booking_batch",
+          "label": "Batal Kode Booking Batch",
+          "method": "POST",
+          "path": "/antrean/batal",
+          "params": [],
+          "body": [
+            {
+              "name": "kodebooking",
+              "type": "text",
+              "placeholder": "Tempel daftar kodebooking di sini",
+              "default": ""
+            },
+            {
+              "name": "keterangan",
+              "type": "text",
+              "placeholder": "Alasan pembatalan",
+              "default": "Terjadi perubahan jadwal dokter, silahkan daftar kembali"
+            }
+          ],
+          "headers": []
+        }
+      ]
+    }
+  }
+}

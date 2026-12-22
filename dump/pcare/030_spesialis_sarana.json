@@ -1,0 +1,20 @@
+{
+  "key": "spesialis_sarana",
+  "label": "Referensi Sarana",
+  "method": "GET",
+  "path": "/spesialis/sarana",
+  "response": {
+    "count": 2,
+    "list": [
+      {
+        "kdSarana": "1",
+        "nmSarana": "Rekam Medik"
+      },
+      {
+        "kdSarana": "2",
+        "nmSarana": "Laboratorium"
+      }
+    ]
+  },
+  "service": "pcare"
+}

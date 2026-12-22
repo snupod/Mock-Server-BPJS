@@ -1,0 +1,89 @@
+{
+  "count": 2,
+  "list": [
+    {
+      "eduId": "16020000001",
+      "peserta": {
+        "noKartu": "0001101521158",
+        "nama": "MULIANA",
+        "hubunganKeluarga": "Peserta",
+        "sex": "L",
+        "tglLahir": "10-05-1975",
+        "tglMulaiAktif": "27-01-1995",
+        "tglAkhirBerlaku": "10-05-2075",
+        "kdProviderPst": {
+          "kdProvider": "0114U163",
+          "nmProvider": "cemput jst"
+        },
+        "kdProviderGigi": {
+          "kdProvider": null,
+          "nmProvider": null
+        },
+        "jnsKelas": {
+          "nama": "KELAS II",
+          "kode": "2"
+        },
+        "jnsPeserta": {
+          "nama": "TNI ANGKATAN DARAT",
+          "kode": "5"
+        },
+        "golDarah": "0",
+        "noHP": null,
+        "noKTP": " ",
+        "pstProl": "",
+        "pstPrb": "",
+        "aktif": true,
+        "ketAktif": "AKTIF",
+        "asuransi": {
+          "kdAsuransi": null,
+          "nmAsuransi": null,
+          "noAsuransi": null,
+          "cob": false
+        },
+        "tunggakan": 0
+      }
+    },
+    {
+      "eduId": "16020000001",
+      "peserta": {
+        "noKartu": "0001101615759",
+        "nama": "TOGU ELIOT FERNANDO",
+        "hubunganKeluarga": "Peserta",
+        "sex": "L",
+        "tglLahir": "11-11-1983",
+        "tglMulaiAktif": "08-11-2003",
+        "tglAkhirBerlaku": "11-11-2083",
+        "kdProviderPst": {
+          "kdProvider": "0114U163",
+          "nmProvider": "cemput jst"
+        },
+        "kdProviderGigi": {
+          "kdProvider": null,
+          "nmProvider": null
+        },
+        "jnsKelas": {
+          "nama": "KELAS II",
+          "kode": "2"
+        },
+        "jnsPeserta": {
+          "nama": "TNI ANGKATAN DARAT",
+          "kode": "5"
+        },
+        "golDarah": "0",
+        "noHP": null,
+        "noKTP": " ",
+        "pstProl": "",
+        "pstPrb": "",
+        "aktif": true,
+        "ketAktif": "AKTIF",
+        "asuransi": {
+          "kdAsuransi": null,
+          "nmAsuransi": null,
+          "noAsuransi": null,
+          "cob": false
+        },
+        "tunggakan": 0
+      }
+    }
+  ]
+}

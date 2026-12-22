@@ -1,0 +1,11 @@
+{
+  "key": "sep_fingerprint",
+  "label": "Get Finger Print",
+  "method": "GET",
+  "path": "/SEP/FingerPrint/Peserta/{parameter1}/TglPelayanan/{parameter2}",
+  "response": {
+    "kode": "0",
+    "status": "Peserta belum melakukan validasi finger print"
+  },
+  "service": "vclaim"
+}

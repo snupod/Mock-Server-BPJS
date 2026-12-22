@@ -1,0 +1,19 @@
+{
+  "key": "ref_dokter",
+  "label": "Referensi Dokter",
+  "method": "GET",
+  "path": "/referensi/dokter/{param}",
+  "response": {
+    "list": [
+      {
+        "kode": "3",
+        "nama": "Satro Jadhit, dr"
+      },
+      {
+        "kode": "2",
+        "nama": "Satroni Lawa, dr"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

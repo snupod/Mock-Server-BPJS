@@ -1,0 +1,43 @@
+{
+  "key": "peserta_jenis",
+  "label": "Peserta by Jenis Kartu",
+  "method": "GET",
+  "path": "/peserta/{param1}/{param2}",
+  "response": {
+    "aktif": true,
+    "asuransi": {
+      "kdAsuransi": null,
+      "nmAsuransi": null,
+      "noAsuransi": null
+    },
+    "golDarah": "0",
+    "hubunganKeluarga": "Istri",
+    "jnsKelas": {
+      "kode": "3",
+      "nama": "KELAS III"
+    },
+    "jnsPeserta": {
+      "kode": "22",
+      "nama": "PBI (APBD)"
+    },
+    "kdProviderGigi": {
+      "kdProvider": null,
+      "nmProvider": null
+    },
+    "kdProviderPst": {
+      "kdProvider": "09020107",
+      "nmProvider": "KEL. MANGGARAI SELATAN"
+    },
+    "ketAktif": "AKTIF",
+    "nama": "TRI ARNI",
+    "noHP": "083876592594",
+    "noKTP": "3174016909650001",
+    "noKartu": "0001261832477",
+    "sex": "P",
+    "tglAkhirBerlaku": "31-12-2050",
+    "tglLahir": "29-09-1965",
+    "tglMulaiAktif": "09-01-2014",
+    "tunggakan": 0
+  },
+  "service": "pcare"
+}

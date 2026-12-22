@@ -1,0 +1,22 @@
+{
+  "key": "diagnosa",
+  "label": "Diagnosa",
+  "method": "GET",
+  "path": "/diagnosa/{param1}/{param2}/{param3}",
+  "response": {
+    "count": 33,
+    "list": [
+      {
+        "kdDiag": "A001",
+        "nmDiag": "Cholera due to vibrio cholerae 01, biovar eltor",
+        "nonSpesialis": false
+      },
+      {
+        "kdDiag": "B001",
+        "nmDiag": "Herpesviral vesicular dermatitis",
+        "nonSpesialis": true
+      }
+    ]
+  },
+  "service": "pcare"
+}

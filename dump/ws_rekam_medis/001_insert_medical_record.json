@@ -1,0 +1,18 @@
+{
+  "key": "insert_medical_record",
+  "label": "Insert Medical Record",
+  "method": "POST",
+  "path": "/eclaim/rekammedis/insert",
+  "response": {
+    "id": "RME-1797967450",
+    "message": "Rekam medis FHIR diterima (simulasi)",
+    "resource": [
+      "Patient",
+      "Encounter",
+      "Condition",
+      "Composition"
+    ],
+    "status": "sukses"
+  },
+  "service": "ws_rekam_medis"
+}

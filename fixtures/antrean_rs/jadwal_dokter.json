@@ -1,0 +1,30 @@
+{
+  "list": [
+    {
+      "kodesubspesialis": "ANA",
+      "hari": 4,
+      "kapasitaspasien": 54,
+      "libur": 0,
+      "namahari": "KAMIS",
+      "jadwal": "08:00 - 12:00",
+      "namasubspesialis": "ANAK",
+      "namadokter": "DR. OKTORA WAHYU WIJAYANTO, SP.A",
+      "kodepoli": "ANA",
+      "namapoli": "Anak",
+      "kodedokter": 33690
+    },
+    {
+      "kodesubspesialis": "ANA",
+      "hari": 4,
+      "kapasitaspasien": 20,
+      "libur": 0,
+      "namahari": "KAMIS",
+      "jadwal": "13:00 - 17:00",
+      "namasubspesialis": "ANAK",
+      "namadokter": "DR. OKTORA WAHYU WIJAYANTO, SP.A",
+      "kodepoli": "ANA",
+      "namapoli": "Anak",
+      "kodedokter": 33690
+    }
+  ]
+}

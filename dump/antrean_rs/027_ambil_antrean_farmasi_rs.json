@@ -1,0 +1,12 @@
+{
+  "key": "ambil_antrean_farmasi_rs",
+  "label": "Ambil Antrean Farmasi",
+  "method": "POST",
+  "path": "/rs/farmasi/ambil",
+  "response": {
+    "jenisresep": "non racikan",
+    "kodebooking": "2205020001",
+    "nomorantrean": "F001"
+  },
+  "service": "antrean_rs"
+}

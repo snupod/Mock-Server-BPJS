@@ -1,0 +1,23 @@
+{
+  "key": "ref_poli",
+  "label": "Referensi Poli",
+  "method": "GET",
+  "path": "/ref/poli",
+  "response": {
+    "list": [
+      {
+        "kdpoli": "AKP",
+        "kdsubspesialis": "AKP",
+        "nmpoli": "AKUPUNTUR MEDIK",
+        "nmsubspesialis": "AKUPUNTUR MEDIK"
+      },
+      {
+        "kdpoli": "ANA",
+        "kdsubspesialis": "027",
+        "nmpoli": "ANAK",
+        "nmsubspesialis": "ANAK ALERGI IMUNOLOGI"
+      }
+    ]
+  },
+  "service": "antrean_rs"
+}

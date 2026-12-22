@@ -1,0 +1,30 @@
+{
+  "key": "sep_rencana_kontrol_list",
+  "label": "List Rencana Kontrol",
+  "method": "GET",
+  "path": "/RencanaKontrol/ListRencanaKontrol/bulan/{parameter1}/tahun/{parameter2}/nokartu/{parameter3}/filter/{parameter4}",
+  "response": {
+    "list": [
+      {
+        "jnsKontrol": "2",
+        "jnsPelayanan": "Rawat Inap",
+        "kodeDokter": "296676",
+        "nama": "ANI AZKIA",
+        "namaDokter": "ABD KADIR",
+        "namaJnsKontrol": "Surat Kontrol",
+        "namaPoliAsal": "-",
+        "namaPoliTujuan": "PENYAKIT DALAM",
+        "noKartu": "0002035874204",
+        "noSepAsalKontrol": "0117R0770122V000003",
+        "noSuratKontrol": "0117R0770122K000004",
+        "poliAsal": "INT",
+        "poliTujuan": "INT",
+        "terbitSEP": "Belum",
+        "tglRencanaKontrol": "2022-01-06",
+        "tglSEP": "2022-01-04",
+        "tglTerbitKontrol": "2022-01-05"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

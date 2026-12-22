@@ -1,0 +1,21 @@
+{
+  "count": 1,
+  "list": [
+    {
+      "kdObatSK": 38,
+      "kdRacikan": "R.01",
+      "obat": {
+        "kdObat": "130199999",
+        "nmObat": "Kapsul Kosong Apt Kapsul",
+        "sedia": 0
+      },
+      "signa1": 3,
+      "signa2": 1,
+      "jmlObat": 10,
+      "jmlHari": 3,
+      "kekuatan": 2,
+      "jmlPermintaan": 0,
+      "jmlObatRacikan": 20
+    }
+  ]
+}

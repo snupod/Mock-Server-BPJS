@@ -1,0 +1,30 @@
+{
+  "key": "sep",
+  "label": "Cari No Kunjungan/SEP",
+  "method": "GET",
+  "path": "/sep/{parameter}",
+  "response": {
+    "faskesasalresep": "1202R001",
+    "flagprb": "0",
+    "jnskelamin": "P",
+    "jnspelayanan": "RJTL",
+    "kdjenispeserta": "21",
+    "kodebu": "00000021",
+    "kodedokter": "",
+    "namabu": "PBI (APBN)",
+    "namadokter": null,
+    "namapeserta": "SITI NAFISAH",
+    "namaprb": "",
+    "nmdiag": "Supervision of normal first pregnancy",
+    "nmfaskesasalresep": "RSUP DR. SARDJITO",
+    "nmjenispeserta": "PBI (APBN)",
+    "noSep": "1202R0010318V000092",
+    "nokartu": "0000648450639",
+    "pisat": "4",
+    "poli": "OBGYN",
+    "tgllhr": "1990-10-01",
+    "tglplgsep": "2021-08-01",
+    "tglsep": "2021-08-01"
+  },
+  "service": "apotek"
+}

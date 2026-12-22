@@ -1,0 +1,99 @@
+{
+  "count": 1,
+  "list": [
+    {
+      "noKunjungan": "0114A0260815Y000003",
+      "tglKunjungan": "25-08-2015",
+      "providerPelayanan": {
+        "kdProvider": "0114A026",
+        "nmProvider": "IF RS THAMRIN"
+      },
+      "peserta": {
+        "noKartu": "0000029247423",
+        "nama": null,
+        "hubunganKeluarga": "Peserta",
+        "sex": null,
+        "tglLahir": null,
+        "tglMulaiAktif": null,
+        "tglAkhirBerlaku": null,
+        "kdPpkPst": null,
+        "kdPpkGigi": null,
+        "jnsKelas": null,
+        "jnsPeserta": null,
+        "golDarah": null,
+        "noHP": null,
+        "noKTP": null,
+        "asuransi": null
+      },
+      "poli": {
+        "kdPoli": "002",
+        "nmPoli": "Gigi",
+        "poliSakit": true
+      },
+      "progProlanis": {
+        "kdProgram": "",
+        "nmProgram": ""
+      },
+      "keluhan": "keluhan",
+      "diagnosa1": {
+        "kdDiag": "K296",
+        "nmDiag": "Other gastritis",
+        "nonSpesialis": false
+      },
+      "diagnosa2": {
+        "kdDiag": null,
+        "nmDiag": null,
+        "nonSpesialis": false
+      },
+      "diagnosa3": {
+        "kdDiag": null,
+        "nmDiag": null,
+        "nonSpesialis": false
+      },
+      "kesadaran": {
+        "kdSadar": "01",
+        "nmSadar": "Compos mentis"
+      },
+      "sistole": 0,
+      "diastole": 0,
+      "beratBadan": 0,
+      "tinggiBadan": 0,
+      "respRate": 0,
+      "heartRate": 0,
+      "catatan": "catatan",
+      "rujukBalik": 0,
+      "providerAsalRujuk": {
+        "kdProvider": "",
+        "nmProvider": null
+      },
+      "providerRujukLanjut": {
+        "kdProvider": "00010003",
+        "nmProvider": "POLIKLINIK POLRES LANGSA"
+      },
+      "pemFisikLain": "",
+      "dokter": {
+        "kdDokter": "002",
+        "nmDokter": "Asmaul Husna"
+      },
+      "statusPulang": {
+        "kdStatusPulang": "4",
+        "nmStatusPulang": "Rujuk Lanjut"
+      },
+      "tkp": {
+        "kdTkp": "10",
+        "nmTkp": "RJTP"
+      },
+      "poliRujukInternal": {
+        "kdPoli": null,
+        "nmPoli": null,
+        "poliSakit": true
+      },
+      "poliRujukLanjut": {
+        "kdPoli": "TAK",
+        "nmPoli": "TAK",
+        "poliSakit": true
+      },
+      "tglPulang": "25-08-2015"
+    }
+  ]
+}

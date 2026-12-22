@@ -1,0 +1,45 @@
+{
+  "key": "sep_insert",
+  "label": "Insert SEP",
+  "method": "POST",
+  "path": "/SEP/insert",
+  "response": {
+    "sep": {
+      "diagnosa": "A09 - Diarrhoea",
+      "informasi": {
+        "dinsos": null,
+        "noSKTM": null,
+        "prolanisPRB": null
+      },
+      "jnsPelayanan": "2",
+      "klsRawat": {
+        "klsRawatHak": "3",
+        "klsRawatNaik": "",
+        "pembiayaan": "",
+        "penanggungJawab": ""
+      },
+      "noSep": "0301R0011223V000001",
+      "peserta": {
+        "kelamin": "L",
+        "nama": "PESERTA SIMULASI",
+        "noKartu": "0001234567890",
+        "sex": "L",
+        "tglLahir": "1990-01-01"
+      },
+      "poli": "Poli Umum",
+      "provPerujuk": {
+        "asalRujukan": "2",
+        "kdProviderPerujuk": "0114U163",
+        "nmProviderPerujuk": "PKM SIMULASI",
+        "noRujukan": "RJK0123456789",
+        "tglRujukan": "2026-12-23"
+      },
+      "provUmum": {
+        "kdProvider": "0301R001",
+        "nmProvider": "RS SIMULASI"
+      },
+      "tglSep": "2026-12-23"
+    }
+  },
+  "service": "vclaim"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "ambil_antrean_rs",
+  "label": "Ambil Antrean",
+  "method": "POST",
+  "path": "/rs/antrean",
+  "response": {
+    "estimasidilayani": 0,
+    "jenisantrean": 2,
+    "kodebooking": "2205020001",
+    "namadokter": "dr. Simulasi",
+    "namapoli": "Poli Umum",
+    "nomorantrean": "A001",
+    "perkiraanwaktu": 15
+  },
+  "service": "antrean_rs"
+}

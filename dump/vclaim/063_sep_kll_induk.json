@@ -1,0 +1,31 @@
+{
+  "key": "sep_kll_induk",
+  "label": "SEP KLL Induk",
+  "method": "GET",
+  "path": "/sep/KllInduk/List/{parameter}",
+  "response": {
+    "list": [
+      {
+        "kdKab": "0200",
+        "kdKec": "6122",
+        "kdProp": "14",
+        "ketKejadian": "kll",
+        "noSEP": "0301R0110421V000439",
+        "noSEPSuplesi": "0301R0110421V000435, 0301R0110421V000436, 0301R0110421V000437, 0301R0110421V000438",
+        "ppkPelSEP": "0301R011",
+        "tglKejadian": "2021-04-16"
+      },
+      {
+        "kdKab": "0115",
+        "kdKec": "1192",
+        "kdProp": "10",
+        "ketKejadian": "KLL",
+        "noSEP": "1111R0010421V001672",
+        "noSEPSuplesi": null,
+        "ppkPelSEP": "1111R001",
+        "tglKejadian": "2021-04-14"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

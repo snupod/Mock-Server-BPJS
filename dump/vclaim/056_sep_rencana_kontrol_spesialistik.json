@@ -1,0 +1,53 @@
+{
+  "key": "sep_rencana_kontrol_spesialistik",
+  "label": "List Spesialistik",
+  "method": "GET",
+  "path": "/RencanaKontrol/ListSpesialistik/JnsKontrol/{parameter1}/nomor/{parameter2}/TglRencanaKontrol/{parameter3}",
+  "response": {
+    "list": [
+      {
+        "jmlRencanaKontroldanRujukan": "0",
+        "kapasitas": "30",
+        "kodePoli": "004",
+        "namaPoli": "Alergi-Immunologi Klinik ",
+        "persentase": "0.00"
+      },
+      {
+        "jmlRencanaKontroldanRujukan": "0",
+        "kapasitas": "12",
+        "kodePoli": "005",
+        "namaPoli": "Gastroenterologi-Hepatologi ",
+        "persentase": "0.00"
+      },
+      {
+        "jmlRencanaKontroldanRujukan": "0",
+        "kapasitas": "24",
+        "kodePoli": "008",
+        "namaPoli": "Hematologi - Onkologi Medik ",
+        "persentase": "0.00"
+      },
+      {
+        "jmlRencanaKontroldanRujukan": "0",
+        "kapasitas": "24",
+        "kodePoli": "013",
+        "namaPoli": "Reumatologi ",
+        "persentase": "0.00"
+      },
+      {
+        "jmlRencanaKontroldanRujukan": "0",
+        "kapasitas": "24",
+        "kodePoli": "015",
+        "namaPoli": "Kardiovaskular ",
+        "persentase": "0.00"
+      },
+      {
+        "jmlRencanaKontroldanRujukan": "0",
+        "kapasitas": "12",
+        "kodePoli": "023",
+        "namaPoli": "obstetri ginekologi sosial",
+        "persentase": "0.00"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

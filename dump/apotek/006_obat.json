@@ -1,0 +1,21 @@
+{
+  "key": "obat",
+  "label": "Obat",
+  "method": "GET",
+  "path": "/referensi/obat/{parameter1}/{parameter2}/{parameter3}",
+  "response": {
+    "list": [
+      {
+        "harga": "75",
+        "kode": "13210404174",
+        "nama": "Amlodipin 5 Temp tab 5 mg"
+      },
+      {
+        "harga": "99",
+        "kode": "13210404294",
+        "nama": "Amlodipin 10 Temp tab 10 mg"
+      }
+    ]
+  },
+  "service": "apotek"
+}

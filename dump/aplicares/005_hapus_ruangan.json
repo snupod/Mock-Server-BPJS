@@ -1,0 +1,11 @@
+{
+  "key": "hapus_ruangan",
+  "label": "Hapus Ruangan",
+  "method": "POST",
+  "path": "/bed/delete/{kodeppk}",
+  "response": {
+    "kodekelas": "VIP",
+    "koderuang": "RG01"
+  },
+  "service": "aplicares"
+}

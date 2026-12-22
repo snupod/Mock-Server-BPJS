@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BPJS Web Service Catalog</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        primary: { 50:'#eff6ff',100:'#dbeafe',200:'#bfdbfe',300:'#93c5fd',400:'#60a5fa',500:'#3b82f6',600:'#2563eb',700:'#1d4ed8',800:'#1e40af',900:'#1e3a8a' },
+        gray: { 50:'#f8fafc',100:'#f1f5f9',200:'#e2e8f0',300:'#cbd5e1',400:'#94a3b8',500:'#64748b',600:'#475569',700:'#334155',800:'#1e293b',900:'#0f172a' }
+      },
+      fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+      borderRadius: { lg: '0.75rem', xl: '1rem', '2xl': '1.5rem' }
+    }
+  }
+};
+</script>
+<script src="/static/lz-string.min.js"></script>
+<style>
+  .method-get{color:#22c55e}.method-post{color:#3b82f6}.method-put{color:#f59e0b}.method-delete{color:#ef4444}.method-patch{color:#a855f7}
+  .badge-get{background:#dcfce7;color:#166534}.badge-post{background:#dbeafe;color:#1e40af}.badge-put{background:#fef3c7;color:#92400e}.badge-delete{background:#fee2e2;color:#991b1b}.badge-patch{background:#f3e8ff;color:#6b21a8}
+  pre{white-space:pre-wrap;word-break:break-all}
+  .card-hover{transition:all .2s ease}.card-hover:hover{transform:translateY(-2px);box-shadow:0 10px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.05)}
+  .sidebar-scroll::-webkit-scrollbar{width:8px}.sidebar-scroll::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:4px}
+</style>
+</head>
+<body class="h-screen overflow-hidden flex flex-col transition-colors duration-300" id="body">
+
+<!-- ===== TOP HEADER ===== -->
+<header class="bg-white border-b border-gray-200 px-6 py-4 flex items-center justify-between flex-shrink-0 shadow-sm">
+  <div class="flex items-center gap-4">
+    <div class="w-10 h-10 bg-primary-500 rounded-2xl flex items-center justify-center text-white font-bold text-xl shadow-lg">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h4m7-6v-2a4 4 0 00-4-4H9a4 4 0 00-4 4v10a4 4 0 004 4h6a4 4 0 004-4V12z"/></svg>
+    </div>
+    <div>
+      <h1 class="font-bold text-xl leading-tight text-gray-900">BPJS Web Service Catalog</h1>
+      <p class="text-sm text-gray-500">API Documentation &amp; Testing Tool</p>
+    </div>
+  </div>
+
+</header>
+
+<div class="flex flex-1 overflow-hidden">
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="w-72 bg-white border-r border-gray-200 flex flex-col flex-shrink-0 shadow-lg">
+    <div class="p-2 border-b border-gray-200">
+      <p class="px-3 pt-1 pb-2 text-[10px] font-bold text-gray-400 uppercase tracking-wider">Menu</p>
+      <nav class="space-y-0.5">
+        <button id="navDashboard" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm font-semibold text-gray-600 hover:bg-gray-100 hover:text-gray-900 transition-colors">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>
+          Dashboard
+        </button>
+        <button id="navCatalog" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm font-semibold bg-primary-500 text-white shadow-lg shadow-primary-500/30 transition-colors">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h10"/></svg>
+          Catalog
+        </button>
+        <button id="navMonitoring" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm font-semibold text-gray-600 hover:bg-gray-100 hover:text-gray-900 transition-colors">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+          Monitoring Bridging
+        </button>
+      </nav>
+    </div>
+    <div class="px-4 pt-3 pb-1 text-[10px] font-bold text-gray-400 uppercase tracking-wider">Katalog Service</div>
+    <div class="p-3 border-b border-gray-200">
+      <div class="relative">
+        <svg class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
+        <input id="sidebarSearch" type="text" placeholder="Cari modul / endpoint..." class="w-full bg-gray-50 border border-gray-200 rounded-lg pl-9 pr-3 py-2 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-400/50 focus:border-primary-400">
+      </div>
+    </div>
+    <nav class="flex-1 overflow-y-auto sidebar-scroll p-2 space-y-1" id="moduleNav"></nav>
+    <div class="p-3 border-t border-gray-200 text-[10px] text-gray-500 text-center">BPJS Kesehatan API Catalog v1.0 · Mock</div>
+  </aside>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="flex-1 overflow-hidden bg-gray-50 flex flex-col">
+  <div id="catalogView" class="flex flex-col flex-1 overflow-hidden">
+
+    <!-- MODULE HEADER -->
+    <div class="bg-white border-b border-gray-200 px-8 py-6 shadow-sm flex-shrink-0">
+      <div class="flex items-start justify-between">
+        <div>
+          <div class="flex items-center gap-3 mb-1">
+            <span class="text-3xl text-primary-500">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1"/></svg>
+            </span>
+            <h2 id="moduleTitle" class="text-2xl font-bold text-gray-900">Pilih Modul</h2>
+          </div>
+          <p id="moduleDesc" class="text-gray-500 text-sm">Katalog web service BPJS Kesehatan (server simulasi).</p>
+          <p class="text-gray-400 text-xs mt-1 font-mono">Base URL: <span id="moduleBase" class="text-gray-900 font-medium">-</span></p>
+        </div>
+        <div class="text-right flex items-center gap-2">
+          <select id="baseSelect" class="text-xs bg-white border border-gray-300 rounded-lg px-2 py-1.5 font-mono focus:outline-none focus:ring-2 focus:ring-primary-400"></select>
+          <span id="endpointCount" class="inline-block bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full font-medium">0 Endpoints</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-1 overflow-hidden">
+      <!-- REQUEST / RESPONSE -->
+      <div class="flex-1 overflow-y-auto sidebar-scroll p-6 space-y-5">
+
+        <div id="emptyState" class="flex flex-col items-center justify-center py-20 text-gray-500">
+          <div class="w-24 h-24 mb-4 text-gray-300">
+            <svg class="w-full h-full" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          </div>
+          <p class="text-lg font-semibold">Pilih endpoint dari daftar di sebelah kiri</p>
+          <p class="text-sm mt-1">Klik salah satu endpoint untuk mulai menguji API.</p>
+        </div>
+
+        <div id="panel" class="hidden space-y-5">
+          <!-- ENDPOINT INFO -->
+          <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
+            <div class="flex items-center gap-3 mb-2">
+              <span id="epBadge" class="text-xs font-bold px-2.5 py-1 rounded uppercase tracking-wide"></span>
+              <h3 id="epTitle" class="text-lg font-bold text-gray-900"></h3>
+            </div>
+            <p class="text-sm text-gray-500 mb-3" id="epDesc">Endpoint simulasi BPJS.</p>
+            <div class="bg-gray-50 rounded-lg px-4 py-2.5 font-mono text-sm text-gray-600 border border-gray-200">
+              <span class="text-gray-500" id="epBase"></span><span id="epPath"></span>
+            </div>
+          </div>
+
+          <!-- REQUEST BUILDER -->
+          <form id="reqForm" class="space-y-4" onsubmit="return false">
+            <div class="flex items-center gap-2">
+              <label class="flex items-center gap-2 cursor-pointer">
+                <input id="decryptToggle" type="checkbox" checked class="w-4 h-4 accent-primary-500">
+                <span class="text-sm text-gray-700">Decrypt Response (LZString + AES-256)</span>
+              </label>
+              <label class="flex items-center gap-2 text-sm text-gray-700 ml-4">Skenario
+                <select id="scenario" class="border border-gray-200 rounded-lg px-2 py-1 text-xs">
+                  <option value="">normal</option>
+                  <option value="error">error (201)</option>
+                  <option value="empty">empty response</option>
+                  <option value="html">html error</option>
+                  <option value="maintenance">maintenance</option>
+                </select>
+              </label>
+              <label class="flex items-center gap-2 text-sm text-gray-700">Delay (ms)
+                <input id="delay" type="number" min="0" max="10000" class="w-20 border border-gray-200 rounded-lg px-2 py-1 text-xs" placeholder="0">
+              </label>
+            </div>
+
+            <div id="paramsSection" class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
+              <h4 class="text-sm font-bold text-gray-700 mb-3">Path &amp; Query Parameters</h4>
+              <div id="paramsBox" class="space-y-3"></div>
+              <div class="mt-3">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-xs text-gray-500">Query tambahan</span>
+                  <button type="button" id="addQuery" class="text-xs text-primary-600 hover:text-primary-700">+ tambah</button>
+                </div>
+                <div id="queryBox" class="space-y-2"></div>
+              </div>
+            </div>
+
+            <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
+              <h4 class="text-sm font-bold text-gray-700 mb-3">Request Body (JSON)</h4>
+              <div id="bodyFields" class="space-y-3"></div>
+              <textarea id="bodyBox" rows="5" spellcheck="false" class="w-full bg-white border border-gray-200 rounded-lg px-3 py-2 text-sm text-gray-900 font-mono focus:outline-none focus:ring-2 focus:ring-primary-400/50 focus:border-primary-400">{}</textarea>
+            </div>
+
+            <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
+              <div class="flex items-center justify-between mb-3">
+                <h4 class="text-sm font-bold text-gray-700">Custom Headers</h4>
+                <button type="button" id="addHeader" class="text-xs text-primary-600 hover:text-primary-700">+ tambah</button>
+              </div>
+              <div id="headersBox" class="space-y-2"></div>
+              <p id="headerNotes" class="text-[11px] text-gray-400 mt-2"></p>
+            </div>
+
+            <button id="sendBtn" type="submit" class="w-full bg-gradient-to-r from-primary-500 to-primary-600 hover:from-primary-600 hover:to-primary-700 text-white font-bold py-3 px-6 rounded-xl shadow-lg shadow-primary-500/30 transition-all flex items-center justify-center gap-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              Kirim Request
+            </button>
+          </form>
+
+          <!-- RESPONSE -->
+          <div id="respCard" class="hidden border-t border-gray-200 pt-5 mt-5">
+            <h4 class="text-sm font-bold text-gray-700 mb-3">Response</h4>
+            <div class="flex items-center gap-3 mb-3 flex-wrap">
+              <span id="respStatus" class="text-xs font-bold px-2.5 py-1 rounded-lg"></span>
+              <span id="respUrl" class="text-[11px] text-gray-500 font-mono truncate max-w-xl"></span>
+              <span id="respTime" class="text-[11px] text-gray-400"></span>
+              <button id="copyBtn" type="button" class="ml-auto text-xs text-primary-600 hover:text-primary-700">Salin</button>
+            </div>
+            <div class="bg-gray-50 border border-gray-200 rounded-xl overflow-hidden mb-3">
+              <div class="px-4 py-2 bg-gray-100 border-b border-gray-200 text-xs font-bold text-gray-600 uppercase">Raw envelope</div>
+              <pre id="rawOut" class="p-4 text-xs text-gray-700 font-mono"></pre>
+            </div>
+            <div id="decCard" class="hidden bg-green-50 border border-green-200 rounded-xl overflow-hidden">
+              <div class="px-4 py-2 bg-green-100 border-b border-green-200 text-xs font-bold text-green-700 uppercase">Decrypted response</div>
+              <pre id="decOut" class="p-4 text-xs text-green-900 font-mono"></pre>
+            </div>
+            <div id="decErr" class="hidden text-xs text-red-500 mt-2"></div>
+          </div>
+
+        </div><!-- /panel -->
+      </div>
+    </div>
+  </div><!-- /catalogView -->
+
+  <!-- ===== DASHBOARD ===== -->
+  <div id="dashboardView" class="hidden flex-1 overflow-y-auto sidebar-scroll p-6 space-y-4">
+    <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm flex items-center justify-between">
+      <div>
+        <h2 class="text-xl font-bold text-gray-900">Dashboard</h2>
+        <p class="text-sm text-gray-500">Ringkasan server simulasi BPJS Kesehatan.</p>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="flex items-center gap-1.5 bg-green-50 text-green-700 px-2.5 py-1 rounded-full font-semibold"><span class="w-2 h-2 bg-green-500 rounded-full"></span>Mock Online</span>
+        <span id="dashPort" class="font-mono text-gray-400"></span>
+      </div>
+    </div>
+
+    <div id="dashCards" class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-3"></div>
+
+    <div class="grid grid-cols-1 xl:grid-cols-2 gap-4">
+      <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
+        <h3 class="text-sm font-bold text-gray-700 uppercase tracking-wide mb-3">Service &amp; Endpoint</h3>
+        <div id="dashServices" class="text-xs"></div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
+        <h3 class="text-sm font-bold text-gray-700 uppercase tracking-wide mb-3">Kredensial Aktif</h3>
+        <pre id="dashClient" class="text-xs text-gray-600 font-mono"></pre>
+      </div>
+    </div>
+
+    <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="text-sm font-bold text-gray-700 uppercase tracking-wide">Panggilan Terakhir</h3>
+        <button id="dashRefresh" class="text-xs text-primary-600">Muat ulang</button>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs">
+          <thead class="text-gray-400 uppercase text-[10px] text-left">
+            <tr><th class="py-1 pr-3">Waktu</th><th class="pr-3">Service</th><th class="pr-3">Request</th><th>Status</th></tr>
+          </thead>
+          <tbody id="dashLogs"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MONITORING BRIDGING ===== -->
+  <div id="monitoringView" class="hidden flex-1 overflow-y-auto sidebar-scroll p-6 space-y-4">
+    <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm flex items-center justify-between">
+      <div>
+        <h2 class="text-xl font-bold text-gray-900">Monitoring Bridging</h2>
+        <p class="text-sm text-gray-500">Kredensial, log panggilan, URL service, master data, dan state simulasi.</p>
+      </div>
+      <button id="issueBtn2" class="text-xs bg-primary-50 text-primary-600 hover:bg-primary-100 rounded-lg px-3 py-1.5 font-semibold">+ Terbitkan kredensial</button>
+    </div>
+
+    <div class="flex items-center gap-1 bg-white border border-gray-200 rounded-xl p-1.5 shadow-sm w-fit">
+      <button data-mon-tab="kredensial" class="mon-tab px-3 py-1.5 rounded-lg text-sm font-semibold">Kredensial</button>
+      <button data-mon-tab="log" class="mon-tab px-3 py-1.5 rounded-lg text-sm font-semibold">Log Panggilan</button>
+      <button data-mon-tab="url" class="mon-tab px-3 py-1.5 rounded-lg text-sm font-semibold">URL Service</button>
+      <button data-mon-tab="master" class="mon-tab px-3 py-1.5 rounded-lg text-sm font-semibold">Master Data</button>
+      <button data-mon-tab="state" class="mon-tab px-3 py-1.5 rounded-lg text-sm font-semibold">State</button>
+    </div>
+
+    <div data-mon-panel="kredensial" class="mon-panel bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
+      <h3 class="text-sm font-bold text-gray-700 uppercase tracking-wide mb-3">Kredensial Server</h3>
+      <p class="text-xs text-gray-400 mb-3">Cons ID, Secret, User Key, dan kredensial PCare ini dipakai untuk menguji bridging. Salin ke konfigurasi aplikasi Anda.</p>
+      <div id="clientsTable" class="space-y-3"></div>
+    </div>
+
+    <div data-mon-panel="log" class="mon-panel hidden bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="text-sm font-bold text-gray-700 uppercase tracking-wide">Riwayat Panggilan</h3>
+        <div class="flex gap-3 items-center">
+          <select id="logFilter" class="text-xs border border-gray-200 rounded-lg px-2 py-1">
+            <option value="">Semua service</option>
+          </select>
+          <button id="refreshLogs" class="text-xs text-primary-600">Muat ulang</button>
+        </div>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs">
+          <thead class="text-gray-400 uppercase text-[10px] text-left">
+            <tr><th class="py-1 pr-3">Waktu</th><th class="pr-3">Service</th><th class="pr-3">Method</th><th class="pr-3">Path</th><th>Status</th></tr>
+          </thead>
+          <tbody id="logsBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div data-mon-panel="url" class="mon-panel hidden bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
+      <h3 class="text-sm font-bold text-gray-700 uppercase tracking-wide mb-3">URL Service</h3>
+      <div id="urlList" class="grid grid-cols-1 lg:grid-cols-2 gap-2"></div>
+    </div>
+
+    <div data-mon-panel="master" class="mon-panel hidden bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="text-sm font-bold text-gray-700 uppercase tracking-wide">Master Data</h3>
+        <select id="pasienFilter" class="text-xs border border-gray-200 rounded-lg px-2 py-1">
+          <option value="">Semua status</option>
+          <option>AKTIF</option>
+          <option>MENUNGGAK</option>
+          <option>NON AKTIF</option>
+        </select>
+      </div>
+      <div id="masterBox" class="space-y-4"></div>
+    </div>
+
+    <div data-mon-panel="state" class="mon-panel hidden bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="text-sm font-bold text-gray-700 uppercase tracking-wide">State Server Simulasi</h3>
+        <div class="flex gap-3">
+          <button id="refreshState" class="text-xs text-primary-600">Muat ulang</button>
+          <button id="resetState" class="text-xs text-red-500">Reset</button>
+        </div>
+      </div>
+      <pre id="stateOut" class="text-xs text-gray-600 font-mono">{}</pre>
+      <div id="stateCards" class="mt-4 space-y-5"></div>
+    </div>
+  </div>
+  </main>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const enc = new TextEncoder();
+let SPEC = null, CLIENTS = [], cur = { service: null, ep: null };
+let currentView = 'dashboard';
+
+// ---------- config tersimpan ----------
+const cfg = {
+  get client() { return parseInt(localStorage.getItem('bpjs_mock_client') || '0', 10); },
+  set client(v) { localStorage.setItem('bpjs_mock_client', String(v)); },
+  get decrypt() { return localStorage.getItem('bpjs_mock_decrypt') !== '0'; },
+  set decrypt(v) { localStorage.setItem('bpjs_mock_decrypt', v ? '1' : '0'); },
+};
+
+function currentClient() { return CLIENTS[cfg.client] || CLIENTS[0] || {}; }
+
+// ---------- kripto ----------
+async function hmacB64(msg, key) {
+  const k = await crypto.subtle.importKey('raw', enc.encode(key), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const sig = await crypto.subtle.sign('HMAC', k, enc.encode(msg));
+  return btoa(String.fromCharCode(...new Uint8Array(sig)));
+}
+async function decryptBpjs(b64, ts, consId, secret, kodeRS, gzipMode) {
+  const keySource = gzipMode ? consId + secret + kodeRS : consId + secret + ts;
+  const keyBytes = new Uint8Array(await crypto.subtle.digest('SHA-256', enc.encode(keySource)));
+  const key = await crypto.subtle.importKey('raw', keyBytes, { name: 'AES-CBC' }, false, ['decrypt']);
+  const ct = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+  const pt = new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-CBC', iv: keyBytes.slice(0, 16) }, key, ct));
+  let text;
+  if (gzipMode) {
+    // Rekam Medis memakai gZip, bukan LZString.
+    if (typeof DecompressionStream === 'undefined') throw new Error('Browser tidak mendukung gZip (DecompressionStream).');
+    const stream = new Blob([pt]).stream().pipeThrough(new DecompressionStream('gzip'));
+    text = await new Response(stream).text();
+  } else {
+    text = LZString.decompressFromEncodedURIComponent(new TextDecoder().decode(pt));
+  }
+  try { return JSON.parse(text); } catch (e) { return text; }
+}
+
+// ---------- kredensial ----------
+async function loadClients(selectLast) {
+  const data = await (await fetch('/__admin/clients')).json();
+  CLIENTS = data.clients || [];
+  if (cfg.client >= CLIENTS.length) cfg.client = 0;
+  if (selectLast && CLIENTS.length) cfg.client = CLIENTS.length - 1;
+}
+async function issueClient() {
+  const name = prompt('Nama faskes/client:', 'faskes-' + (CLIENTS.length + 1));
+  if (name === null) return;
+  await fetch('/__admin/clients', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name }) });
+  await loadClients(true);
+  if (!$('monitoringView').classList.contains('hidden')) renderMonitoring();
+}
+
+// ---------- sidebar ----------
+function renderSidebar() {
+  const q = $('sidebarSearch').value.toLowerCase();
+  const nav = $('moduleNav');
+  nav.innerHTML = '';
+  for (const [service, svc] of Object.entries(SPEC.services)) {
+    const eps = svc.endpoints.filter((e) => !q || (e.label + ' ' + e.path + ' ' + svc.label).toLowerCase().includes(q));
+    if (!eps.length) continue;
+    const isActive = currentView === 'catalog' && cur.service === service;
+    const expanded = isActive || !!q;
+    const group = document.createElement('div');
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'w-full flex items-center gap-2 px-3 py-2 rounded-lg text-left transition-all duration-200 focus:outline-none ' +
+      (isActive ? 'bg-primary-50 text-primary-700' : 'text-gray-700 hover:bg-gray-100');
+    btn.innerHTML = '<span class="text-lg flex-shrink-0">▣</span><span class="flex-1 font-semibold text-sm truncate">' + svc.label + '</span>' +
+      '<span class="text-xs ' + (isActive ? 'bg-primary-100 text-primary-700' : 'bg-gray-200 text-gray-600') + ' px-1.5 py-0.5 rounded-full flex-shrink-0">' + eps.length + '</span>' +
+      '<svg class="w-4 h-4 flex-shrink-0 transition-transform ' + (expanded ? 'rotate-90' : '') + '" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>';
+    const subs = document.createElement('div');
+    subs.className = 'overflow-hidden transition-all duration-200 ' + (expanded ? 'max-h-[2000px] opacity-100' : 'max-h-0 opacity-0');
+    const inner = document.createElement('div');
+    inner.className = 'ml-4 mt-1 space-y-0.5 border-l-2 border-gray-200 pl-2 pb-2';
+    for (const ep of eps) {
+      const active = currentView === 'catalog' && cur.service === service && cur.ep && cur.ep.key === ep.key;
+      const a = document.createElement('button');
+      a.type = 'button';
+      a.className = 'w-full flex items-center gap-2 px-2.5 py-1.5 rounded-md text-xs transition-all duration-200 focus:outline-none ' +
+        (active ? 'bg-primary-500/20 text-primary-700 border border-primary-500/50' : 'text-gray-500 hover:bg-gray-100 hover:text-gray-900');
+      a.innerHTML = '<span class="method-' + ep.method.toLowerCase() + ' font-mono font-bold text-[10px] w-10 text-center flex-shrink-0">' + ep.method + '</span><span class="truncate text-left">' + ep.label + '</span>';
+      a.onclick = () => selectEndpoint(service, ep);
+      inner.appendChild(a);
+    }
+    subs.appendChild(inner);
+    btn.onclick = () => {
+      if (isActive && !q) { subs.classList.toggle('max-h-0'); subs.classList.toggle('max-h-[2000px]'); return; }
+      selectService(service);
+    };
+    group.appendChild(btn);
+    group.appendChild(subs);
+    nav.appendChild(group);
+  }
+}
+$('sidebarSearch').addEventListener('input', renderSidebar);
+
+function selectService(service) {
+  cur = { service, ep: null };
+  renderSidebar();
+  renderModuleHeader();
+  renderPanel();
+}
+
+function selectEndpoint(service, ep) {
+  cur = { service, ep };
+  renderSidebar();
+  renderModuleHeader();
+  renderPanel();
+}
+
+// ---------- module header ----------
+function renderModuleHeader() {
+  const svc = SPEC.services[cur.service];
+  $('moduleTitle').textContent = svc ? svc.label : 'Pilih Modul';
+  $('moduleDesc').textContent = svc ? 'Katalog ' + svc.label + ' - server simulasi BPJS Kesehatan.' : 'Katalog web service BPJS Kesehatan (server simulasi).';
+  $('moduleBase').textContent = cur.service ? (activePrefix() || '-') : '-';
+  $('endpointCount').textContent = (svc ? svc.endpoints.length : 0) + ' Endpoints';
+  const sel = $('baseSelect');
+  sel.innerHTML = '';
+  if (svc) {
+    for (const p of svc.prefixes) {
+      const o = document.createElement('option');
+      o.value = p;
+      o.textContent = p;
+      sel.appendChild(o);
+    }
+    sel.value = activePrefix();
+  }
+}
+function activePrefix() {
+  const svc = SPEC.services[cur.service];
+  if (!svc) return '';
+  return svc.prefixes[0];
+}
+$('baseSelect').onchange = () => { $('moduleBase').textContent = $('baseSelect').value; };
+
+// ---------- panel request ----------
+function addRow(boxId, kind, name, value, placeholder) {
+  const row = document.createElement('div');
+  row.className = 'flex items-center gap-2';
+  row.innerHTML = '<input data-' + kind + '="name" placeholder="nama" value="' + (name || '') + '" class="w-40 bg-white border border-gray-200 rounded-lg px-3 py-1.5 text-xs font-mono">' +
+    '<input data-' + kind + '="value" placeholder="' + (placeholder || 'nilai') + '" value="' + (value || '') + '" class="flex-1 bg-white border border-gray-200 rounded-lg px-3 py-1.5 text-xs font-mono">' +
+    '<button type="button" class="text-gray-400 hover:text-red-500 px-1">×</button>';
+  row.querySelector('button').onclick = () => row.remove();
+  $(boxId).appendChild(row);
+}
+$('addQuery').onclick = () => addRow('queryBox', 'query');
+$('addHeader').onclick = () => addRow('headersBox', 'header');
+
+function collect(boxId, kind) {
+  const out = {};
+  for (const input of $(boxId).querySelectorAll('input[data-' + kind + '="name"]')) {
+    const name = input.value.trim();
+    const value = input.parentElement.querySelector('input[data-' + kind + '="value"]').value;
+    if (name) out[name] = value;
+  }
+  return out;
+}
+
+// Aturan konversi nilai body yang sama dengan catalog.php:
+// kodedokter -> integer, param -> hanya digit, nilai JSON-string -> objek.
+function transformValue(name, v) {
+  if (name === 'kodedokter' && /^\d+$/.test(v)) return parseInt(v, 10);
+  if (name === 'param') return v.replace(/\D/g, '');
+  if (v.startsWith('{') || v.startsWith('[')) {
+    try { return JSON.parse(v); } catch (e) {}
+  }
+  return v;
+}
+
+function b64(s) { return btoa(s); }
+
+function defaultHeaders(service, ep) {
+  const c = currentClient();
+  const h = {};
+  if (service === 'pcare') h['X-authorization'] = b64((c.pcareUser || '') + ':' + (c.pcarePass || '') + ':' + (c.pcareApp || ''));
+  if (service === 'antrean_fktp') {
+    if (/\/auth$/.test(ep.path)) {
+      h['x-username'] = c.pcareUser || 'mock';
+      h['x-password'] = c.pcarePass || 'mock';
+    } else {
+      // Token per client, jangan tertukar antar kredensial.
+      const tok = localStorage.getItem('bpjs_mock_token_' + (c.consId || ''));
+      if (tok) h['x-token'] = tok;
+    }
+  }
+  if (service === 'antrean_rs' && /\/rs\/token$/.test(ep.path)) {
+    h['x-username'] = c.pcareUser || 'mock';
+    h['x-password'] = c.pcarePass || 'mock';
+  }
+  return h;
+}
+
+function renderPanel() {
+  const ep = cur.ep;
+  $('emptyState').classList.toggle('hidden', !!ep);
+  $('panel').classList.toggle('hidden', !ep);
+  $('respCard').classList.add('hidden');
+  if (!ep) return;
+
+  $('epTitle').textContent = ep.label;
+  $('epPath').textContent = ep.path;
+  $('epBase').textContent = $('baseSelect').value || activePrefix();
+  const badge = $('epBadge');
+  badge.textContent = ep.method;
+  badge.className = 'badge-' + ep.method.toLowerCase() + ' text-xs font-bold px-2.5 py-1 rounded uppercase tracking-wide';
+  $('epDesc').textContent = ep.method + ' ' + ep.path;
+
+  // path params
+  const names = [...new Set([...ep.path.matchAll(/\{([^}]+)\}/g)].map((m) => m[1]))];
+  const box = $('paramsBox');
+  box.innerHTML = '';
+  for (const n of names) {
+    const meta = (ep.params || []).find((p) => p.name === n) || {};
+    const row = document.createElement('div');
+    row.innerHTML = '<label class="block text-xs text-gray-500 mb-1 font-mono">' + n + '</label><input data-param="' + n + '" placeholder="' + (meta.placeholder || '') + '" value="' + (meta.default || '') + '" class="w-full bg-white border border-gray-200 rounded-lg px-3 py-2 text-sm text-gray-900 font-mono focus:outline-none focus:ring-2 focus:ring-primary-400/50">';
+    box.appendChild(row);
+  }
+
+  // query params dari metadata modul (selain yang sudah jadi path param)
+  $('queryBox').innerHTML = '';
+  const pathNames = new Set(names);
+  const qParams = (ep.params || []).filter((p) => !pathNames.has(p.name));
+  if (qParams.length) {
+    for (const p of qParams) addRow('queryBox', 'query', p.name, p.default || '', p.placeholder);
+  } else {
+    addRow('queryBox', 'query');
+  }
+
+  // body fields
+  const bodyFields = ep.body || [];
+  $('bodyFields').innerHTML = '';
+  $('bodyBox').classList.toggle('hidden', bodyFields.length > 0);
+  for (const f of bodyFields) {
+    const row = document.createElement('div');
+    row.innerHTML = '<label class="block text-xs text-gray-500 mb-1 font-mono">' + f.name + '</label>' +
+      '<textarea data-bodyfield="' + f.name + '" rows="2" placeholder="' + (f.placeholder || '') + '" class="w-full bg-white border border-gray-200 rounded-lg px-3 py-2 text-xs font-mono focus:outline-none focus:ring-2 focus:ring-primary-400/50">' + (f.default || '') + '</textarea>';
+    $('bodyFields').appendChild(row);
+  }
+
+  // header: default per service + header khusus dari modul
+  $('headersBox').innerHTML = '';
+  const hdrs = defaultHeaders(cur.service, ep);
+  for (const h of ep.headers || []) if (!(h in hdrs)) hdrs[h] = '';
+  for (const [k, v] of Object.entries(hdrs)) addRow('headersBox', 'header', k, v);
+
+  const notes = [];
+  const cl = currentClient();
+  if (cur.service === 'pcare') notes.push('X-authorization = Base64(' + (cl.pcareUser || '') + ':' + (cl.pcarePass || '') + ':' + (cl.pcareApp || '') + ') dari kredensial terbitan server, divalidasi saat request.');
+  if (cur.service === 'antrean_fktp' && !/\/auth$/.test(ep.path)) notes.push('x-token diisi otomatis dari hasil GET /auth milik client terpilih.');
+  $('headerNotes').textContent = notes.join(' ');
+
+  $('bodyBox').value = '{}';
+  $('decryptToggle').checked = cfg.decrypt;
+}
+
+$('decryptToggle').onchange = () => { cfg.decrypt = $('decryptToggle').checked; };
+
+// ---------- kirim ----------
+$('sendBtn').onclick = async () => {
+  if (!cur.ep) return;
+  $('sendBtn').disabled = true;
+  try {
+    const c = currentClient();
+    const ts = String(Math.floor(Date.now() / 1000));
+    const sig = await hmacB64(c.consId + '&' + ts, c.secretKey);
+
+    let path = cur.ep.path;
+    for (const input of $('paramsBox').querySelectorAll('input[data-param]')) {
+      path = path.split('{' + input.dataset.param + '}').join(encodeURIComponent(input.value));
+    }
+    const qs = new URLSearchParams();
+    for (const [k, v] of Object.entries(collect('queryBox', 'query'))) qs.set(k, v);
+    if ($('scenario').value) qs.set('scenario', $('scenario').value);
+    if ($('delay').value) qs.set('delay', $('delay').value);
+
+    const url = $('baseSelect').value + path + (qs.toString() ? '?' + qs.toString() : '');
+    const headers = { 'x-cons-id': c.consId, 'x-timestamp': ts, 'x-signature': sig, user_key: c.userKey, 'Content-Type': 'application/json' };
+    Object.assign(headers, collect('headersBox', 'header'));
+
+    const opts = { method: cur.ep.method, headers };
+    if (!['GET', 'HEAD'].includes(cur.ep.method)) {
+      const fieldEls = $('bodyFields').querySelectorAll('[data-bodyfield]');
+      if (fieldEls.length) {
+        const obj = {};
+        fieldEls.forEach((f) => {
+          const v = f.value.trim();
+          if (v === '') return;
+          obj[f.dataset.bodyfield] = transformValue(f.dataset.bodyfield, v);
+        });
+        opts.body = JSON.stringify(obj);
+      } else {
+        const body = $('bodyBox').value.trim();
+        if (body) opts.body = body;
+      }
+    }
+
+    const t0 = performance.now();
+    const res = await fetch(url, opts);
+    const text = await res.text();
+    $('respTime').textContent = Math.round(performance.now() - t0) + ' ms';
+
+    $('respCard').classList.remove('hidden');
+    $('respStatus').textContent = res.status;
+    $('respStatus').className = 'text-xs font-bold px-2.5 py-1 rounded-lg ' + (res.status < 400 ? 'bg-green-50 border border-green-200 text-green-700' : 'bg-red-50 border border-red-200 text-red-700');
+    $('respUrl').textContent = url;
+
+    let parsed = null;
+    try { parsed = JSON.parse(text); } catch (e) {}
+    $('rawOut').textContent = parsed ? JSON.stringify(parsed, null, 2) : text;
+    $('decCard').classList.add('hidden');
+    $('decErr').classList.add('hidden');
+
+    if (parsed && typeof parsed.response === 'string' && parsed.response !== '' && $('decryptToggle').checked) {
+      try {
+        const isRM = cur.service === 'ws_rekam_medis';
+        const dec = await decryptBpjs(parsed.response, ts, c.consId, c.secretKey, c.ppkCode || '', isRM);
+        $('decOut').textContent = JSON.stringify(dec, null, 2);
+        $('decCard').classList.remove('hidden');
+        if (dec && dec.token) localStorage.setItem('bpjs_mock_token_' + c.consId, dec.token);
+      } catch (e) {
+        $('decErr').textContent = 'Gagal dekripsi: ' + e.message;
+        $('decErr').classList.remove('hidden');
+      }
+    }
+  } catch (e) {
+    $('respCard').classList.remove('hidden');
+    $('respStatus').textContent = 'ERR';
+    $('respStatus').className = 'text-xs font-bold px-2.5 py-1 rounded-lg bg-red-50 border border-red-200 text-red-700';
+    $('rawOut').textContent = String(e);
+  } finally {
+    $('sendBtn').disabled = false;
+  }
+};
+
+$('copyBtn').onclick = () => {
+  const text = $('decCard').classList.contains('hidden') ? $('rawOut').textContent : $('decOut').textContent;
+  navigator.clipboard.writeText(text);
+  $('copyBtn').textContent = 'Tersalin!';
+  setTimeout(() => ($('copyBtn').textContent = 'Salin'), 1200);
+};
+
+// ---------- monitoring bridging ----------
+function setView(view) {
+  currentView = view;
+  $('catalogView').classList.toggle('hidden', view !== 'catalog');
+  $('monitoringView').classList.toggle('hidden', view !== 'monitoring');
+  $('dashboardView').classList.toggle('hidden', view !== 'dashboard');
+  const navs = { navDashboard: 'dashboard', navCatalog: 'catalog', navMonitoring: 'monitoring' };
+  const base = 'w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm font-semibold transition-colors ';
+  const active = 'bg-primary-500 text-white shadow-lg shadow-primary-500/30';
+  const inactive = 'text-gray-600 hover:bg-gray-100 hover:text-gray-900';
+  for (const [id, name] of Object.entries(navs)) {
+    $(id).className = base + (view === name ? active : inactive);
+  }
+  if (view === 'monitoring') renderMonitoring();
+  if (view === 'dashboard') renderDashboard();
+  if (SPEC) renderSidebar();
+}
+
+async function renderMonitoring() {
+  const [stateRes, clientRes, detailRes, logsRes, masterRes] = await Promise.all([
+    fetch('/__admin/state'), fetch('/__admin/clients'), fetch('/__admin/state/detail'), fetch('/__admin/logs'), fetch('/__admin/master'),
+  ]);
+  $('stateOut').textContent = JSON.stringify(await stateRes.json(), null, 2);
+  renderStateCards(await detailRes.json());
+  renderClientsTable((await clientRes.json()).clients || []);
+  MASTER = await masterRes.json();
+  renderLogs((await logsRes.json()).logs || []);
+  renderMaster();
+  renderUrls();
+}
+
+let MASTER = null;
+let LOGS = [];
+
+let monTab = 'kredensial';
+
+function setMonTab(tab) {
+  monTab = tab;
+  document.querySelectorAll('.mon-tab').forEach((b) => {
+    const active = b.dataset.monTab === tab;
+    b.className = 'mon-tab px-3 py-1.5 rounded-lg text-sm font-semibold ' + (active ? 'bg-primary-50 text-primary-700' : 'text-gray-500 hover:bg-gray-100');
+  });
+  document.querySelectorAll('.mon-panel').forEach((p) => p.classList.toggle('hidden', p.dataset.monPanel !== tab));
+  if (tab === 'log') refreshLogs();
+}
+document.querySelectorAll('.mon-tab').forEach((b) => (b.onclick = () => setMonTab(b.dataset.monTab)));
+
+async function renderDashboard() {
+  const [masterRes, clientRes, logsRes] = await Promise.all([fetch('/__admin/master'), fetch('/__admin/clients'), fetch('/__admin/logs')]);
+  const m = await masterRes.json();
+  const clients = (await clientRes.json()).clients || [];
+  const logs = (await logsRes.json()).logs || [];
+
+  $('dashPort').textContent = 'port ' + (location.port || '80');
+
+  const cards = [
+    ['Dokter DPJP', m.dokter.length, 'kode dokter BPJS'],
+    ['Poliklinik', m.poli.length, 'kode poli BPJS'],
+    ['Katalog Pasien', m.pasien.length, 'aktif/menunggak'],
+    ['Rujukan FKTP', m.rujukan.length, 'surat rujukan'],
+    ['SPRI', m.spri.length, 'rencana ranap'],
+    ['Kamar Aplicares', m.kamar.length, 'bed inap RS'],
+  ];
+  const box = $('dashCards');
+  box.innerHTML = '';
+  for (const [title, num, sub] of cards) {
+    box.insertAdjacentHTML('beforeend',
+      '<div class="bg-white border border-gray-200 rounded-xl p-4 shadow-sm"><div class="text-[10px] font-bold text-gray-400 uppercase tracking-wide">' + title +
+      '</div><div class="text-2xl font-bold text-gray-900">' + num + '</div><div class="text-[10px] text-gray-400">' + sub + '</div></div>');
+  }
+
+  const sv = $('dashServices');
+  sv.innerHTML = '';
+  for (const s of Object.values(SPEC.services)) {
+    sv.insertAdjacentHTML('beforeend', '<div class="flex items-center justify-between py-1 border-b border-gray-50"><span class="font-semibold text-gray-700">' + s.label +
+      '</span><span class="text-gray-400">' + s.endpoints.length + ' endpoint · ' + s.prefixes.length + ' URL</span></div>');
+  }
+
+  const c = clients[cfg.client] || clients[0] || {};
+  $('dashClient').textContent = JSON.stringify({ name: c.name, consId: c.consId, userKey: c.userKey, pcareUser: c.pcareUser, ppkCode: c.ppkCode }, null, 2);
+
+  const tb = $('dashLogs');
+  tb.innerHTML = logs.length ? '' : '<tr><td colspan="4" class="text-center text-gray-400 py-3">Belum ada panggilan</td></tr>';
+  for (const l of logs.slice(0, 8)) {
+    tb.insertAdjacentHTML('beforeend', '<tr class="border-t border-gray-50"><td class="py-1 pr-3 text-gray-500">' + l.time + '</td><td class="pr-3">' + (l.service || '-') +
+      '</td><td class="pr-3 font-mono">' + l.method + ' ' + l.path + '</td><td class="' + (l.status < 400 ? 'text-green-600' : 'text-red-500') + ' font-semibold">' + l.status + '</td></tr>');
+  }
+}
+$('dashRefresh').onclick = renderDashboard;
+
+async function refreshLogs() {
+  renderLogs((await (await fetch('/__admin/logs')).json()).logs || []);
+}
+
+function renderLogs(logs) {
+  LOGS = logs;
+  const filter = $('logFilter').value;
+  const rows = logs.filter((l) => !filter || l.service === filter).slice(0, 100);
+  const tb = $('logsBody');
+  tb.innerHTML = rows.length ? '' : '<tr><td colspan="5" class="text-center text-gray-400 py-3">Belum ada panggilan</td></tr>';
+  for (const l of rows) {
+    const cls = l.status < 400 ? 'text-green-600' : 'text-red-500';
+    tb.insertAdjacentHTML('beforeend',
+      '<tr class="border-t border-gray-50"><td class="py-1 pr-3 text-gray-500">' + l.time + '</td><td class="pr-3">' + (l.service || '-') + '</td>' +
+      '<td class="pr-3 font-mono">' + l.method + '</td><td class="pr-3 font-mono truncate max-w-xs">' + l.path + '</td>' +
+      '<td class="' + cls + ' font-semibold">' + l.status + '</td></tr>');
+  }
+}
+
+function renderUrls() {
+  const box = $('urlList');
+  box.innerHTML = '';
+  const seen = new Set();
+  for (const svc of Object.values(SPEC.services)) {
+    for (const p of svc.prefixes) {
+      const url = location.origin + p;
+      if (seen.has(url)) continue;
+      seen.add(url);
+      const row = document.createElement('div');
+      row.className = 'flex items-center justify-between gap-2 bg-gray-50 border border-gray-100 rounded-lg px-3 py-1.5';
+      row.innerHTML = '<span class="text-gray-500 text-[10px] uppercase w-24 shrink-0">' + svc.label + '</span><span class="truncate font-mono">' + url + '</span><button class="text-primary-600 text-[10px] shrink-0" data-url="' + url + '">Salin</button>';
+      box.appendChild(row);
+    }
+  }
+  box.querySelectorAll('button[data-url]').forEach((b) => {
+    b.onclick = () => {
+      navigator.clipboard.writeText(b.dataset.url);
+      b.textContent = 'Tersalin!';
+      setTimeout(() => (b.textContent = 'Salin'), 1200);
+    };
+  });
+}
+
+function sectionEl(title, count, content) {
+  const el = document.createElement('div');
+  el.innerHTML = '<div class="flex items-center gap-2 mb-2"><h4 class="text-xs font-bold text-gray-600 uppercase tracking-wide">' + title +
+    '</h4><span class="text-[10px] bg-gray-100 text-gray-500 px-1.5 py-0.5 rounded-full">' + count + '</span></div>';
+  el.appendChild(content);
+  return el;
+}
+
+function tableEl(headers, rows) {
+  const box = document.createElement('div');
+  box.className = 'overflow-x-auto';
+  let html = '<table class="w-full text-xs"><thead class="text-[10px] text-gray-400 uppercase text-left"><tr>' +
+    headers.map((h) => '<th class="py-1 pr-3">' + h + '</th>').join('') + '</tr></thead><tbody>';
+  rows.forEach((r, i) => {
+    html += '<tr class="border-t border-gray-50 ' + (i % 2 ? 'bg-gray-50/60' : '') + '">' + r.map((c) => '<td class="py-1 pr-3 text-gray-600">' + String(c) + '</td>').join('') + '</tr>';
+  });
+  html += '</tbody></table>';
+  box.innerHTML = html;
+  return box;
+}
+
+function renderMaster() {
+  if (!MASTER) return;
+  const box = $('masterBox');
+  box.innerHTML = '';
+  const filter = $('pasienFilter').value;
+  const pasien = MASTER.pasien.filter((p) => !filter || p.status === filter);
+  box.appendChild(sectionEl('Dokter DPJP', MASTER.dokter.length,
+    tableEl(['Kode', 'Nama', 'Poli'], MASTER.dokter.map((d) => [d.kode, d.nama, d.kodePoli + ' - ' + d.namaPoli]))));
+  box.appendChild(sectionEl('Poliklinik', MASTER.poli.length,
+    tableEl(['Kode', 'Nama', 'Sub'], MASTER.poli.map((p) => [p.kode, p.nama, p.sub]))));
+  box.appendChild(sectionEl('Katalog Pasien', pasien.length,
+    tableEl(['No. Kartu', 'NIK', 'Nama', 'Kelas', 'Status', 'Rujukan/SPRI'],
+      pasien.slice(0, 50).map((p) => [p.noKartu, p.nik, p.nama, 'KLS ' + p.kelas, p.status, p.noRujukan || p.noSpri || '-']))));
+  box.appendChild(sectionEl('Surat Rujukan FKTP', MASTER.rujukan.length,
+    tableEl(['No. Rujukan', 'Tgl', 'Kartu', 'Pasien', 'Faskes Perujuk', 'Poli', 'Diagnosa'],
+      MASTER.rujukan.map((r) => [r.noRujukan, r.tglKunjungan, r.noKartu, r.namaPasien, r.faskesPerujuk, r.poliTujuan, r.diagnosa]))));
+  box.appendChild(sectionEl('SPRI', MASTER.spri.length,
+    tableEl(['No. SPRI', 'Tgl Ranap', 'Kartu', 'Pasien', 'DPJP', 'Unit'],
+      MASTER.spri.map((s) => [s.noSpri, s.tglRencanaRanap, s.noKartu, s.namaPasien, s.dpjp, s.unit]))));
+}
+
+function renderStateCards(d) {
+  const box = $('stateCards');
+  box.innerHTML = '';
+  const sections = [
+    ['SEP', d.sep || [], (x) => x.noSep],
+    ['Antrean', d.antrean || [], (x) => 'A' + String(x.nomor).padStart(3, '0') + ' · ' + x.kodebooking + ' · ' + x.status],
+    ['Task ID', Object.entries(d.task || {}).map(([k, v]) => ({ kodebooking: k, task: v })), (x) => x.kodebooking],
+    ['Resep', d.resep || [], (x) => x.noResep],
+    ['Kamar Aplicares', d.bed || [], (x) => x.namaruang + ' (' + x.tersedia + '/' + x.kapasitas + ')'],
+  ];
+  for (const [title, items, keyFn] of sections) {
+    const sec = document.createElement('div');
+    sec.innerHTML = '<div class="flex items-center gap-2 mb-2"><h4 class="text-xs font-bold text-gray-600 uppercase tracking-wide">' + title + '</h4><span class="text-[10px] bg-gray-100 text-gray-500 px-1.5 py-0.5 rounded-full">' + items.length + '</span></div>';
+    const grid = document.createElement('div');
+    grid.className = 'grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-2';
+    if (!items.length) grid.innerHTML = '<div class="text-xs text-gray-400 italic">Belum ada data</div>';
+    for (const item of items) {
+      const card = document.createElement('div');
+      card.className = 'border border-gray-100 rounded-lg p-3 bg-gray-50';
+      card.innerHTML = '<div class="text-xs font-semibold text-gray-700 mb-1">' + String(keyFn(item) || '-') + '</div>' +
+        '<pre class="text-[10px] text-gray-500 font-mono max-h-40 overflow-auto sidebar-scroll">' + JSON.stringify(item, null, 2).replace(/</g, '&lt;') + '</pre>';
+      grid.appendChild(card);
+    }
+    sec.appendChild(grid);
+    box.appendChild(sec);
+  }
+}
+
+function renderClientsTable(clients) {
+  const box = $('clientsTable');
+  box.innerHTML = '';
+  clients.forEach((c, i) => {
+    const json = JSON.stringify(c, null, 2);
+    const active = i === cfg.client;
+    const card = document.createElement('div');
+    card.className = 'border rounded-lg p-3 ' + (active ? 'border-primary-200 bg-primary-50/40' : 'border-gray-100');
+    card.innerHTML = '<div class="flex items-center justify-between mb-1">' +
+      '<span class="text-sm font-semibold text-gray-800">' + c.name +
+      (active ? ' <span class="text-[10px] bg-primary-100 text-primary-700 px-1.5 py-0.5 rounded-full">aktif</span>' : '') + '</span>' +
+      '<div class="flex gap-2">' +
+      (active ? '' : '<button class="text-xs text-primary-600 hover:text-primary-700" data-use="' + i + '">Gunakan</button>') +
+      '<button class="text-xs text-primary-600 hover:text-primary-700" data-copy="' + encodeURIComponent(json) + '">Salin JSON</button>' +
+      '</div></div><pre class="text-[11px] text-gray-600 font-mono">' + json.replace(/</g, '&lt;') + '</pre>';
+    box.appendChild(card);
+  });
+  box.querySelectorAll('button[data-use]').forEach((b) => {
+    b.onclick = () => {
+      cfg.client = parseInt(b.dataset.use, 10);
+      renderMonitoring();
+      if (cur.ep) renderPanel();
+    };
+  });
+  box.querySelectorAll('button[data-copy]').forEach((b) => {
+    b.onclick = () => {
+      navigator.clipboard.writeText(decodeURIComponent(b.dataset.copy));
+      b.textContent = 'Tersalin!';
+      setTimeout(() => (b.textContent = 'Salin JSON'), 1200);
+    };
+  });
+}
+
+$('navCatalog').onclick = () => setView('catalog');
+$('navMonitoring').onclick = () => setView('monitoring');
+$('refreshState').onclick = renderMonitoring;
+$('resetState').onclick = async () => { await fetch('/__admin/reset', { method: 'POST' }); renderMonitoring(); };
+$('issueBtn2').onclick = issueClient;
+$('refreshLogs').onclick = refreshLogs;
+$('logFilter').onchange = () => renderLogs(LOGS);
+$('pasienFilter').onchange = renderMaster;
+setInterval(() => {
+  if (!$('monitoringView').classList.contains('hidden') && monTab === 'log') refreshLogs();
+}, 5000);
+
+// ---------- init ----------
+(async () => {
+  SPEC = await (await fetch('/__spec')).json();
+  for (const svc of Object.values(SPEC.services)) {
+    const o = document.createElement('option');
+    o.value = svc.label;
+    o.textContent = svc.label;
+    $('logFilter').appendChild(o);
+  }
+  await loadClients(false);
+  selectService(Object.keys(SPEC.services)[0]);
+  setMonTab('kredensial');
+  setView('dashboard');
+})();
+</script>
+</body>
+</html>

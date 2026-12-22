@@ -1,0 +1,87 @@
+{
+  "key": "sep_rencana_kontrol_surat",
+  "label": "Data Nomor Surat Kontrol",
+  "method": "GET",
+  "path": "/RencanaKontrol/noSuratKontrol/{parameter}",
+  "response": {
+    "flagKontrol": "False",
+    "formPRB": {
+      "data": {
+        "Aritmia": null,
+        "AsamUrat": null,
+        "AtrialFibrilasi": null,
+        "BangunMalam": null,
+        "EfekSampingOAB": null,
+        "Eksaserbasi1Tahun": null,
+        "Epileptik6Bulan": null,
+        "FungsiParu": null,
+        "GD2JPP": null,
+        "GDP": null,
+        "Gejala2xMinggu": null,
+        "HBA1C": null,
+        "Hamil": null,
+        "HamilMenyusui": null,
+        "JantungKoroner": null,
+        "KeterbatasanFisik": null,
+        "LDL": null,
+        "MampuAktivitas": null,
+        "NadiIstirahat": null,
+        "NyeriDada3Bulan": null,
+        "NyeriDadaAktivitas": null,
+        "Rata_TD_Diastolik": null,
+        "Rata_TD_Sistolik": null,
+        "Remisi": null,
+        "RemisiSLE": null,
+        "SesakNapas3Bulan": null,
+        "SesakNapasAktivitas": null,
+        "SkorMMRC": null,
+        "Stroke": null,
+        "TD_Diastolik": null,
+        "TD_Sistolik": null,
+        "TerapiRumatan": null,
+        "Terkontrol": null,
+        "Usia": null,
+        "VaskularPerifer": null,
+        "eGFR": null
+      },
+      "kdStatusPRB": null
+    },
+    "jnsKontrol": "2",
+    "kodeDokter": "31348",
+    "kodeDokterPembuat": "31348",
+    "namaDokter": "CIiNatXXAXSkrIrPId,ManFs.SDDMe",
+    "namaDokterPembuat": "CIiNatXXAXSkrIrPId,ManFs.SDDMe",
+    "namaJnsKontrol": "Kontrol",
+    "namaPoliTujuan": "BEDAH",
+    "noSuratKontrol": "0301R0111125K000002",
+    "poliTujuan": "BED",
+    "sep": {
+      "diagnosa": "E10 - Insulin-dependent diabetes mellitus",
+      "jnsPelayanan": "Rawat Jalan",
+      "noSep": "0301R0110725V000006",
+      "peserta": {
+        "hakKelas": "-",
+        "kelamin": "P",
+        "nama": "ARMSTIOFIALR",
+        "noKartu": "0002482505324",
+        "tglLahir": "1983-09-07"
+      },
+      "poli": "BED - BEDAH",
+      "provPerujuk": {
+        "asalRujukan": "1",
+        "kdProviderPerujuk": "0050B107",
+        "nmProviderPerujuk": "Klinik Sehat Gajah Mada",
+        "noRujukan": "0050B1070924P000001",
+        "tglRujukan": "2025-10-01"
+      },
+      "provUmum": {
+        "kdProvider": "10210901",
+        "nmProvider": "KERTASEMAYA"
+      },
+      "tglSep": "2025-07-30"
+    },
+    "tglRencanaKontrol": "2025-11-25",
+    "tglTerbit": "2025-11-18"
+  },
+  "service": "vclaim"
+}

@@ -1,0 +1,30 @@
+{
+  "list": [
+    {
+      "kodeobat": "11250805294",
+      "namaobat": "Levotiroksin 150 SK tab 150 mcg",
+      "prb": "False",
+      "kronis": "True",
+      "kemo": "False",
+      "harga": "1550",
+      "restriksi": "Null",
+      "generik": "Levotiroksin",
+      "aktif": null,
+      "sedia": "150",
+      "stok": "100"
+    },
+    {
+      "kodeobat": "11250805295",
+      "namaobat": "Okskarbazepin 300 SK tab 300 mg",
+      "prb": "True",
+      "kronis": "True",
+      "kemo": "False",
+      "harga": "5028",
+      "restriksi": "Null",
+      "generik": "Okskarbazepin",
+      "aktif": null,
+      "sedia": "300",
+      "stok": null
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "key": "fkrtl_validate",
+  "label": "FKRTL Validate",
+  "method": "POST",
+  "path": "/api/rs/validate",
+  "response": {
+    "kodedokter": 11111,
+    "param": "2200009338321"
+  },
+  "service": "icare"
+}

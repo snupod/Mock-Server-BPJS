@@ -1,0 +1,49 @@
+{
+  "key": "kunjungan_add",
+  "label": "Add Kunjungan",
+  "method": "POST",
+  "path": "/kunjungan",
+  "response": {
+    "alasanTacc": null,
+    "alergiMakan": "00",
+    "alergiObat": "00",
+    "alergiUdara": "00",
+    "anamnesa": "test anamnesa",
+    "beratBadan": 50,
+    "bmhp": "bmhp",
+    "diastole": 80,
+    "heartRate": 80,
+    "kdDiag1": "O82",
+    "kdDiag2": null,
+    "kdDiag3": null,
+    "kdDokter": "179007",
+    "kdPoli": "002",
+    "kdPoliRujukInternal": null,
+    "kdPrognosa": "01",
+    "kdSadar": "04",
+    "kdStatusPulang": "4",
+    "kdTacc": -1,
+    "keluhan": "keluhan",
+    "lingkarPerut": 36,
+    "noKartu": "0000000114759",
+    "noKunjungan": null,
+    "respRate": 80,
+    "rujukLanjut": {
+      "kdppk": "0112R016",
+      "khusus": null,
+      "subSpesialis": {
+        "kdSarana": null,
+        "kdSubSpesialis1": "16"
+      },
+      "tglEstRujuk": "27-03-2022"
+    },
+    "sistole": 80,
+    "suhu": "36,4",
+    "terapiNonObat": "test terapi nonobat",
+    "terapiObat": "test terapi obat",
+    "tglDaftar": "26-03-2022",
+    "tglPulang": "27-03-2022",
+    "tinggiBadan": 170
+  },
+  "service": "pcare"
+}

@@ -1,0 +1,20 @@
+{
+  "key": "sep_cbg",
+  "label": "SEP \u0026 Inacbg",
+  "method": "GET",
+  "path": "/sep/cbg/{parameter}",
+  "response": {
+    "pesertasep": {
+      "kelamin": "P",
+      "klsRawat": "3",
+      "nama": "ANNA MIKRAD BA.",
+      "noKartuBpjs": "0000001112958",
+      "noMr": "0",
+      "noRujukan": "222",
+      "tglLahir": "1960-01-26",
+      "tglPelayanan": "2016-09-22",
+      "tktPelayanan": "2"
+    }
+  },
+  "service": "vclaim"
+}

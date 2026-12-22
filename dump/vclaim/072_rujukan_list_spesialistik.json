@@ -1,0 +1,74 @@
+{
+  "key": "rujukan_list_spesialistik",
+  "label": "List Spesialistik Rujukan",
+  "method": "GET",
+  "path": "/Rujukan/ListSpesialistik/PPKRujukan/{kodePpk}/TglRujukan/{tanggal}",
+  "response": {
+    "list": [
+      {
+        "jumlahRujukan": "0",
+        "kapasitas": "0",
+        "kodeSpesialis": "005",
+        "namaSpesialis": "Gastroenterologi-Hepatologi ",
+        "persentase": "0,00"
+      },
+      {
+        "jumlahRujukan": "0",
+        "kapasitas": "0",
+        "kodeSpesialis": "006",
+        "namaSpesialis": "Geriatri ",
+        "persentase": "0,00"
+      },
+      {
+        "jumlahRujukan": "0",
+        "kapasitas": "0",
+        "kodeSpesialis": "007",
+        "namaSpesialis": "Ginjal-Hipertensi ",
+        "persentase": "0,00"
+      },
+      {
+        "jumlahRujukan": "0",
+        "kapasitas": "0",
+        "kodeSpesialis": "008",
+        "namaSpesialis": "Hematologi - Onkologi Medik ",
+        "persentase": "0,00"
+      },
+      {
+        "jumlahRujukan": "0",
+        "kapasitas": "0",
+        "kodeSpesialis": "010",
+        "namaSpesialis": "Endokrin-Metabolik-Diabetes",
+        "persentase": "0,00"
+      },
+      {
+        "jumlahRujukan": "0",
+        "kapasitas": "0",
+        "kodeSpesialis": "017",
+        "namaSpesialis": "Bedah Onkologi ",
+        "persentase": "0,00"
+      },
+      {
+        "jumlahRujukan": "0",
+        "kapasitas": "0",
+        "kodeSpesialis": "018",
+        "namaSpesialis": "Bedah Digestif ",
+        "persentase": "0,00"
+      },
+      {
+        "jumlahRujukan": "0",
+        "kapasitas": "0",
+        "kodeSpesialis": "020",
+        "namaSpesialis": "fetomaternal",
+        "persentase": "0,00"
+      },
+      {
+        "jumlahRujukan": "0",
+        "kapasitas": "0",
+        "kodeSpesialis": "021",
+        "namaSpesialis": "onkologi ginekologi",
+        "persentase": "0,00"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

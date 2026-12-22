@@ -1,0 +1,16 @@
+{
+  "poli": [
+    {
+      "kode": "ICU",
+      "nama": "Intensive Care Unit"
+    },
+    {
+      "kode": "INT",
+      "nama": "Poli Penyakit Dalam"
+    },
+    {
+      "kode": "IVP",
+      "nama": "Intravena Pydografi"
+    }
+  ]
+}

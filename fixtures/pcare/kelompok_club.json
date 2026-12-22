@@ -1,0 +1,31 @@
+{
+  "count": 2,
+  "list": [
+    {
+      "clubId": 33,
+      "jnsKelompok": {
+        "kdProgram": "01",
+        "nmProgram": "Diabetes Melitus"
+      },
+      "tglMulai": "23-08-2015",
+      "tglAkhir": null,
+      "alamat": "alamat club 1",
+      "nama": "Club DM satu",
+      "ketua_noHP": "085720127801",
+      "ketua_nama": "Bambang"
+    },
+    {
+      "clubId": 34,
+      "jnsKelompok": {
+        "kdProgram": "01",
+        "nmProgram": "Diabetes Melitus"
+      },
+      "tglMulai": "23-08-2015",
+      "tglAkhir": null,
+      "alamat": "alamat club dm 2",
+      "nama": "club DM dua",
+      "ketua_noHP": "085720293132",
+      "ketua_nama": "Susi"
+    }
+  ]
+}

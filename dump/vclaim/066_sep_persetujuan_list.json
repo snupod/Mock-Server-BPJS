@@ -1,0 +1,19 @@
+{
+  "key": "sep_persetujuan_list",
+  "label": "List Data Persetujuan SEP",
+  "method": "GET",
+  "path": "/Sep/persetujuanSEP/list/bulan/{parameter1}/tahun/{parameter2}",
+  "response": {
+    "list": [
+      {
+        "jnspelayanan": "RJ",
+        "nama": "MARTA SENTANA",
+        "noKartu": "0002039003212",
+        "persetujuan": "Pengajuan",
+        "status": "Tgl.SEP Backdate",
+        "tglsep": "2021-11-23"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

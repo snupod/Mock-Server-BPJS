@@ -1,0 +1,11 @@
+{
+  "key": "panggil_antrean_fktp",
+  "label": "Panggil Antrean",
+  "method": "POST",
+  "path": "/antrean/panggil",
+  "response": {
+    "message": "Antrean dipanggil",
+    "nomorantrean": "A22"
+  },
+  "service": "antrean_fktp"
+}

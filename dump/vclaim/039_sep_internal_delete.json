@@ -1,0 +1,19 @@
+{
+  "key": "sep_internal_delete",
+  "label": "Hapus SEP Internal",
+  "method": "POST",
+  "path": "/SEP/Internal/delete",
+  "response": {
+    "list": [
+      {
+        "asalRujukan": "2",
+        "jnsPelayanan": "RJTL",
+        "noRujukan": "RJK0123456789",
+        "noSep": "0301R0011226V000001",
+        "ppkRujukan": "0114U163",
+        "tglSep": "2026-12-23"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

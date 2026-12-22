@@ -1,0 +1,32 @@
+{
+  "key": "dashboard_per_bulan",
+  "label": "Dashboard Per Bulan",
+  "method": "GET",
+  "path": "/dashboard/waktutunggu/bulan/{bulan}/tahun/{tahun}/waktu/{waktu}",
+  "response": {
+    "list": [
+      {
+        "avg_waktu_task1": 0,
+        "avg_waktu_task2": 0,
+        "avg_waktu_task3": 0,
+        "avg_waktu_task4": 0,
+        "avg_waktu_task5": 0,
+        "avg_waktu_task6": 0,
+        "insertdate": 1627873951000,
+        "jumlah_antrean": 1,
+        "kdppk": "1311R002",
+        "kodepoli": "BED",
+        "namapoli": "BEDAH",
+        "nmppk": "RSU AISYIYAH",
+        "tanggal": "2021-04-16",
+        "waktu_task1": 0,
+        "waktu_task2": 0,
+        "waktu_task3": 0,
+        "waktu_task4": 0,
+        "waktu_task5": 0,
+        "waktu_task6": 0
+      }
+    ]
+  },
+  "service": "antrean_rs"
+}

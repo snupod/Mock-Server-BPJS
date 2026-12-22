@@ -1,0 +1,10 @@
+{
+  "key": "fktp_validate",
+  "label": "FKTP Validate",
+  "method": "POST",
+  "path": "/api/pcare/validate",
+  "response": {
+    "param": "{nomorkartu}"
+  },
+  "service": "icare"
+}

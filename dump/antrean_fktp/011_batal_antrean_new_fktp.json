@@ -1,0 +1,11 @@
+{
+  "key": "batal_antrean_new_fktp",
+  "label": "Batal Antrean New",
+  "method": "POST",
+  "path": "/antrean/batal",
+  "response": {
+    "kodebooking": "2205020001",
+    "message": "Antrean dibatalkan"
+  },
+  "service": "antrean_fktp"
+}

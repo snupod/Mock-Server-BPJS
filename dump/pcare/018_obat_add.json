@@ -1,0 +1,20 @@
+{
+  "key": "obat_add",
+  "label": "Add Obat",
+  "method": "POST",
+  "path": "/obat/kunjungan",
+  "response": {
+    "jmlObat": 10,
+    "jmlPermintaan": 2,
+    "kdObat": "130199999",
+    "kdObatSK": 0,
+    "kdRacikan": null,
+    "nmObatNonDPHO": "racikan 1 obat 1",
+    "noKunjungan": "1301U0070815Y000004",
+    "obatDPHO": true,
+    "racikan": true,
+    "signa1": 3,
+    "signa2": 1
+  },
+  "service": "pcare"
+}

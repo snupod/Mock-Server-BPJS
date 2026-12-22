@@ -1,0 +1,11 @@
+{
+  "key": "obat_delete",
+  "label": "Delete Obat",
+  "method": "DELETE",
+  "path": "/obat/{param1}/kunjungan/{param2}",
+  "response": {
+    "message": "Kunjungan tersimpan (simulasi)",
+    "noKunjungan": "0114U1631226V000001"
+  },
+  "service": "pcare"
+}

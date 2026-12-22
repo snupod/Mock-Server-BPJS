@@ -1,0 +1,16 @@
+{
+  "list": [
+    {
+      "kodeDokter": "31528",
+      "namaDokter": "Dr.John Wick",
+      "jadwalPraktek": "16:00 - 18:00",
+      "kapasitas": "12"
+    },
+    {
+      "kodeDokter": "31348",
+      "namaDokter": "Dr. Luffy",
+      "jadwalPraktek": "10:00 - 12:00",
+      "kapasitas": "12"
+    }
+  ]
+}

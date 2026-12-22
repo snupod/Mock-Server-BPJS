@@ -1,0 +1,15 @@
+{
+  "key": "ref_diagnosa",
+  "label": "Referensi Diagnosa",
+  "method": "GET",
+  "path": "/referensi/diagnosa/{param}",
+  "response": {
+    "diagnosa": [
+      {
+        "kode": "A09",
+        "nama": "Diarrhoea and gastroenteritis"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

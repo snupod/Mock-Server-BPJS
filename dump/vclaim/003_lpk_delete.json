@@ -1,0 +1,11 @@
+{
+  "key": "lpk_delete",
+  "label": "Delete LPK",
+  "method": "DELETE",
+  "path": "/LPK/delete",
+  "response": {
+    "message": "Data LPK tersimpan (simulasi)",
+    "noLPK": "LPK0123456789"
+  },
+  "service": "vclaim"
+}

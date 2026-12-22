@@ -1,0 +1,13 @@
+{
+  "key": "pendaftaran_delete",
+  "label": "Delete Pendaftaran",
+  "method": "DELETE",
+  "path": "/pendaftaran/peserta/{param1}/tglDaftar/{param2}/noUrut/{param3}/kdPoli/{param4}",
+  "response": {
+    "kdPoli": "001",
+    "nmPoli": "Poli Umum",
+    "noKunjungan": "0114U1631226V000001",
+    "noUrut": "001"
+  },
+  "service": "pcare"
+}

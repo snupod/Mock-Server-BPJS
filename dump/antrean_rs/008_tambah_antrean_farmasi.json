@@ -1,0 +1,11 @@
+{
+  "key": "tambah_antrean_farmasi",
+  "label": "Tambah Antrean Farmasi",
+  "method": "POST",
+  "path": "/antrean/farmasi/add",
+  "response": {
+    "message": "Antrean farmasi ditambahkan",
+    "nomorantrean": "F001"
+  },
+  "service": "antrean_rs"
+}

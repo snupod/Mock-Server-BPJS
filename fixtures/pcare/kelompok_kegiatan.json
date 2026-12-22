@@ -1,0 +1,65 @@
+{
+  "count": 2,
+  "list": [
+    {
+      "eduId": "16010000003",
+      "clubProl": {
+        "clubId": 36,
+        "jnsKelompok": {
+          "kdProgram": "03",
+          "nmProgram": "Asthma"
+        },
+        "tglMulai": "30-01-2016",
+        "tglAkhir": null,
+        "alamat": "Alamat asma satu",
+        "nama": "Asthma satu",
+        "ketua_noHP": "083",
+        "ketua_nama": "ketua"
+      },
+      "tglPelayanan": "30-01-2016",
+      "kegiatan": {
+        "nama": "Senam",
+        "kode": "01"
+      },
+      "kelompok": {
+        "nama": "Asthma",
+        "kode": "03"
+      },
+      "materi": "senam asthma satu",
+      "pembicara": "pembicara asthma satu",
+      "lokasi": "lokasi",
+      "keterangan": "ket asma",
+      "biaya": 30000
+    },
+    {
+      "eduId": "16010000001",
+      "clubProl": {
+        "clubId": 34,
+        "jnsKelompok": {
+          "kdProgram": "01",
+          "nmProgram": "Diabetes Melitus"
+        },
+        "tglMulai": "23-08-2015",
+        "tglAkhir": null,
+        "alamat": "alamat club dm 2",
+        "nama": "club DM dua",
+        "ketua_noHP": "085720293132",
+        "ketua_nama": "erna"
+      },
+      "tglPelayanan": "29-01-2016",
+      "kegiatan": {
+        "nama": "Penyuluhan",
+        "kode": "10"
+      },
+      "kelompok": {
+        "nama": "Diabetes Melitus",
+        "kode": "01"
+      },
+      "materi": "d",
+      "pembicara": "d",
+      "lokasi": "d",
+      "keterangan": "",
+      "biaya": 0
+    }
+  ]
+}

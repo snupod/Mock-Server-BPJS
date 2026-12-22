@@ -1,0 +1,19 @@
+{
+  "key": "faskes",
+  "label": "Fasilitas Kesehatan",
+  "method": "GET",
+  "path": "/referensi/ppk/{parameter1}/{parameter2}",
+  "response": {
+    "faskes": [
+      {
+        "kode": "00161001",
+        "nama": "PUSKESMAS SANGIRAN - KAB. SIMEULUE"
+      },
+      {
+        "kode": "00161002",
+        "nama": "PUSKESMAS SIMEULUE - KAB. SIMEULUE"
+      }
+    ]
+  },
+  "service": "apotek"
+}

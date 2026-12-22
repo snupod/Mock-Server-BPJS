@@ -1,0 +1,12 @@
+{
+  "key": "hapus_resep",
+  "label": "Hapus Resep",
+  "method": "DELETE",
+  "path": "/hapusresep",
+  "response": {
+    "noresep": "0SI44",
+    "nosjp": "1202A00201210000032",
+    "refasalsjp": "1202R0010121V000325"
+  },
+  "service": "apotek"
+}

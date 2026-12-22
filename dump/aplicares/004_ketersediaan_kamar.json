@@ -1,0 +1,31 @@
+{
+  "key": "ketersediaan_kamar",
+  "label": "Ketersediaan Kamar RS",
+  "method": "GET",
+  "path": "/bed/read/{kodeppk}/{start}/{limit}",
+  "response": {
+    "list": [
+      {
+        "kapasitas": 10,
+        "kodekelas": "3",
+        "koderuang": "R001",
+        "namaruang": "Bangsal A",
+        "tersedia": 4,
+        "tersediapria": 2,
+        "tersediapriawanita": 0,
+        "tersediawanita": 2
+      },
+      {
+        "kapasitas": 8,
+        "kodekelas": "2",
+        "koderuang": "R002",
+        "namaruang": "Bangsal B",
+        "tersedia": 3,
+        "tersediapria": 1,
+        "tersediapriawanita": 1,
+        "tersediawanita": 1
+      }
+    ]
+  },
+  "service": "aplicares"
+}

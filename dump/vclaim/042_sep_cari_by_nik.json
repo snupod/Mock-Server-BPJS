@@ -1,0 +1,37 @@
+{
+  "key": "sep_cari_by_nik",
+  "label": "Cari SEP by NIK",
+  "method": "GET",
+  "path": "/Peserta/nik/{parameter1}/tglSEP/{parameter2}",
+  "response": {
+    "peserta": {
+      "dinsos": null,
+      "iuran": null,
+      "kdCabang": "0301",
+      "kdJenisPeserta": "1",
+      "kdKelas": "3",
+      "kdProvider": "0301R001",
+      "kdStatusPeserta": "0",
+      "ketStatusPeserta": "AKTIF",
+      "nama": "PESERTA SIMULASI",
+      "nik": "{parameter1}",
+      "nmCabang": "JAKARTA PUSAT",
+      "nmJenisPeserta": "PESERTA PBI",
+      "nmKelas": "Kelas 3",
+      "nmProvider": "RS SIMULASI",
+      "noKartu": "0001234567890",
+      "noSKTM": null,
+      "norm": "123456",
+      "pisa": "1",
+      "prolanisPRB": "0",
+      "sex": "L",
+      "tglCetakKartu": "2019-01-01",
+      "tglLahir": "1990-01-01",
+      "tglTAT": "2026-12-31",
+      "tglTMT": "2023-01-01",
+      "umurSaatPelayanan": "35",
+      "umurSekarang": "35"
+    }
+  },
+  "service": "vclaim"
+}

@@ -1,0 +1,13 @@
+{
+  "key": "hapus_pelayanan_obat",
+  "label": "Hapus Pelayanan Obat",
+  "method": "DELETE",
+  "path": "/pelayanan/obat/hapus/",
+  "response": {
+    "kodeobat": "25180404057",
+    "noresep": "12345",
+    "nosepapotek": "1801A00104190000001",
+    "tipeobat": "N"
+  },
+  "service": "apotek"
+}

@@ -1,0 +1,106 @@
+{
+  "key": "kunjungan_riwayat",
+  "label": "Riwayat Kunjungan",
+  "method": "GET",
+  "path": "/kunjungan/peserta/{param}",
+  "response": {
+    "count": 1,
+    "list": [
+      {
+        "beratBadan": 0,
+        "catatan": "catatan",
+        "diagnosa1": {
+          "kdDiag": "K296",
+          "nmDiag": "Other gastritis",
+          "nonSpesialis": false
+        },
+        "diagnosa2": {
+          "kdDiag": null,
+          "nmDiag": null,
+          "nonSpesialis": false
+        },
+        "diagnosa3": {
+          "kdDiag": null,
+          "nmDiag": null,
+          "nonSpesialis": false
+        },
+        "diastole": 0,
+        "dokter": {
+          "kdDokter": "002",
+          "nmDokter": "Asmaul Husna"
+        },
+        "heartRate": 0,
+        "keluhan": "keluhan",
+        "kesadaran": {
+          "kdSadar": "01",
+          "nmSadar": "Compos mentis"
+        },
+        "noKunjungan": "0114A0260815Y000003",
+        "pemFisikLain": "",
+        "peserta": {
+          "asuransi": null,
+          "golDarah": null,
+          "hubunganKeluarga": "Peserta",
+          "jnsKelas": null,
+          "jnsPeserta": null,
+          "kdPpkGigi": null,
+          "kdPpkPst": null,
+          "nama": null,
+          "noHP": null,
+          "noKTP": null,
+          "noKartu": "0000029247423",
+          "sex": null,
+          "tglAkhirBerlaku": null,
+          "tglLahir": null,
+          "tglMulaiAktif": null
+        },
+        "poli": {
+          "kdPoli": "002",
+          "nmPoli": "Gigi",
+          "poliSakit": true
+        },
+        "poliRujukInternal": {
+          "kdPoli": null,
+          "nmPoli": null,
+          "poliSakit": true
+        },
+        "poliRujukLanjut": {
+          "kdPoli": "TAK",
+          "nmPoli": "TAK",
+          "poliSakit": true
+        },
+        "progProlanis": {
+          "kdProgram": "",
+          "nmProgram": ""
+        },
+        "providerAsalRujuk": {
+          "kdProvider": "",
+          "nmProvider": null
+        },
+        "providerPelayanan": {
+          "kdProvider": "0114A026",
+          "nmProvider": "IF RS THAMRIN"
+        },
+        "providerRujukLanjut": {
+          "kdProvider": "00010003",
+          "nmProvider": "POLIKLINIK POLRES LANGSA"
+        },
+        "respRate": 0,
+        "rujukBalik": 0,
+        "sistole": 0,
+        "statusPulang": {
+          "kdStatusPulang": "4",
+          "nmStatusPulang": "Rujuk Lanjut"
+        },
+        "tglKunjungan": "25-08-2015",
+        "tglPulang": "25-08-2015",
+        "tinggiBadan": 0,
+        "tkp": {
+          "kdTkp": "10",
+          "nmTkp": "RJTP"
+        }
+      }
+    ]
+  },
+  "service": "pcare"
+}

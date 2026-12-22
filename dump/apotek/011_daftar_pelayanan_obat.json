@@ -1,0 +1,34 @@
+{
+  "key": "daftar_pelayanan_obat",
+  "label": "Daftar Pelayanan Obat",
+  "method": "GET",
+  "path": "/obat/daftar/{parameter}",
+  "response": {
+    "detailsep": {
+      "kdjnsobat": "1",
+      "listobat": {
+        "harga": "2797",
+        "hari": "23.00",
+        "jumlah": "23.00",
+        "kodeobat": "25180404057",
+        "namaobat": "Amlodipin 10 Plab tab 10 mg",
+        "permintaan": null,
+        "signa1": "1.00",
+        "signa2": "1.00",
+        "tipeobat": "N"
+      },
+      "nmjnsobat": "Obat PRB",
+      "nmpst": "AGUSMA",
+      "noSepApotek": "1801A00104190000001",
+      "noSepAsal": "1801R0010419V000001",
+      "nokartu": "0000000000044",
+      "noresep": "12345",
+      "tglpelayanan": "2019-04-04"
+    },
+    "metaData": {
+      "code": "200",
+      "message": "Ok"
+    }
+  },
+  "service": "apotek"
+}

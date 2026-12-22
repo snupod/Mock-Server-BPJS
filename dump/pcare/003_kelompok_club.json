@@ -1,0 +1,38 @@
+{
+  "key": "kelompok_club",
+  "label": "Club Prolanis",
+  "method": "GET",
+  "path": "/kelompok/club/{param}",
+  "response": {
+    "count": 2,
+    "list": [
+      {
+        "alamat": "alamat club 1",
+        "clubId": 33,
+        "jnsKelompok": {
+          "kdProgram": "01",
+          "nmProgram": "Diabetes Melitus"
+        },
+        "ketua_nama": "Bambang",
+        "ketua_noHP": "085720127801",
+        "nama": "Club DM satu",
+        "tglAkhir": null,
+        "tglMulai": "23-08-2015"
+      },
+      {
+        "alamat": "alamat club dm 2",
+        "clubId": 34,
+        "jnsKelompok": {
+          "kdProgram": "01",
+          "nmProgram": "Diabetes Melitus"
+        },
+        "ketua_nama": "Susi",
+        "ketua_noHP": "085720293132",
+        "nama": "club DM dua",
+        "tglAkhir": null,
+        "tglMulai": "23-08-2015"
+      }
+    ]
+  },
+  "service": "pcare"
+}

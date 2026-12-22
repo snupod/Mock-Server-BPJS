@@ -1,0 +1,21 @@
+{
+  "key": "ref_poli_fktp",
+  "label": "Referensi Poli",
+  "method": "GET",
+  "path": "/ref/poli/tanggal/{tanggal}",
+  "response": {
+    "list": [
+      {
+        "kdsubspesialis": "AKP",
+        "kodepoli": "001",
+        "namapoli": "POLI UMUM",
+        "nmsubspesialis": "AKUPUNTUR MEDIK"
+      },
+      {
+        "kodepoli": "002",
+        "namapoli": "POLI GIGI \u0026 MULUT"
+      }
+    ]
+  },
+  "service": "antrean_fktp"
+}

@@ -1,0 +1,32 @@
+{
+  "key": "sep_rencana_kontrol",
+  "label": "Rencana Kontrol",
+  "method": "GET",
+  "path": "/RencanaKontrol/nosep/{parameter}",
+  "response": {
+    "diagnosa": "Z49.1 - Extracorporeal dialysis",
+    "jnsPelayanan": "Rawat Jalan",
+    "noSep": "0301R0010819V006059",
+    "peserta": {
+      "hakKelas": "-",
+      "kelamin": "L",
+      "nama": "RASBEN",
+      "noKartu": "0000018965349",
+      "tglLahir": "1957-11-10"
+    },
+    "poli": "HDL - HEMODIALISA",
+    "provPerujuk": {
+      "asalRujukan": "1",
+      "kdProviderPerujuk": "03100202",
+      "nmProviderPerujuk": "KAMPUNG TELENG",
+      "noRujukan": "031002020619P000413",
+      "tglRujukan": "2019-10-17"
+    },
+    "provUmum": {
+      "kdProvider": "03100202",
+      "nmProvider": "KAMPUNG TELENG"
+    },
+    "tglSep": "2019-10-17"
+  },
+  "service": "vclaim"
+}

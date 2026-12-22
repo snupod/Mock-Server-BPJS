@@ -1,0 +1,22 @@
+{
+  "key": "spesialis_sub",
+  "label": "Referensi Sub Spesialis",
+  "method": "GET",
+  "path": "/spesialis/{param}/subspesialis",
+  "response": {
+    "count": 2,
+    "list": [
+      {
+        "kdPoliRujuk": "ANA",
+        "kdSubSpesialis": "26",
+        "nmSubSpesialis": "Anak"
+      },
+      {
+        "kdPoliRujuk": "027",
+        "kdSubSpesialis": "27",
+        "nmSubSpesialis": "Anak Alergi Imunologi"
+      }
+    ]
+  },
+  "service": "pcare"
+}

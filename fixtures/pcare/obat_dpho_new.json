@@ -1,0 +1,29 @@
+{
+  "count": 4,
+  "list": [
+    {
+      "kdObat": "12250804924",
+      "nmObat": "Akarbose",
+      "sediaan": "tab 100 mg",
+      "stok": 10
+    },
+    {
+      "kdObat": "12250804925",
+      "nmObat": "Akarbose",
+      "sediaan": "tab 50 mg",
+      "stok": 0
+    },
+    {
+      "kdObat": "12250805037",
+      "nmObat": "Indakaterol",
+      "sediaan": "serb ih 150 mcg",
+      "stok": 0
+    },
+    {
+      "kdObat": "12250805038",
+      "nmObat": "Indakaterol",
+      "sediaan": "serb ih 300 mcg",
+      "stok": 0
+    }
+  ]
+}

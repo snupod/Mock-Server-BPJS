@@ -1,0 +1,23 @@
+{
+  "key": "ref_dokter_fktp",
+  "label": "Referensi Dokter",
+  "method": "GET",
+  "path": "/ref/dokter/kodepoli/{kodepoli}/tanggal/{tanggal}",
+  "response": {
+    "list": [
+      {
+        "jampraktek": "07:00-12:00",
+        "kapasitas": 100,
+        "kodedokter": 700,
+        "namadokter": "drg. Kusumawati Sukadi, Sp.BM"
+      },
+      {
+        "jampraktek": "12:00-16:00",
+        "kapasitas": 60,
+        "kodedokter": 854,
+        "namadokter": "Dr. Dr. Noer Rachma, Sp.KFR"
+      }
+    ]
+  },
+  "service": "antrean_fktp"
+}

@@ -1,0 +1,31 @@
+{
+  "count": 36,
+  "list": [
+    {
+      "kdppk": "0114R049",
+      "nmppk": "RSUD CEMPAKA PUTIH",
+      "alamatPpk": "JALAN RAWASARI SELATAN NO. 1",
+      "telpPpk": "021-4224243",
+      "kelas": "D",
+      "nmkc": "JAKARTA PUSAT",
+      "distance": 951.0729,
+      "jadwal": "Senin : 07:30 - 14:00, 08:00 - 17:00;14:00 - 19:00",
+      "jmlRujuk": 0,
+      "kapasitas": 0,
+      "persentase": 0
+    },
+    {
+      "kdppk": "0114R052",
+      "nmppk": "RSUD KEMAYORAN",
+      "alamatPpk": "Jl. Serdang Baru I",
+      "telpPpk": "(021) 4251005",
+      "kelas": "D",
+      "nmkc": "JAKARTA PUSAT",
+      "distance": 2505.416,
+      "jadwal": "Senin : 07:30 - 14:00, 08:00 - 17:00;14:00 - 19:00",
+      "jmlRujuk": 0,
+      "kapasitas": 0,
+      "persentase": 0
+    }
+  ]
+}

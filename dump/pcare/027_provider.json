@@ -1,0 +1,20 @@
+{
+  "key": "provider",
+  "label": "Provider Rayonisasi",
+  "method": "GET",
+  "path": "/provider/{param1}/{param2}",
+  "response": {
+    "count": 47,
+    "list": [
+      {
+        "kdProvider": "0195R001",
+        "nmProvider": "RUMKITBAN SIDOARJO"
+      },
+      {
+        "kdProvider": "0195R027",
+        "nmProvider": "RSU AL-Islam HM Mawardi"
+      }
+    ]
+  },
+  "service": "pcare"
+}

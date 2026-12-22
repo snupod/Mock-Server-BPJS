@@ -1,0 +1,11 @@
+{
+  "key": "lpk_update",
+  "label": "Update LPK",
+  "method": "PUT",
+  "path": "/LPK/update",
+  "response": {
+    "message": "Data LPK tersimpan (simulasi)",
+    "noLPK": "LPK0123456789"
+  },
+  "service": "vclaim"
+}

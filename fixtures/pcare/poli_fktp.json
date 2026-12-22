@@ -1,0 +1,15 @@
+{
+  "count": 2,
+  "list": [
+    {
+      "kdPoli": "001",
+      "nmPoli": "Umum",
+      "poliSakit": true
+    },
+    {
+      "kdPoli": "003",
+      "nmPoli": "K I A",
+      "poliSakit": true
+    }
+  ]
+}

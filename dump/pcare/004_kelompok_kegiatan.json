@@ -1,0 +1,72 @@
+{
+  "key": "kelompok_kegiatan",
+  "label": "Kegiatan Kelompok",
+  "method": "GET",
+  "path": "/kelompok/kegiatan/{param}",
+  "response": {
+    "count": 2,
+    "list": [
+      {
+        "biaya": 30000,
+        "clubProl": {
+          "alamat": "Alamat asma satu",
+          "clubId": 36,
+          "jnsKelompok": {
+            "kdProgram": "03",
+            "nmProgram": "Asthma"
+          },
+          "ketua_nama": "ketua",
+          "ketua_noHP": "083",
+          "nama": "Asthma satu",
+          "tglAkhir": null,
+          "tglMulai": "30-01-2016"
+        },
+        "eduId": "16010000003",
+        "kegiatan": {
+          "kode": "01",
+          "nama": "Senam"
+        },
+        "kelompok": {
+          "kode": "03",
+          "nama": "Asthma"
+        },
+        "keterangan": "ket asma",
+        "lokasi": "lokasi",
+        "materi": "senam asthma satu",
+        "pembicara": "pembicara asthma satu",
+        "tglPelayanan": "30-01-2016"
+      },
+      {
+        "biaya": 0,
+        "clubProl": {
+          "alamat": "alamat club dm 2",
+          "clubId": 34,
+          "jnsKelompok": {
+            "kdProgram": "01",
+            "nmProgram": "Diabetes Melitus"
+          },
+          "ketua_nama": "erna",
+          "ketua_noHP": "085720293132",
+          "nama": "club DM dua",
+          "tglAkhir": null,
+          "tglMulai": "23-08-2015"
+        },
+        "eduId": "16010000001",
+        "kegiatan": {
+          "kode": "10",
+          "nama": "Penyuluhan"
+        },
+        "kelompok": {
+          "kode": "01",
+          "nama": "Diabetes Melitus"
+        },
+        "keterangan": "",
+        "lokasi": "d",
+        "materi": "d",
+        "pembicara": "d",
+        "tglPelayanan": "29-01-2016"
+      }
+    ]
+  },
+  "service": "pcare"
+}

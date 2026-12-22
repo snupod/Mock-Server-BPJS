@@ -1,0 +1,37 @@
+{
+  "key": "dpho",
+  "label": "DPHO",
+  "method": "GET",
+  "path": "/referensi/dpho",
+  "response": {
+    "list": [
+      {
+        "aktif": null,
+        "generik": "Levotiroksin",
+        "harga": "1550",
+        "kemo": "False",
+        "kodeobat": "11250805294",
+        "kronis": "True",
+        "namaobat": "Levotiroksin 150 SK tab 150 mcg",
+        "prb": "False",
+        "restriksi": "Null",
+        "sedia": "150",
+        "stok": "100"
+      },
+      {
+        "aktif": null,
+        "generik": "Okskarbazepin",
+        "harga": "5028",
+        "kemo": "False",
+        "kodeobat": "11250805295",
+        "kronis": "True",
+        "namaobat": "Okskarbazepin 300 SK tab 300 mg",
+        "prb": "True",
+        "restriksi": "Null",
+        "sedia": "300",
+        "stok": null
+      }
+    ]
+  },
+  "service": "apotek"
+}

@@ -1,0 +1,19 @@
+{
+  "key": "prb_potensi",
+  "label": "Rekap Potensi PRB",
+  "method": "GET",
+  "path": "/prbpotensi/tahun/{tahun}/bulan/{bulan}",
+  "response": {
+    "list": [
+      {
+        "DiagnosaPotensiPRB": "E11 - Non-insulin-dependent diabetes mellitus",
+        "KategoriPenyakitPRB": "Diabetes Mellitus",
+        "NOSEP": "0112R0270125V002761",
+        "NamaPeserta": "UJI COBA",
+        "NomorKartu": "0001731124168",
+        "TanggalPelayanan": "07/01/2025"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

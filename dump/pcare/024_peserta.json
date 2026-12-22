@@ -1,0 +1,46 @@
+{
+  "key": "peserta",
+  "label": "Peserta",
+  "method": "GET",
+  "path": "/peserta/{param}",
+  "response": {
+    "aktif": true,
+    "asuransi": {
+      "cob": false,
+      "kdAsuransi": null,
+      "nmAsuransi": null,
+      "noAsuransi": null
+    },
+    "golDarah": "0",
+    "hubunganKeluarga": "Peserta",
+    "jnsKelas": {
+      "kode": "1",
+      "nama": "KELAS I"
+    },
+    "jnsPeserta": {
+      "kode": "15",
+      "nama": "PENERIMA PENSIUN PNS"
+    },
+    "kdProviderGigi": {
+      "kdProvider": null,
+      "nmProvider": null
+    },
+    "kdProviderPst": {
+      "kdProvider": "0114U163",
+      "nmProvider": "Klinik Cempaka Putih"
+    },
+    "ketAktif": "AKTIF",
+    "nama": "SUSIAMINI IMAM SOERADI",
+    "noHP": "",
+    "noKTP": "",
+    "noKartu": "0000039043765",
+    "pstPrb": "HT",
+    "pstProl": "HT",
+    "sex": "P",
+    "tglAkhirBerlaku": "01-01-2050",
+    "tglLahir": "25-10-1939",
+    "tglMulaiAktif": "12-11-2014",
+    "tunggakan": 0
+  },
+  "service": "pcare"
+}

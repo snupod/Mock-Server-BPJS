@@ -1,0 +1,37 @@
+{
+  "key": "jadwal_dokter",
+  "label": "Referensi Jadwal Dokter",
+  "method": "GET",
+  "path": "/jadwaldokter/kodepoli/{kodepoli}/tanggal/{tanggal}",
+  "response": {
+    "list": [
+      {
+        "hari": 4,
+        "jadwal": "08:00 - 12:00",
+        "kapasitaspasien": 54,
+        "kodedokter": 33690,
+        "kodepoli": "ANA",
+        "kodesubspesialis": "ANA",
+        "libur": 0,
+        "namadokter": "DR. OKTORA WAHYU WIJAYANTO, SP.A",
+        "namahari": "KAMIS",
+        "namapoli": "Anak",
+        "namasubspesialis": "ANAK"
+      },
+      {
+        "hari": 4,
+        "jadwal": "13:00 - 17:00",
+        "kapasitaspasien": 20,
+        "kodedokter": 33690,
+        "kodepoli": "ANA",
+        "kodesubspesialis": "ANA",
+        "libur": 0,
+        "namadokter": "DR. OKTORA WAHYU WIJAYANTO, SP.A",
+        "namahari": "KAMIS",
+        "namapoli": "Anak",
+        "namasubspesialis": "ANAK"
+      }
+    ]
+  },
+  "service": "antrean_rs"
+}

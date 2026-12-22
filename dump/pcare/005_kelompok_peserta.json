@@ -1,0 +1,96 @@
+{
+  "key": "kelompok_peserta",
+  "label": "Peserta Kegiatan Kelompok",
+  "method": "GET",
+  "path": "/kelompok/peserta/{param}",
+  "response": {
+    "count": 2,
+    "list": [
+      {
+        "eduId": "16020000001",
+        "peserta": {
+          "aktif": true,
+          "asuransi": {
+            "cob": false,
+            "kdAsuransi": null,
+            "nmAsuransi": null,
+            "noAsuransi": null
+          },
+          "golDarah": "0",
+          "hubunganKeluarga": "Peserta",
+          "jnsKelas": {
+            "kode": "2",
+            "nama": "KELAS II"
+          },
+          "jnsPeserta": {
+            "kode": "5",
+            "nama": "TNI ANGKATAN DARAT"
+          },
+          "kdProviderGigi": {
+            "kdProvider": null,
+            "nmProvider": null
+          },
+          "kdProviderPst": {
+            "kdProvider": "0114U163",
+            "nmProvider": "cemput jst"
+          },
+          "ketAktif": "AKTIF",
+          "nama": "MULIANA",
+          "noHP": null,
+          "noKTP": " ",
+          "noKartu": "0001101521158",
+          "pstPrb": "",
+          "pstProl": "",
+          "sex": "L",
+          "tglAkhirBerlaku": "10-05-2075",
+          "tglLahir": "10-05-1975",
+          "tglMulaiAktif": "27-01-1995",
+          "tunggakan": 0
+        }
+      },
+      {
+        "eduId": "16020000001",
+        "peserta": {
+          "aktif": true,
+          "asuransi": {
+            "cob": false,
+            "kdAsuransi": null,
+            "nmAsuransi": null,
+            "noAsuransi": null
+          },
+          "golDarah": "0",
+          "hubunganKeluarga": "Peserta",
+          "jnsKelas": {
+            "kode": "2",
+            "nama": "KELAS II"
+          },
+          "jnsPeserta": {
+            "kode": "5",
+            "nama": "TNI ANGKATAN DARAT"
+          },
+          "kdProviderGigi": {
+            "kdProvider": null,
+            "nmProvider": null
+          },
+          "kdProviderPst": {
+            "kdProvider": "0114U163",
+            "nmProvider": "cemput jst"
+          },
+          "ketAktif": "AKTIF",
+          "nama": "TOGU ELIOT FERNANDO",
+          "noHP": null,
+          "noKTP": " ",
+          "noKartu": "0001101615759",
+          "pstPrb": "",
+          "pstProl": "",
+          "sex": "L",
+          "tglAkhirBerlaku": "11-11-2083",
+          "tglLahir": "11-11-1983",
+          "tglMulaiAktif": "08-11-2003",
+          "tunggakan": 0
+        }
+      }
+    ]
+  },
+  "service": "pcare"
+}

@@ -1,0 +1,41 @@
+{
+  "key": "prb_delete",
+  "label": "Delete PRB",
+  "method": "DELETE",
+  "path": "/PRB/Delete",
+  "response": {
+    "prb": {
+      "DPJP": {
+        "kode": "12345",
+        "nama": "dr. Simulasi, Sp.PD"
+      },
+      "keterangan": "Simulasi PRB",
+      "noSRB": "SRB0123456789",
+      "noSep": "0301R0011226V000001",
+      "obat": {
+        "list": [
+          {
+            "jmlObat": "30",
+            "kdObat": "12345",
+            "nmObat": "Amlodipin 10 mg",
+            "signa": "1x1"
+          }
+        ]
+      },
+      "peserta": {
+        "kelamin": "L",
+        "nama": "PESERTA SIMULASI",
+        "noKartu": "0001234567890",
+        "sex": "L",
+        "tglLahir": "1990-01-01"
+      },
+      "programPRB": {
+        "kode": "01",
+        "nama": "Hipertensi"
+      },
+      "saran": "Kontrol 1 bulan",
+      "tglSRB": "2026-12-23"
+    }
+  },
+  "service": "vclaim"
+}

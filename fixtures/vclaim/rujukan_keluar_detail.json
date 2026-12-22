@@ -1,0 +1,24 @@
+{
+  "rujukan": {
+    "noRujukan": "1828R0011221B000001",
+    "noSep": "1828r0011221v000001",
+    "noKartu": "0002035020396",
+    "nama": "SUSANTI",
+    "kelasRawat": "3",
+    "kelamin": "P",
+    "tglLahir": "1988-04-08",
+    "tglSep": "2021-12-06",
+    "tglRujukan": "2021-12-06",
+    "tglRencanaKunjungan": "2021-12-06",
+    "ppkDirujuk": "1820R001",
+    "namaPpkDirujuk": "RSUD SAWERIGADING PALOPO",
+    "jnsPelayanan": "2",
+    "catatan": "TES DEVELOPMENT",
+    "diagRujukan": "C46.0",
+    "namaDiagRujukan": "Kaposi's sarcoma of skin",
+    "tipeRujukan": "0",
+    "namaTipeRujukan": "Rujukan Penuh",
+    "poliRujukan": "OBG",
+    "namaPoliRujukan": "OBGYN"
+  }
+}

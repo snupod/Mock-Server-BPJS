@@ -1,0 +1,19 @@
+{
+  "key": "ref_faskes",
+  "label": "Referensi Faskes",
+  "method": "GET",
+  "path": "/referensi/faskes/{param1}/{param2}",
+  "response": {
+    "faskes": [
+      {
+        "kode": "00161001",
+        "nama": "PUSKESMAS SANGIRAN - KAB. SIMEULUE"
+      },
+      {
+        "kode": "00161002",
+        "nama": "PUSKESMAS SIMEULUE - KAB. SIMEULUE"
+      }
+    ]
+  },
+  "service": "vclaim"
+}

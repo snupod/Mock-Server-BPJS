@@ -1,0 +1,24 @@
+{
+  "key": "update_jadwal_dokter",
+  "label": "Update Jadwal Dokter",
+  "method": "POST",
+  "path": "/jadwaldokter/updatejadwaldokter",
+  "response": {
+    "jadwal": [
+      {
+        "buka": "08:00",
+        "hari": "1",
+        "tutup": "10:00"
+      },
+      {
+        "buka": "15:00",
+        "hari": "2",
+        "tutup": "17:00"
+      }
+    ],
+    "kodedokter": 12346,
+    "kodepoli": "ANA",
+    "kodesubspesialis": "ANA"
+  },
+  "service": "antrean_rs"
+}

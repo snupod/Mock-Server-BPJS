@@ -1,0 +1,77 @@
+{
+  "key": "sep_cari",
+  "label": "Cari SEP",
+  "method": "GET",
+  "path": "/SEP/{parameter}",
+  "response": {
+    "assestmenPel": {
+      "kode": "1",
+      "nama": "Poli spesialis tidak tersedia pada hari sebelumnya"
+    },
+    "catatan": "testinsert RJ",
+    "cob": "0",
+    "diagnosa": "Insulin-dependent diabetes mellitus",
+    "dpjp": {
+      "kdDPJP": "31348",
+      "nmDPJP": "CIiNatXXAXSkrIrPId,ManFs.SDDMe"
+    },
+    "eSEP": "False",
+    "flagProcedure": {
+      "kode": "0",
+      "nama": "Prosedur tidak berkelanjutan"
+    },
+    "informasi": null,
+    "jnsPelayanan": "Rawat Jalan",
+    "katarak": "0",
+    "kdPenunjang": {
+      "kode": "0",
+      "nama": ""
+    },
+    "kdStatusKecelakaan": "0",
+    "kelasRawat": "Kelas 3",
+    "klsRawat": {
+      "klsRawatHak": "3",
+      "klsRawatNaik": null,
+      "pembiayaan": null,
+      "penanggungJawab": null
+    },
+    "kontrol": {
+      "kdDokter": null,
+      "nmDokter": null,
+      "noSurat": null
+    },
+    "lokasiKejadian": {
+      "kdKab": null,
+      "kdKec": null,
+      "kdProp": null,
+      "ketKejadian": null,
+      "lokasi": null,
+      "tglKejadian": null
+    },
+    "nmstatusKecelakaan": "Bukan Kecelakaan",
+    "noRujukan": null,
+    "noSep": "0301R0111125V000011",
+    "penjamin": null,
+    "peserta": {
+      "asuransi": null,
+      "hakKelas": "Kelas 3",
+      "jnsPeserta": "MANDIRI",
+      "kdStatusPRB": null,
+      "kelamin": "P",
+      "nama": "ARMSTIOFIALR",
+      "noKartu": "0002482505324",
+      "noMr": "MR0652",
+      "potensiPRB": null,
+      "statusPRB": null,
+      "tglLahir": "1983-09-07"
+    },
+    "poli": "INSTALASI GAWAT DARURAT",
+    "poliEksekutif": "0",
+    "tglSep": "2025-11-25",
+    "tujuanKunj": {
+      "kode": "0",
+      "nama": "Normal"
+    }
+  },
+  "service": "vclaim"
+}

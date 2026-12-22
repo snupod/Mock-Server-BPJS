@@ -1,0 +1,12 @@
+{
+  "key": "list_waktu_task",
+  "label": "List Waktu Task Id",
+  "method": "POST",
+  "path": "/antrean/getlisttask",
+  "response": {
+    "endpoint": "List Waktu Task Id",
+    "message": "Simulasi Antrean RS OK",
+    "path": "/antrean/getlisttask"
+  },
+  "service": "antrean_rs"
+}

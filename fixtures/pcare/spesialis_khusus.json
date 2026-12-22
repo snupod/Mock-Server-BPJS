@@ -1,0 +1,45 @@
+{
+  "count": 10,
+  "list": [
+    {
+      "kdKhusus": "HDL",
+      "nmKhusus": "HEMODIALISA"
+    },
+    {
+      "kdKhusus": "THA",
+      "nmKhusus": "THALASEMIA"
+    },
+    {
+      "kdKhusus": "HEM",
+      "nmKhusus": "HEMOFILI"
+    },
+    {
+      "kdKhusus": "IGD",
+      "nmKhusus": "ALIH RAWAT"
+    },
+    {
+      "kdKhusus": "JIW",
+      "nmKhusus": "JIWA"
+    },
+    {
+      "kdKhusus": "KLT",
+      "nmKhusus": "KUSTA"
+    },
+    {
+      "kdKhusus": "PAR",
+      "nmKhusus": "TB-MDR"
+    },
+    {
+      "kdKhusus": "KEM",
+      "nmKhusus": "SARANA KEMOTERAPI"
+    },
+    {
+      "kdKhusus": "RAT",
+      "nmKhusus": "SARANA RADIOTERAPI"
+    },
+    {
+      "kdKhusus": "HIV",
+      "nmKhusus": "HIV-ODHA"
+    }
+  ]
+}

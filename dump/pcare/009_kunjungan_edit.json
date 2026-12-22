@@ -1,0 +1,11 @@
+{
+  "key": "kunjungan_edit",
+  "label": "Edit Kunjungan",
+  "method": "PUT",
+  "path": "/kunjungan",
+  "response": {
+    "message": "Kunjungan tersimpan (simulasi)",
+    "noKunjungan": "0114U1631226V000001"
+  },
+  "service": "pcare"
+}

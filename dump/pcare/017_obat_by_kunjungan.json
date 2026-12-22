@@ -1,0 +1,28 @@
+{
+  "key": "obat_by_kunjungan",
+  "label": "Obat by Kunjungan",
+  "method": "GET",
+  "path": "/obat/kunjungan/{param}",
+  "response": {
+    "count": 1,
+    "list": [
+      {
+        "jmlHari": 3,
+        "jmlObat": 10,
+        "jmlObatRacikan": 20,
+        "jmlPermintaan": 0,
+        "kdObatSK": 38,
+        "kdRacikan": "R.01",
+        "kekuatan": 2,
+        "obat": {
+          "kdObat": "130199999",
+          "nmObat": "Kapsul Kosong Apt Kapsul",
+          "sedia": 0
+        },
+        "signa1": 3,
+        "signa2": 1
+      }
+    ]
+  },
+  "service": "pcare"
+}

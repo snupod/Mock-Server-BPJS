@@ -1,0 +1,20 @@
+{
+  "key": "spesialis",
+  "label": "Referensi Spesialis",
+  "method": "GET",
+  "path": "/spesialis",
+  "response": {
+    "count": 2,
+    "list": [
+      {
+        "kdSpesialis": "ANA",
+        "nmSpesialis": "ANAK"
+      },
+      {
+        "kdSpesialis": "AND",
+        "nmSpesialis": "ANDROLOGI"
+      }
+    ]
+  },
+  "service": "pcare"
+}
